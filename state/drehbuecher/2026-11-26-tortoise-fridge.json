@@ -1,0 +1,109 @@
+{
+ "titel": "Why Your Tortoise Belongs In The Fridge",
+ "titel_de": "Warum deine Schildkröte in den Kühlschrank gehört",
+ "thumbnail": "Tortoise in the *fridge?*",
+ "thumbnail_de": "Ab in den *Kühlschrank?*",
+ "voice": "bm_george",
+ "speed": 1.1,
+ "hook": "WHY IN THE\nFRIDGE?",
+ "hook_de": "WARUM IM\nKÜHLSCHRANK?",
+ "key": "#ffd84d",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "exaggeration": 0.6,
+ "opener_stil": "superheld",
+ "erstes_bild": "Kühlschranktür schwingt auf, kalter Nebel quillt heraus, die Landschildkröte sitzt groß zwischen Milch und Käse im Fach und guckt empört in die Kamera, Kamera zoomt schnell ran, blauer 5-GRAD-Stempel knallt sofort ins Bild",
+ "rate_frage": {
+  "frage": "Wie kalt sollte es im Winterschlaf sein? / How cold should hibernation be?",
+  "optionen": [
+   "15 °C",
+   "5 °C",
+   "−2 °C"
+  ],
+  "richtig": 1
+ },
+ "sceneFile": "2026-11-26-tortoise-fridge-szenen.js",
+ "beats": [
+  {
+   "say": "Why does your tortoise belong in the *fridge* all winter?",
+   "say_de": "Warum gehört deine Schildkröte im Winter in den *Kühlschrank?*",
+   "scene": {
+    "shot": "tHook"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "Super-Rudi to the rescue! Out of there, under a *heated blanket!*",
+   "say_de": "Super-Rudi rettet sie: raus da, ab unter die *Heizdecke!*",
+   "scene": {
+    "shot": "tHero"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Living room: too warm to sleep. She burns through her *reserves.*",
+   "say_de": "Wohnzimmer: zu warm zum Schlafen. Sie verbrennt ihre *Reserven.*",
+   "scene": {
+    "shot": "tSofa"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "So Rudi buries her in garden leaves. That night: *frost.*",
+   "say_de": "Also buddelt Rudi sie im Garten ins Laub. Nachts: *Frost.*",
+   "scene": {
+    "shot": "tLeaves"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Quick guess: how cold should her winter sleep be? A, B or C?",
+   "say_de": "Rate mal: Wie kalt im Winterschlaf? A, B oder C?",
+   "scene": {
+    "shot": "tQuiz"
+   },
+   "sfx": "soft"
+  },
+  {
+   "say": "Here's the twist: *five* degrees Celsius. Just like a fridge.",
+   "say_de": "Jetzt kommt's: *Fünf* Grad. Genau wie im Kühlschrank.",
+   "scene": {
+    "shot": "tFive"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "Above ten, she wakes up. Below zero, she can go *blind.*",
+   "say_de": "Über zehn Grad wacht sie auf. Unter null droht *Blindheit.*",
+   "scene": {
+    "shot": "tScale"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "That's why vets say: use the *fridge.* No joke.",
+   "say_de": "Tierärzte sagen: ab in den *Kühlschrank.* Kein Witz.",
+   "scene": {
+    "shot": "tVets"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "Tip: vet check first, a thermometer inside, and *weigh* her every week.",
+   "say_de": "Tipp: erst zum Tierarzt, Thermometer rein, wöchentlich *wiegen.*",
+   "scene": {
+    "shot": "tTip"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So if a guest asks what's blinking next to the cheese...",
+   "say_de": "Und wenn dein Besuch fragt, was da neben dem Käse blinzelt...",
+   "scene": {
+    "shot": "tLoop"
+   },
+   "sfx": "soft"
+  }
+ ]
+}

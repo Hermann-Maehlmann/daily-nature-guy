@@ -1281,5 +1281,40 @@
   },
   "tierart": "kaninchen",
   "notiz": "25.11.2026 22:06 von Hermann gestoppt (zu viele Kaninchen-Videos); TikTok + YouTube in Metricool auf Entwurf gesetzt, 26.11. 16:00 ist wieder frei."
+ },
+ {
+  "datum": "2026-11-30T15:10:00+01:00",
+  "thema": "Landschildkröte im Kühlschrank überwintern (4-6 °C, über 10 °C wacht sie auf, unter 0 °C Blindheit; Tierarzt-Check, Thermometer, wöchentlich wiegen)",
+  "titel": "Why Your Tortoise Belongs In The Fridge",
+  "status": "geplant",
+  "geplant_fuer": "2026-11-30T16:00:00+01:00",
+  "plannerUrl": {
+   "tiktok": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8960229111587226694",
+   "youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-8591419239344812867"
+  },
+  "quelle": "Tortoise Protection Group, BVA",
+  "kategorie": "haustier",
+  "format": "comedy",
+  "look": "3d",
+  "sprachen": {
+   "tiktok": "en",
+   "youtube": "en"
+  },
+  "dauer_s": 29.9,
+  "youtube_titel": "Should You Hibernate A Tortoise In The Fridge? 🐢 #shorts",
+  "erstes_bild": "Kühlschranktür schwingt auf, kalter Nebel quillt heraus, die Landschildkröte sitzt groß zwischen Milch und Käse im Fach und guckt empört in die Kamera, Kamera zoomt schnell ran, blauer 5-GRAD-Stempel knallt sofort ins Bild",
+  "erste_sekunde": {
+   "cover": true,
+   "cover_sprung": 2.4,
+   "hell": 206.6,
+   "kontrast": 36.5,
+   "bewegung": 1.47,
+   "still_bilder": 0,
+   "ton_start_s": 0.0,
+   "bestanden": true
+  },
+  "tierart": "schildkroete",
+  "opener_stil": "superheld",
+  "notiz": "Gebaut 26.11. (Lauf abgebrochen), eingeplant 30.11. Nach PR #29 TikTok englisch (Fassung ohne Abo-Schild)."
  }
 ]
