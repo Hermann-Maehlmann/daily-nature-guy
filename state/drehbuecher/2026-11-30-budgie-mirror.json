@@ -1,0 +1,34 @@
+{
+ "titel": "Why This Mirror Is Making Your Budgie Sick",
+ "titel_de": "Warum der Spiegel deinen Wellensittich krank macht",
+ "thumbnail": "Married to a *mirror?*",
+ "thumbnail_de": "Verliebt in den *Spiegel?*",
+ "voice": "bm_george",
+ "speed": 1.1,
+ "hook": "WHY THE\nMIRROR?",
+ "hook_de": "WARUM DER\nSPIEGEL?",
+ "key": "#ffd84d",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "exaggeration": 0.6,
+ "opener_stil": "hochzeit",
+ "erstes_bild": "Grüner Wellensittich schnäbelt hektisch mit seinem Spiegelbild, Herzen ploppen aus dem Käfig, Kamera zoomt schnell auf die beiden Schnäbel am Spiegel, pinker VERLIEBT!-Stempel ab Bild 1",
+ "rate_frage": {
+  "frage": "Was schenkt Pieps seinen Spiegel-Bräuten? / What does Pieps give his mirror brides?",
+  "optionen": ["Ein Liebeslied / A love song", "Hochgewürgte Körner / Thrown-up seeds", "Eine Feder / A feather"],
+  "richtig": 1
+ },
+ "sceneFile": "2026-11-30-budgie-mirror-szenen.js",
+ "beats": [
+  {"say": "Why is this mirror making your budgie *sick?*", "say_de": "Warum macht dieser Spiegel deinen Wellensittich *krank?*", "scene": {"shot": "wHook"}, "sfx": "boom"},
+  {"say": "Rudi marries off his budgie Pieps. The bride? A two-dollar *mirror.*", "say_de": "Rudi verheiratet Pieps. Die Braut? Ein Spiegel für zwei *Euro.*", "scene": {"shot": "wWedding"}, "sfx": "whoosh"},
+  {"say": "Pieps seems lonely, so Rudi hangs up *three* more brides.", "say_de": "Pieps wirkt einsam, also hängt Rudi *drei* Bräute dazu.", "scene": {"shot": "wMore"}, "sfx": "squish"},
+  {"say": "Take a guess: what does Pieps give his mirror brides? A, B or C?", "say_de": "Rate mal: Was schenkt Pieps seinen Bräuten? A, B oder C?", "scene": {"shot": "wQuiz"}, "sfx": "soft"},
+  {"say": "B! He can't recognize himself, so he throws up *seeds* to feed her.", "say_de": "B! Er erkennt sich nicht und würgt ihr *Körner* hoch.", "scene": {"shot": "wVomit"}, "sfx": "squish"},
+  {"say": "And the craziest part? She never eats. So he swallows it all *again.*", "say_de": "Und das Krasseste? Sie isst nie. Also schluckt er's *wieder.*", "scene": {"shot": "wCycle"}, "sfx": "boom"},
+  {"say": "Over and over, until his crop gets inflamed. That can be *deadly.*", "say_de": "Immer wieder, bis sein Kropf sich entzündet. Das kann *tödlich* enden.", "scene": {"shot": "wSource"}, "sfx": "boom"},
+  {"say": "The fix: mirror out, a *real* friend in. Budgies are flock birds.", "say_de": "Der Tipp: Spiegel raus, ein *echter* Kumpel rein. Wellis sind Schwarmvögel.", "scene": {"shot": "wTip"}, "sfx": "whoosh"},
+  {"say": "Still got a mirror in that cage? Ask yourself...", "say_de": "Hängt bei dir noch ein Spiegel? Dann frag dich...", "scene": {"shot": "wLoop"}, "sfx": "soft"}
+ ]
+}

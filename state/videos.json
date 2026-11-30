@@ -1316,5 +1316,46 @@
   "tierart": "schildkroete",
   "opener_stil": "superheld",
   "notiz": "Gebaut 26.11. (Lauf abgebrochen), eingeplant 30.11. Nach PR #29 TikTok englisch (Fassung ohne Abo-Schild)."
+ },
+ {
+  "datum": "2026-11-30T15:39:00+01:00",
+  "thema": "Spiegel im Wellensittich-Käfig: Welli erkennt sich nicht, hält Spiegelbild für Partnerin, würgt Körner hoch, schluckt sie wieder -> Kropfentzündung, kann tödlich enden (Deutscher Tierschutzbund). Rudi verheiratet Pieps mit einem 2-Dollar-Spiegel, hängt drei weitere Bräute dazu. Rate-Frage 'Was schenkt Pieps seinen Spiegel-Bräuten?' richtig B 'hochgewürgte Körner'. Tipp: Spiegel raus, echter Kumpel rein (Comedy-Story, 3D Look v3, nur Englisch)",
+  "titel": "Why This Mirror Is Making Your Budgie Sick",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-11-30T18:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7236579928367776968",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5664739512370349082",
+  "quelle": "Deutscher Tierschutzbund, Broschüre 'Haltung von Wellensittichen' (EN: 'Keeping budgies'); SPCA NZ",
+  "kategorie": "haustier",
+  "format": "comedy",
+  "look": "3d",
+  "sprachen": {
+   "tiktok": "en",
+   "youtube": "en"
+  },
+  "tierart": "wellensittich",
+  "dauer_s": 30.0,
+  "youtube_titel": "Are Mirrors Bad For Budgies? 🦜 #shorts",
+  "opener_stil": "hochzeit",
+  "rate_frage": {
+   "frage": "Was schenkt Pieps seinen Spiegel-Bräuten? / What does Pieps give his mirror brides?",
+   "optionen": [
+    "Ein Liebeslied / A love song",
+    "Hochgewürgte Körner / Thrown-up seeds",
+    "Eine Feder / A feather"
+   ],
+   "richtig": 1
+  },
+  "erstes_bild": "Grüner Wellensittich schnäbelt hektisch mit seinem Spiegelbild, Herzen ploppen aus dem Käfig, Kamera zoomt schnell auf die beiden Schnäbel am Spiegel, pinker VERLIEBT!-Stempel ab Bild 1",
+  "erste_sekunde": {
+   "cover": true,
+   "cover_sprung": 7.9,
+   "hell": 200.0,
+   "kontrast": 36.4,
+   "bewegung": 2.44,
+   "still_bilder": 0,
+   "ton_start_s": 0.0,
+   "bestanden": true
+  }
  }
 ]
