@@ -1,0 +1,32 @@
+{
+ "titel": "Why Did This Cricket Just Jump Into The Pool?",
+ "thumbnail": "Who's *steering* it?",
+ "voice": "bm_george",
+ "speed": 1.1,
+ "hook": "WHY DID\nIT JUMP?",
+ "key": "#ffd84d",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "exaggeration": 0.6,
+ "opener_stil": "sportkommentar",
+ "erstes_bild": "Heimchen fliegt groß mitten im Sprung über Rudis Pool in der Nacht, Kamera rast mit, Wasser spritzt hoch, roter Stempel SPLASH! ab Bild 1",
+ "rate_frage": {
+  "frage": "How long is the worm hiding inside the cricket?",
+  "optionen": ["A  One foot", "B  One inch", "C  Four inches"],
+  "richtig": 0
+ },
+ "sceneFile": "2026-11-30-cricket-pool-szenen.js",
+ "beats": [
+  {"say": "Why did this cricket just jump into Rudi's *pool?*", "scene": {"shot": "cHook"}, "sfx": "boom"},
+  {"say": "And it's a perfect dive! Judge Rudi gives it a *ten!*", "scene": {"shot": "cJudge"}, "sfx": "whoosh"},
+  {"say": "Rudi fishes it out, puts tiny *floaties* on it... and it jumps right back in.", "scene": {"shot": "cFloaties"}, "sfx": "squish"},
+  {"say": "Take a guess: how long is the worm hiding inside it? A, B or C?", "scene": {"shot": "cQuiz"}, "sfx": "soft"},
+  {"say": "A! A horsehair worm, up to a *foot* long, coiled up inside.", "scene": {"shot": "cReveal"}, "sfx": "squish"},
+  {"say": "It hijacks the cricket's brain and sends it looking for *water.*", "scene": {"shot": "cBrain"}, "sfx": "whoosh"},
+  {"say": "Here's the wild part: in one study, eight out of ten infected crickets *jumped.*", "scene": {"shot": "cBars"}, "sfx": "boom"},
+  {"say": "Then the worm slides out and swims off to find a *mate.*", "scene": {"shot": "cEmerge"}, "sfx": "squish"},
+  {"say": "Don't panic: it can't hurt you. But it does turn up in pools, sinks, even *toilets.*", "scene": {"shot": "cSource"}, "sfx": "soft"},
+  {"say": "So next time a cricket cannonballs into your pool, ask yourself...", "scene": {"shot": "cLoop"}, "sfx": "soft"}
+ ]
+}

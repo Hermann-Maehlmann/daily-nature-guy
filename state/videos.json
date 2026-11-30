@@ -1357,5 +1357,44 @@
    "ton_start_s": 0.0,
    "bestanden": true
   }
+ },
+ {
+  "datum": "2026-11-30",
+  "thema": "Saitenwurm (Paragordius/Spinochordodes) steuert Grille in den Pool: Wurm bis 1 foot lang, 81,5 % der befallenen vs 9,8 % gesunder Grillen springen ins Wasser (Thomas 2008), harmlos für Menschen, taucht in Pools/Waschbecken/Toiletten auf (Comedy-Story, 3D Look v3, nur Englisch)",
+  "titel": "Why Did This Cricket Just Jump Into The Pool?",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-11-30T21:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-4268924659919205280",
+  "quelle": "Thomas et al. 2002 J. Evol. Biol.; Thomas et al. 2008 Animal Behaviour; UC IPM; Colorado State Univ. Extension",
+  "kategorie": "exotisch",
+  "format": "comedy",
+  "look": "3d",
+  "sprachen": {
+   "tiktok": "en"
+  },
+  "tierart": "grille",
+  "dauer_s": 32.6,
+  "youtube_titel": null,
+  "opener_stil": "sportkommentar",
+  "erstes_bild": "Heimchen fliegt groß mitten im Sprung über Rudis Pool in der Nacht, Kamera rast mit, Wasser spritzt hoch, roter Stempel SPLASH! ab Bild 1",
+  "erste_sekunde": {
+   "cover": true,
+   "cover_sprung": 6.7,
+   "hell": 182.0,
+   "kontrast": 73.9,
+   "bewegung": 3.01,
+   "still_bilder": 0,
+   "ton_start_s": 0.0,
+   "bestanden": true
+  },
+  "rate_frage": {
+   "frage": "How long is the worm hiding inside the cricket?",
+   "optionen": [
+    "A  One foot",
+    "B  One inch",
+    "C  Four inches"
+   ],
+   "richtig": 0
+  }
  }
 ]
