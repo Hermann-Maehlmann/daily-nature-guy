@@ -33,7 +33,15 @@ MAX_BEAT0_MIN = 3.2         # Beat 0 nicht künstlich in die Länge ziehen
 # muss ab ~3 s laufen. Rudi spätestens in Beat 1, Rate-Frage nicht vor Beat 3.
 RUDI_SPAETESTENS = 1
 QUIZ_FRUEHESTENS = 3
-QUIZ = re.compile(r"\bA,? B,? (oder|or) C\b", re.I)
+QUIZ = re.compile(r"\bA,? (B,? )?(oder|or) [BC]\b", re.I)
+# 7-Tage-Hook-Test (1.-7.12.2026): "hook_typ": "behauptung" = Satz 1 ist eine kühne Aussage (keine Frage), max. 9 Wörter.
+MAX_WOERTER_BEHAUPTUNG = 9
+# Viral-Bausteine (Hermann 30.11.2026, "arbeite alle Videos rein, es muss viral gehen"):
+# offene Schleife bis zum Ende, Dialog, Callback-Pointe, Teilen-Satz als Loop, ein Hauptschauplatz.
+AUFLOESUNG_LETZTE = 2       # Rate-Frage wird erst in einem der letzten 2 Beats aufgelöst
+MAX_SCHAUPLAETZE = 2
+DIALOG = re.compile(r"[\"“”„‚‘]")
+TEILEN = re.compile(r"\b(send|share|tag|schick|teil)\w*\b", re.I)
 
 # Video-Grenzwerte, geeicht am 23.11.2026 an 9 alten Videos: 3D-Videos mit
 # stehendem Tier im 1. Bild hatten 0,44-1,09 (z. B. Hund-Schwanz 0,52, Kaninchenbad 1,09), Teich-Eis mit
@@ -63,15 +71,22 @@ def drehbuch_pruefen(d):
         sprachen = [d["lang"]]
     else:
         sprachen = [l for l in ("en", "de") if b0.get("say" if l == "en" else "say_de")]
+    behauptung = d.get("hook_typ") == "behauptung"
     for l in sprachen:
         say = b0.get("say_de") if (l == "de" and b0.get("say_de")) else b0.get("say", "")
         w = woerter(say)
-        if not w or w[0].lower() not in FRAGE[l]:
+        if behauptung:
+            satz1 = woerter(re.split(r"(?<=[.!?])\s", say or "")[0])
+            if "?" in re.split(r"(?<=[.!?])\s", say or "")[0]:
+                fehler.append(f"[{l}] hook_typ „behauptung“: Satz 1 muss eine Aussage sein, keine Frage: {say!r}")
+            if len(satz1) > MAX_WOERTER_BEHAUPTUNG:
+                fehler.append(f"[{l}] Behauptung hat {len(satz1)} Wörter (max. {MAX_WOERTER_BEHAUPTUNG}).")
+        elif not w or w[0].lower() not in FRAGE[l]:
             fehler.append(f"[{l}] Beat 0 muss mit „{FRAGE[l][0].capitalize()} …?“ beginnen: {say!r}")
-        if "?" not in (say or ""):
+        if not behauptung and "?" not in (say or ""):
             fehler.append(f"[{l}] Beat 0 enthält keine Frage (kein „?“).")
         frage = woerter((say or "").split("?")[0])
-        if len(frage) > MAX_WOERTER_FRAGE:
+        if not behauptung and len(frage) > MAX_WOERTER_FRAGE:
             fehler.append(f"[{l}] Die Warum-Frage hat {len(frage)} Wörter (max. {MAX_WOERTER_FRAGE}). Sie muss nach ~2,5 s stehen, kürzen.")
         hk = d.get("hook_de") if (l == "de" and "hook_de" in d) else d.get("hook")
         if not hk:
@@ -90,6 +105,7 @@ def drehbuch_pruefen(d):
         quiz = next((i for i, t in enumerate(texte) if QUIZ.search(t)), None)
         if quiz is not None and quiz < QUIZ_FRUEHESTENS:
             fehler.append(f"[{l}] Rate-Frage schon in Beat {quiz} (frühestens Beat {QUIZ_FRUEHESTENS}, nach Rudis erstem Fehlversuch).")
+    fehler += viral_pruefen(d, beats)
     if (b0.get("sfx") or "") not in SFX_OK:
         fehler.append(f"Beat 0 braucht einen Knall-Sound ab Bild 1 (sfx {sorted(SFX_OK)}), ist: {b0.get('sfx')!r}.")
     if (b0.get("min") or 0) > MAX_BEAT0_MIN:
@@ -101,6 +117,35 @@ def drehbuch_pruefen(d):
     elif re.search(r"\b(leer|fade|einblend|langsam|totale|establishing|schwarz)\w*", eb.lower()):
         fehler.append(f"„erstes_bild“ klingt nach langsamem Intro: {eb!r}")
     return fehler, hinweise
+
+
+def viral_pruefen(d, beats):
+    """Viral-Bausteine aus Hermanns Referenzvideos (30.11.2026), siehe AUTOPILOT.md „🔥 VIRAL-BAUSTEINE“."""
+    f = []
+    n = len(beats)
+    texte = [b.get("say") or "" for b in beats]
+    rf = d.get("rate_frage") or {}
+    quiz = next((i for i, t in enumerate(texte) if QUIZ.search(t)), None)
+    if quiz is None and not rf:
+        f.append("Keine Rate-Frage gefunden (offene Schleife fehlt).")
+    ab = rf.get("aufloesung_beat")
+    if ab is None:
+        f.append("rate_frage.aufloesung_beat fehlt: Nummer des Beats, der die Antwort bringt.")
+    elif ab < n - AUFLOESUNG_LETZTE:
+        f.append(f"Rate-Frage wird schon in Beat {ab} von {n} aufgelöst. Offene Schleife bis zum Ende: Antwort erst in Beat {n - AUFLOESUNG_LETZTE} oder später.")
+    if not any(DIALOG.search(t) for t in texte[1:]):
+        f.append("Kein Dialog: mindestens ein Beat mit wörtlicher Rede in Anführungszeichen (Tier antwortet Rudi o. Ä.).")
+    cb = d.get("callback") or ""
+    if len(cb.split()) < 6:
+        f.append("Feld „callback“ fehlt/zu kurz: in einem Satz, wie der letzte Beat zum ersten Bild zurückkehrt und was die Pointe ist.")
+    if n and not TEILEN.search(texte[-1]):
+        f.append(f"Letzter Beat braucht den Teilen-Satz als Loop („Send this to someone who…“): {texte[-1]!r}")
+    orte = d.get("schauplaetze")
+    if not isinstance(orte, list) or not orte:
+        f.append("Feld „schauplaetze“ fehlt (Liste der Orte, höchstens 2).")
+    elif len(orte) > MAX_SCHAUPLAETZE:
+        f.append(f"{len(orte)} Schauplätze ({', '.join(map(str, orte))}), max. {MAX_SCHAUPLAETZE}: ein Hauptschauplatz, Einstellungen statt Orte wechseln.")
+    return f
 
 
 def frames(mp4, sek=1.6):
