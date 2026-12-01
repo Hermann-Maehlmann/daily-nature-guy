@@ -1453,5 +1453,62 @@
   "schauplaetze": [
    "wohnzimmer"
   ]
+ },
+ {
+  "datum": "2026-12-01",
+  "thema": "Hausspinnen rausbringen tötet sie oft: <5 % der Spinnen im Haus waren je draußen, Hausspinnen-Arten leben seit der Römerzeit in Gebäuden, viele sterben draußen (v. a. im Winter); Tipp: in Garage/Keller umsetzen (Comedy-Story, 3D Look v3, nur Englisch)",
+  "titel": "Putting Spiders Outside Often Kills Them",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-01T16:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3094914300814117057",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=172527046150344489",
+  "quelle": "Burke Museum (Rod Crawford, Spider Myths); National Geographic 2024; Live Science",
+  "kategorie": "haus-kueche",
+  "format": "comedy",
+  "look": "3d",
+  "sprachen": {
+   "tiktok": "en",
+   "youtube": "en"
+  },
+  "tierart": "spinne",
+  "dauer_s": 25.3,
+  "youtube_titel": "Should You Put Spiders Outside? 🕷️ #shorts",
+  "opener_stil": "wetterbericht",
+  "erstes_bild": "Großes Wasserglas knallt von oben über eine Winkelspinne auf dem Flurboden, Kamera rast heran, Beine zappeln, Schnee weht rein, roter Stempel GOTCHA! ab Bild 1",
+  "erste_sekunde": {
+   "cover": true,
+   "cover_sprung": 11.6,
+   "hell": 186.1,
+   "kontrast": 43.4,
+   "bewegung": 5.02,
+   "still_bilder": 0,
+   "ton_start_s": 0.0,
+   "bestanden": true
+  },
+  "rate_frage": {
+   "frage": "How many house spiders ever lived outside?",
+   "optionen": [
+    "A  Most of them",
+    "B  Under 1 in 20"
+   ],
+   "richtig": 1,
+   "koeder": 0,
+   "aufloesung_beat": 6
+  },
+  "hook_typ": "behauptung",
+  "stimme": "liam",
+  "stimme_tempo": 1.12,
+  "viral_bausteine": true,
+  "einsatz": {
+   "verlust": "Oma kommt zu Besuch und hasst Spinnen",
+   "frist": "5 Minuten (Wanduhr und Countdown 5:00 im Bild)"
+  },
+  "finte": "Rudi ist sicher, dass die Spinne vor der Kälte reingekommen ist (also Antwort A), und kippt sie selbstbewusst in den Schnee, bevor die EXPECTED/ACTUALLY-Karte B zeigt.",
+  "rehook_beat": 5,
+  "callback": "Letztes Bild ist wieder die Glas-Knall-Einstellung vom Anfang, aber jetzt trägt die Spinne Rudis rote Bommelmütze und auf dem Glas klebt das Schild GARAGE.",
+  "schauplaetze": [
+   "Rudis Flur",
+   "Haustür im Schnee"
+  ]
  }
 ]

@@ -1,0 +1,93 @@
+{
+ "titel": "Putting Spiders Outside Often Kills Them",
+ "thumbnail": "Kindness that *kills*",
+ "hook_typ": "behauptung",
+ "hook": "OUTSIDE\nKILLS IT",
+ "key": "#ffd84d",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "opener_stil": "wetterbericht",
+ "erstes_bild": "Großes Wasserglas knallt von oben über eine Winkelspinne auf dem Flurboden, Kamera rast heran, Beine zappeln, Schnee weht rein, roter Stempel GOTCHA! ab Bild 1",
+ "schauplaetze": [
+  "Rudis Flur",
+  "Haustür im Schnee"
+ ],
+ "einsatz": {
+  "verlust": "Oma kommt zu Besuch und hasst Spinnen",
+  "frist": "5 Minuten (Wanduhr und Countdown 5:00 im Bild)"
+ },
+ "rate_frage": {
+  "frage": "How many house spiders ever lived outside?",
+  "optionen": [
+   "A  Most of them",
+   "B  Under 1 in 20"
+  ],
+  "richtig": 1,
+  "koeder": 0,
+  "aufloesung_beat": 6
+ },
+ "finte": "Rudi ist sicher, dass die Spinne vor der Kälte reingekommen ist (also Antwort A), und kippt sie selbstbewusst in den Schnee, bevor die EXPECTED/ACTUALLY-Karte B zeigt.",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild ist wieder die Glas-Knall-Einstellung vom Anfang, aber jetzt trägt die Spinne Rudis rote Bommelmütze und auf dem Glas klebt das Schild GARAGE.",
+ "quelle": "Burke Museum (Rod Crawford, Spider Myths), National Geographic",
+ "sceneFile": "2026-12-01-spider-outside-szenen.js",
+ "beats": [
+  {
+   "say": "Putting house spiders outside often *kills* them.",
+   "scene": {
+    "shot": "sHook"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "Forecast: minus five. Rudi evicts the *spider* anyway.",
+   "scene": {
+    "shot": "sForecast"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "\"Go home!\" says Rudi. \"This IS *home!*\"",
+   "scene": {
+    "shot": "sDoor"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Guess: how many house spiders were ever outside? A or B?",
+   "scene": {
+    "shot": "sQuiz"
+   },
+   "sfx": "soft"
+  },
+  {
+   "say": "Rudi picks A. Into the *snow!*",
+   "scene": {
+    "shot": "sSnow"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Why's it shivering? Its family's lived indoors since *Rome.*",
+   "scene": {
+    "shot": "sRome"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "B! Under one in twenty. It's a *homebody,* like you.",
+   "scene": {
+    "shot": "sReveal"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Garage? Fine. Share this with every spider *rescuer:*",
+   "scene": {
+    "shot": "sLoop"
+   },
+   "sfx": "soft"
+  }
+ ]
+}
