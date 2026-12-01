@@ -1,0 +1,94 @@
+{
+ "titel": "Your Cat Never Meows At Other Cats",
+ "thumbnail": "Who's it *for?*",
+ "voice": "bm_george",
+ "speed": 1.1,
+ "hook": "NOT FOR\nOTHER CATS",
+ "key": "#ffd84d",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "lang": "en",
+ "hook_typ": "behauptung",
+ "opener_stil": "countdown",
+ "erstes_bild": "Graue Katze Luna groß im Bild mitten im Miauen mit offenem Maul zu Rudi am Laptop, Kamera schiebt schnell heran, roter MEOW!-Stempel ab Bild 1",
+ "schauplaetze": [
+  "wohnzimmer"
+ ],
+ "einsatz": {
+  "verlust": "Rudis Job-Interview per Videocall",
+  "frist": "10 Minuten"
+ },
+ "rate_frage": {
+  "frage": "Who do grown cats meow at?",
+  "optionen": [
+   "A  Other cats",
+   "B  Humans"
+  ],
+  "richtig": 1,
+  "koeder": 0,
+  "aufloesung_beat": 6
+ },
+ "finte": "Rudi holt Luna einen Kater als Gesprächspartner und tippt selbstsicher auf A, die zwei Katzen sitzen sich gegenüber, als würden sie gleich plaudern",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild ist wieder die Laptop-Einstellung vom Anfang, aber jetzt miaut Rudi selbst ins laufende Interview und Luna schaut entsetzt zur Kamera",
+ "sceneFile": "2026-12-01-cat-meow-szenen.js",
+ "beats": [
+  {
+   "say": "Your cat never meows at other cats.",
+   "scene": {
+    "shot": "mHook"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "Rudi's interview starts in ten minutes, and Luna won't stop *meowing.*",
+   "scene": {
+    "shot": "mClock"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So he gets her a friend. \"Talk to *him!*\"",
+   "scene": {
+    "shot": "mFriend"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Guess: who do grown cats meow at? A or *B?*",
+   "scene": {
+    "shot": "mQuiz"
+   },
+   "sfx": "soft"
+  },
+  {
+   "say": "Luna just hisses. Zero *meows.*",
+   "scene": {
+    "shot": "mHiss"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "So why does she meow at *all?*",
+   "scene": {
+    "shot": "mRehook"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "B! Humans. You're basically her *mom.*",
+   "scene": {
+    "shot": "mReveal"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Now Rudi meows on calls. Send this to a cat owner, because...",
+   "scene": {
+    "shot": "mLoop"
+   },
+   "sfx": "soft"
+  }
+ ]
+}

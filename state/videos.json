@@ -1396,5 +1396,62 @@
    ],
    "richtig": 0
   }
+ },
+ {
+  "datum": "2026-12-01",
+  "thema": "Erwachsene Katzen miauen kaum andere Katzen an, nur Menschen; Kätzchen miauen die Mutter an, unter Katzen Fauchen/Knurren/Körpersprache (ASPCA, Cats Protection) (Comedy-Story, 3D Look v3, nur Englisch, Viral-Bausteine)",
+  "titel": "Your Cat Never Meows At Other Cats",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-01T10:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3025618702495431885",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6884403704555850695",
+  "tiktok_url": "https://www.tiktok.com/@dailynatureguy/video/7714260098792574230",
+  "youtube_url": "https://www.youtube.com/shorts/S5k7h_hHCWg",
+  "quelle": "ASPCA (Meowing and Yowling); Cats Protection",
+  "kategorie": "haustier",
+  "format": "comedy",
+  "look": "3d",
+  "sprachen": {
+   "tiktok": "en",
+   "youtube": "en"
+  },
+  "tierart": "katze",
+  "dauer_s": 24.8,
+  "youtube_titel": "Why Does My Cat Meow At Me But Not Other Cats? 🐱 #shorts",
+  "hook_typ": "behauptung",
+  "stimme": "liam",
+  "viral_bausteine": true,
+  "opener_stil": "countdown",
+  "erstes_bild": "Graue Katze Luna groß im Bild mitten im Miauen mit offenem Maul zu Rudi am Laptop, Kamera schiebt schnell heran, roter MEOW!-Stempel ab Bild 1",
+  "erste_sekunde": {
+   "cover": true,
+   "cover_sprung": 11.7,
+   "hell": 192.3,
+   "kontrast": 36.3,
+   "bewegung": 2.95,
+   "still_bilder": 5,
+   "ton_start_s": 0.0,
+   "bestanden": true
+  },
+  "rate_frage": {
+   "frage": "Who do grown cats meow at?",
+   "optionen": [
+    "A  Other cats",
+    "B  Humans"
+   ],
+   "richtig": 1,
+   "koeder": 0,
+   "aufloesung_beat": 6
+  },
+  "einsatz": {
+   "verlust": "Rudis Job-Interview per Videocall",
+   "frist": "10 Minuten"
+  },
+  "finte": "Rudi holt Luna einen Kater als Gesprächspartner und tippt selbstsicher auf A, die zwei Katzen sitzen sich gegenüber, als würden sie gleich plaudern",
+  "rehook_beat": 5,
+  "callback": "Letztes Bild ist wieder die Laptop-Einstellung vom Anfang, aber jetzt miaut Rudi selbst ins laufende Interview und Luna schaut entsetzt zur Kamera",
+  "schauplaetze": [
+   "wohnzimmer"
+  ]
  }
 ]
