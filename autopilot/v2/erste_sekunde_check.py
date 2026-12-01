@@ -145,6 +145,32 @@ def viral_pruefen(d, beats):
         f.append("Feld „schauplaetze“ fehlt (Liste der Orte, höchstens 2).")
     elif len(orte) > MAX_SCHAUPLAETZE:
         f.append(f"{len(orte)} Schauplätze ({', '.join(map(str, orte))}), max. {MAX_SCHAUPLAETZE}: ein Hauptschauplatz, Einstellungen statt Orte wechseln.")
+    f += dopamin_pruefen(d, texte, rf, ab)
+    return f
+
+
+def dopamin_pruefen(d, texte, rf, ab):
+    """Dopamin-Loop (@jonas.social, Hermann 1.12.2026): Einsatz, Finte, Rehook. Siehe AUTOPILOT.md Bausteine 8–10."""
+    f = []
+    n = len(texte)
+    e = d.get("einsatz") or {}
+    if not (isinstance(e, dict) and (e.get("verlust") or "").strip() and (e.get("frist") or "").strip()):
+        f.append("Feld „einsatz“ fehlt: {\"verlust\": was Rudi verliert, \"frist\": wie viel Zeit er hat} (Beat 0 oder 1).")
+    k, r = rf.get("koeder"), rf.get("richtig")
+    if not isinstance(k, int):
+        f.append("rate_frage.koeder fehlt: Index der Antwort, die fast alle tippen und die falsch ist (Finte).")
+    elif k == r:
+        f.append("rate_frage.koeder ist die richtige Antwort. Der Köder muss falsch sein.")
+    if len((d.get("finte") or "").split()) < 6:
+        f.append("Feld „finte“ fehlt/zu kurz: in einem Satz, wo die Geschichte auf den Köder lenkt (Auflösung mit EXPECTED/ACTUALLY-Karte).")
+    rh = d.get("rehook_beat")
+    if not isinstance(rh, int) or not 0 < rh < n:
+        f.append("Feld „rehook_beat“ fehlt: Beat, in dem eine neue offene Frage aufgeht (der zweite Hook als Frage).")
+    else:
+        if isinstance(ab, int) and rh >= ab:
+            f.append(f"Rehook in Beat {rh} kommt nicht vor der Auflösung (Beat {ab}). Die neue Frage muss aufgehen, solange die Rate-Frage noch offen ist.")
+        if "?" not in texte[rh]:
+            f.append(f"Rehook-Beat {rh} enthält keine Frage: {texte[rh]!r}")
     return f
 
 
