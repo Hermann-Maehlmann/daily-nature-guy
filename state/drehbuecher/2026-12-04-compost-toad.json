@@ -1,0 +1,93 @@
+{
+ "titel": "Why You Should Never Turn Your Compost In Winter",
+ "thumbnail": "Toad *inside!*",
+ "hook_typ": "why",
+ "hook": "WHY NOT IN\nWINTER?",
+ "key": "#ffd84d",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "opener_stil": "naturdoku-fluestern",
+ "erstes_bild": "Eine Grabegabel knallt von oben in den Komposthaufen, Erde spritzt, direkt daneben schießt der Kopf einer Erdkröte mit riesigen Kupferaugen aus dem Kompost, Kamera rast heran, Stempel THUNK! ab Bild 1",
+ "schauplaetze": [
+  "Garten am Komposthaufen",
+  "Querschnitt durch den Kompost"
+ ],
+ "einsatz": {
+  "verlust": "Pokal beim Gartenwettbewerb (Rudi braucht frische Erde fürs Beet)",
+  "frist": "Jury kommt um 12:00 (Uhr 11:58 und Pokal im Bild)"
+ },
+ "rate_frage": {
+  "frage": "Who else sleeps in a winter compost heap?",
+  "optionen": [
+   "A  Just worms",
+   "B  Frogs & lizards"
+  ],
+  "richtig": 1,
+  "koeder": 0,
+  "aufloesung_beat": 6
+ },
+ "finte": "Rudi ist sich sicher, dass nur Würmer drin wohnen (A), sagt es laut mit Stempel JUST WORMS! und gräbt weiter, bevor der Querschnitt Frosch und Blindschleiche zeigt und die EXPECTED/ACTUALLY-Karte B bestätigt.",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild ist wieder die Gabel-Einstellung vom Anfang, aber die Gabel steckt jetzt mit Schild DO NOT DISTURB neben dem Haufen und die Kröte schläft zugedeckt unter einem Laubblatt.",
+ "quelle": "Froglife (compost heaps, hibernation advice)",
+ "sceneFile": "2026-12-04-compost-toad-szenen.js",
+ "beats": [
+  {
+   "say": "Why should you never turn your compost in *winter?*",
+   "scene": {
+    "shot": "cHook"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "Shh. Wild Rudi hunts *soil.* Judges at noon.",
+   "scene": {
+    "shot": "cRudi"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "\"Hey!\" says the toad. \"I was *sleeping!*\"",
+   "scene": {
+    "shot": "cTalk"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Guess: who else sleeps in there? A or B?",
+   "scene": {
+    "shot": "cQuiz"
+   },
+   "sfx": "soft"
+  },
+  {
+   "say": "Rudi says worms. He keeps *digging.*",
+   "scene": {
+    "shot": "cDig"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Why won't it flee? Too *cold* to move.",
+   "scene": {
+    "shot": "cCold"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "B! Frogs, slow worms, all asleep till *spring.*",
+   "scene": {
+    "shot": "cReveal"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Leave yours alone. Send this to every *gardener:*",
+   "scene": {
+    "shot": "cLoop"
+   },
+   "sfx": "soft"
+  }
+ ]
+}

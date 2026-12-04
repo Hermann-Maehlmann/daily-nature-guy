@@ -1,1514 +1,1571 @@
 [
- {
-  "datum": "2026-11-10T09:19:00+01:00",
-  "thema": "Pistolenkrebs: Kavitationsblase so heiß wie die Sonnenoberfläche",
-  "titel": "Shrimp Hotter Than The Sun",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-10T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5158329376294613477",
-  "quelle": "Lohse, Schmitz & Versluis, Nature 413 (2001), doi:10.1038/35097152",
-  "hinweis": "veröffentlicht, aber ruckelige Version (alter Renderer)"
- },
- {
-  "datum": "2026-11-10T09:19:00+01:00",
-  "thema": "Bombardierkäfer: 100 °C heißes Spray, ~500 Pulse pro Sekunde",
-  "titel": "The Beetle With A Boiling Butt",
-  "status": "entwurf",
-  "geplant_fuer": "2026-11-11T18:30:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=463941626733612203",
-  "quelle": "Dean et al., Science 248 (1990), doi:10.1126/science.2349480",
-  "hinweis": "Video am 10.11. durch flüssige 30-fps-Version ersetzt, mit Thumbnail"
- },
- {
-  "datum": "2026-11-10T13:42:00+01:00",
-  "thema": "Schleimaal: Schleim quillt ~10.000-fach auf und verstopft Haikiemen",
-  "titel": "Slime That Chokes Sharks",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-10T14:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-4064854574395339505",
-  "quelle": "Zintzen et al., Scientific Reports 1:131 (2011)"
- },
- {
-  "datum": "2026-11-10T13:42:00+01:00",
-  "thema": "Zombie-Ameisen-Pilz Ophiocordyceps: Todesbiss mittags, Stiel aus dem Kopf",
-  "titel": "The Fungus That Makes Zombies",
-  "status": "entwurf",
-  "geplant_fuer": "2026-11-11T19:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5192405189485478748",
-  "quelle": "Hughes et al., BMC Ecology 11:13 (2011)"
- },
- {
-  "datum": "2026-11-10T14:15:00+01:00",
-  "thema": "Oktopus: drei Herzen, blaues Blut",
-  "titel": "Three Hearts, Blue Blood",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-10T14:30:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5346047445225980478",
-  "quelle": "National Geographic (Animals 101: Octopuses)",
-  "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
- },
- {
-  "datum": "2026-11-10T14:15:00+01:00",
-  "thema": "Bärtierchen überleben den Weltraum (FOTON-M3 2007)",
-  "titel": "Water Bears Survived Space",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-10T15:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-8026084487874328135",
-  "quelle": "Jönsson et al., Current Biology 18 (2008)",
-  "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
- },
- {
-  "datum": "2026-11-10T14:15:00+01:00",
-  "thema": "Texas-Krötenechse spritzt Blut aus den Augen",
-  "titel": "Lizard Shoots Blood From Eyes",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-10T15:30:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5404053206748383550",
-  "quelle": "Sherbrooke & Mason, Southwestern Naturalist 50 (2005)",
-  "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
- },
- {
-  "datum": "2026-11-10T14:15:00+01:00",
-  "thema": "Axolotl regeneriert Beine, Rückenmark, Herzgewebe",
-  "titel": "The Axolotl Regrows Its Body",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-10T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5272576975873753015",
-  "quelle": "Bölük et al., Developmental Dynamics 2022",
-  "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
- },
- {
-  "datum": "2026-11-10T14:15:00+01:00",
-  "thema": "Waldfrosch friert im Winter ein, Herz stoppt",
-  "titel": "The Frog That Freezes Solid",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-10T16:30:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-766996028700864528",
-  "quelle": "US National Park Service, Kobuk Valley; Layne et al., Am J Physiol 1989",
-  "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
- },
- {
-  "datum": "2026-11-10T14:15:00+01:00",
-  "thema": "Unsterbliche Qualle Turritopsis dohrnii wird wieder zum Polypen",
-  "titel": "The Jellyfish That Never Dies",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-10T17:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2787354241862091087",
-  "quelle": "AMNH; Piraino et al., Biol Bull 1996",
-  "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
- },
- {
-  "datum": "2026-11-10T14:15:00+01:00",
-  "thema": "Kuckucksküken wirft Wirtseier aus dem Nest",
-  "titel": "The Baby Bird Assassin",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-10T17:30:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-59892473352794591",
-  "quelle": "Davies, Current Biology 17 (2007), Univ. of Cambridge",
-  "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
- },
- {
-  "datum": "2026-11-10T14:15:00+01:00",
-  "thema": "Schnabeltier-Fell fluoresziert unter UV",
-  "titel": "The Platypus Glows In The Dark",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-10T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3457607961163812362",
-  "quelle": "Anich et al., Mammalia 85 (2021, online 2020)",
-  "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
- },
- {
-  "datum": "2026-11-10T14:15:00+01:00",
-  "thema": "Schützenfisch schießt Insekten mit Wasserstrahl ab",
-  "titel": "The Fish That Spits Snipes",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-10T18:30:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3984367791702915763",
-  "quelle": "Rischawy et al., Current Biology 25 (2015); BBC 2014",
-  "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
- },
- {
-  "datum": "2026-11-10T14:15:00+01:00",
-  "thema": "Leierschwanz imitiert Kettensäge und Kamera",
-  "titel": "The Bird That Sounds Like A Chainsaw",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-10T19:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=9089840177601793427",
-  "quelle": "BBC The Life of Birds (Attenborough); The Conversation 2014 (Kettenmimikry v. a. bei Vögeln in Menschenobhut)",
-  "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
- },
- {
-  "datum": "2026-11-10T15:30:00+01:00",
-  "thema": "Perlfisch lebt im After der Seegurke (Seegurken atmen durch den After)",
-  "titel": "The Fish That Lives In A Butt",
-  "status": "entwurf",
-  "geplant_fuer": "2026-11-11T19:30:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3249744983703794743",
-  "quelle": "Smithsonian Ocean"
- },
- {
-  "datum": "2026-11-10T15:30:00+01:00",
-  "thema": "Zitteraal springt aus dem Wasser, um Angreifer zu schocken (Catania 2016)",
-  "titel": "The Eel That Jumps To Shock You",
-  "status": "entwurf",
-  "geplant_fuer": "2026-11-11T20:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-6880940886676322366",
-  "quelle": "PNAS (Catania 2016)"
- },
- {
-  "datum": "2026-11-10T15:49:00+01:00",
-  "thema": "Fangschreckenkrebs: Schlag mit ~80 km/h, Kavitationsblasen, kann Aquariumglas knacken",
-  "titel": "The Shrimp That Punches Like A Bullet",
-  "status": "entwurf",
-  "geplant_fuer": "2026-11-11T20:30:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1828833893028939349",
-  "quelle": "Patek & Caldwell 2005, J Exp Biol; UT Austin Marine Science Institute"
- },
- {
-  "datum": "2026-11-10T15:49:00+01:00",
-  "thema": "Eule dreht den Kopf bis 270°, Blutreservoirs und weite Wirbelkanäle schützen Arterien",
-  "titel": "The Owl That Turns Its Head Around",
-  "status": "entwurf",
-  "geplant_fuer": "2026-11-11T21:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8959522829409339687",
-  "quelle": "de Kok-Mercado et al. 2013, Johns Hopkins Medicine (Science)"
- },
- {
-  "datum": "2026-11-10T19:28:00+01:00",
-  "thema": "Mistkäfer orientiert sich an der Milchstraße (Dacke 2013), mit Kappen nur im Kreis",
-  "titel": "The Beetle That Reads The Stars",
-  "status": "entwurf",
-  "geplant_fuer": "2026-11-11T21:30:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-9026409036300596947",
-  "quelle": "Current Biology 2013 (Dacke et al.)"
- },
- {
-  "datum": "2026-11-10T19:28:00+01:00",
-  "thema": "Seeotter halten beim Schlafen Pfoten (Raft), Kelp als Anker, Achseltasche mit Lieblingsstein",
-  "titel": "Why Sea Otters Hold Hands",
-  "status": "entwurf",
-  "geplant_fuer": "2026-11-11T22:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6325710825217475594",
-  "quelle": "NOAA Ocean Today / US FWS"
- },
- {
-  "datum": "2026-11-10T21:34:00+01:00",
-  "thema": "Zungen-Assel (Cymothoa exigua) frisst Fischzunge und ersetzt sie",
-  "titel": "This Fish's Tongue Is Alive",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-11T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7185375976132201763",
-  "quelle": "Smithsonian",
-  "stil": "gezeichnet v5 (von Hermann abgenommen)"
- },
- {
-  "datum": "2026-11-11T08:35:00+01:00",
-  "thema": "Nacktnasenwombat kotet Würfel: Darmwand mit steifen und dehnbaren Bändern formt Ecken, bis 100 Würfel pro Nacht, markiert Revier auf Steinen",
-  "titel": "The Animal That Poops Cubes",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-11T20:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-1716719999132612445",
-  "quelle": "Yang et al., Soft Matter 17 (2021) 475, doi:10.1039/d0sm01230k; BBC 2018",
-  "stil": "gezeichnet v5, Chatterbox-Stimme, 3 Prüfrunden bestanden",
-  "hinweis": "20:00 statt Bestzeit am Vormittag: 24-h-Grenze wegen Halbstunden-Aktion vom 10.11. (letzter Post 10.11. 19:00) und 2 h Abstand zur Zungen-Assel um 18:00"
- },
- {
-  "datum": "2026-11-11T12:44:00+01:00",
-  "thema": "Glasfrosch (Hyalinobatrachium): packt schlafend ~89 % der roten Blutkörperchen in die verspiegelte Leber, wird 2-3x durchsichtiger, ohne Gerinnsel",
-  "titel": "The Frog That Hides Its Blood",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-12T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8392565170053598927",
-  "quelle": "Taboada, Delia et al., Science 378 (2022) 1315"
- },
- {
-  "datum": "2026-11-11T14:37:00+01:00",
-  "thema": "Juwelwespe (Ampulex compressa): Stich in Brustganglion, dann ins Gehirn, Schabe wird Zombie ohne Fluchtwillen, Wespe führt sie am Fühler wie an der Leine in einen Bau, klebt 1 Ei ans Mittelbein, Larve frisst sie von innen",
-  "titel": "The Wasp That Walks A Zombie Roach",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-12T12:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3136300258765127956",
-  "quelle": "Scientific American (Catania 2021); Gal, Rosenberg & Libersat 2005"
- },
- {
-  "datum": "2026-11-11T19:38:00+01:00",
-  "thema": "Specht: Zunge mit Zungenbein liegt in einer Scheide unter der Haut um den Schädel, bei manchen Arten bis ins Nasenloch, bis 3x so lang wie der Schnabel, Widerhaken an der Spitze holen Larven aus Gängen",
-  "titel": "The Bird That Keeps Its Tongue On Its Head",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-12T18:15:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1228990782071194642",
-  "quelle": "Texas Parks & Wildlife (Introducing Birds: Woodpeckers); Colby College Maine Birds; WDFW Northern Flickers"
- },
- {
-  "datum": "2026-11-12T08:33:00+01:00",
-  "thema": "Igel und Milch (Mix-Stil): Igel sind laktoseintolerant, Milch macht Durchfall, im Herbst brauchen sie Fettreserven vor dem Winterschlaf; Brot kaum Nährwert; stattdessen fleischiges Katzen-/Hundefutter, zerdrückte Kekse, Wasser, Laubhaufen",
-  "titel": "Never Give Hedgehogs Milk",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-12T20:15:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-983458569605395528",
-  "quelle": "RSPCA, Hedgehogs in your garden; Scottish SPCA, What do hedgehogs eat?",
-  "netzwerke": [
-   "tiktok",
-   "youtube"
-  ]
- },
- {
-  "datum": "2026-11-12T12:27:00+01:00",
-  "thema": "Goldfisch-Gedächtnis (Mix-Stil): 3-Sekunden-Gedächtnis ist ein Mythos; Plymouth University (Phil Gee) Hebel-Futter-Versuch, Futter nur 1 Stunde am Tag; Erinnerungen über Monate; Culum Brown (Macquarie): tausende Studien; bis 20 Jahre alt; Glaskugel zu klein und schnell schmutzig; Tipp: Aquarium ab 50 Liter mit Filter, Pflanzen, Verstecke",
-  "titel": "Goldfish Don't Forget In 3 Seconds",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-13T10:15:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4069463040141511551",
-  "quelle": "Live Science 2021 (Culum Brown, Macquarie University); Guardian 2003 (Phil Gee, Plymouth University); RSPCA Australia Goldfish care"
- },
- {
-  "datum": "2026-11-12T14:38:00+01:00",
-  "thema": "Regenwurm halbieren (Mix-Stil): ergibt keine zwei Würmer; Kopfende mit Gürtel (Clitellum) kann überleben und oft nur einen kurzen Schwanz nachbilden, wenn hinter dem Gürtel geschnitten; Schwanzende bildet keinen Kopf und stirbt; vorne Mund, Gehirn, fünf Herzen; Tipp: mit Grabegabel statt Spaten langsam graben, Würmer auf feuchte Erde in den Schatten legen",
-  "titel": "Cut A Worm In Half? Not Two Worms",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-14T11:50:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=653326487391521666",
-  "quelle": "Live Science 2013 (Will Two Worms Grow from a Worm Cut in Half?); BBC Science Focus; Iowa DNR 2018",
-  "netzwerke": [
-   "tiktok",
-   "youtube"
-  ],
-  "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade (Limit-Fehler 13.11.)"
- },
- {
-  "datum": "2026-11-12T19:35:00+01:00",
-  "thema": "Amsel-Ästling am Boden (Mix-Stil): Jungvögel mit Federn, die hüpfen, sind Ästlinge (Fledglings), verlassen das Nest absichtlich vor dem Fliegen, wenige Tage bis eine Woche am Boden, Eltern in der Nähe füttern weiter; Audubon (Melanie Furr): 80 % der eingelieferten Jungvögel 'basically just been kidnapped'; Mythos 'Mutter verstößt angefasstes Küken' falsch (Cornell); Tipp: in Ruhe lassen, Katzen/Hunde fernhalten, bei Gefahr in nahen Busch in Hörweite, nackten Nestling zurück ins Nest",
-  "titel": "Stop Rescuing Baby Birds",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-14T14:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-1289635175014642939",
-  "quelle": "Audubon Magazine 2018; RSPB; Cornell Lab All About Birds",
-  "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade (Limit-Fehler 13.11.)"
- },
- {
-  "datum": "2026-11-13T08:36:00+01:00",
-  "thema": "Wespe nicht erschlagen (Mix-Stil): zerdrückte Wespe setzt aus der Giftblase einen Alarmstoff frei, der Wächter am Nest zum Angriff ruft (Peter Landolt, USDA/WSU); Wespen können anders als Honigbienen mehrmals stechen (OSU Extension); Wespenaugen reagieren auf plötzliche Bewegung, Fuchteln macht es schlimmer (BBC Science Focus); meist wollen sie nur Zucker; Tipp: ruhig bleiben, langsam weggehen, Getränk abdecken, drinnen unter Glas fangen und draußen freilassen",
-  "titel": "Never Swat A Wasp",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-14T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2572928630048705112",
-  "quelle": "WSU Insider 2013 (Peter Landolt, USDA), BBC Science Focus, Oklahoma State University Extension EPP-7305",
-  "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade (Limit-Fehler 13.11.)"
- },
- {
-  "datum": "2026-11-13T12:32:00+01:00",
-  "thema": "Kaninchen und Karotten (Mix-Stil): Karotten sind zuckerreich, nur seltene Leckerei; Wildkaninchen grasen 6-8 h/Tag; Zähne wachsen ständig, Heu/Gras schleift sie ab; zu viele Karotten -> Gewicht und Verdauungsprobleme; RSPCA-Zitat 'carrots aren't the main source of food for rabbits – nor should they be'; Tipp: Heu so groß wie das Kaninchen täglich, 85 % Heu/Gras, 10 % Blattgrün, 5 % Pellets, Karottengrün statt Karotte",
-  "titel": "Carrots Are Candy For Rabbits",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-14T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-668809590910533340",
-  "quelle": "RSPCA (What do rabbits eat?), RSPCA Australia, PDSA",
-  "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade; Hermann wollte heute mehr Posts (Ausnahme von 4/24h)"
- },
- {
-  "datum": "2026-11-13T16:29:00+01:00",
-  "thema": "Marienkäfer-Punkte (Mix-Stil): Punkte zeigen nicht das Alter; Marienkäfer leben ca. 1 Jahr; frisch geschlüpft ohne Punkte, Punkte erscheinen in etwa einem Tag und bleiben lebenslang gleich; Punkte zeigen die Art (2-, 7-, 14-, 22-Punkt), 46 Arten in UK; Rot = Warnfarbe, schmeckt Vögeln schlecht; Reflexbluten gelbe Flüssigkeit aus den Beingelenken; Tipp: überwinternde Käfer im Haus nicht aufsaugen, sanft nach draußen an einen Holzstapel bringen; im Frühling fressen sie Blattläuse",
-  "titel": "Ladybug Spots Don't Show Age",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-14T22:15:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8464025661002957352",
-  "quelle": "Sussex Wildlife Trust (Lovely Ladybirds, 2024), Natural History Museum, Buglife, Wildlife Trusts",
-  "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade; Hermann wollte heute mehr Posts (Ausnahme von 4/24h)"
- },
- {
-  "datum": "2026-11-13T19:32:00+01:00",
-  "thema": "Schmetterlingsflügel anfassen (Mix-Stil): Berühren tötet nicht; 'Staub' sind Schuppen (bis >1 Mio), gehen bei jedem Flug verloren; Monarch-Versuch 2017 ohne Schuppen flog weiter (Physics Today); Lepidopterists' Society 'It is most definitely NOT true'; alte zerfledderte Falter fliegen weiter (WSU); Schuppen machen Farben für Partnerwahl/Feindabwehr; Flügelspitzen können beim Kneifen brechen (Florida Museum); Tipp: nicht greifen, auf Finger klettern lassen und hinaustragen",
-  "titel": "Touching Butterflies Won't Kill Them",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-14T20:15:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-8767061194606819704",
-  "quelle": "The Lepidopterists' Society FAQ; Physics Today 2023; Library of Congress; WSU; Florida Museum",
-  "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade (Limit-Fehler 13.11.)"
- },
- {
-  "datum": "2026-11-14T08:36:00+01:00",
-  "thema": "Hunde sehen nicht schwarzweiß (Mix-Stil): Mythos geht auf Will Judy 1937 zurück ('highlights of black and gray'); Neitz 1989 (UC Santa Barbara) zeigte: Hunde sehen Blau und Gelb; 2 statt 3 Zapfenarten; Rot/Grün wirken graubraun; AKC: Rasen sieht aus wie 'a field of dead hay'; rote Bälle verschwinden im Gras, Hund sucht mit der Nase; mehr Stäbchen = besser im Dämmerlicht, Bewegung; Tipp: blaue/gelbe Spielzeuge",
-  "titel": "Dogs Don't See In Black And White",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-15T12:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1435471269391647997",
-  "quelle": "American Kennel Club (akc.org, Can Dogs See Color?); Scientific American 2023; VCA",
-  "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade (Limit-Fehler 13.11.)"
- },
- {
-  "datum": "2026-11-14T12:29:00+01:00",
-  "thema": "Katzen-Schnurren (Mix-Stil): Schnurren heißt nicht immer glücklich; meist positiv (Mikel Delgado, Live Science: 'Ninety percent of the time'), aber auch beim Tierarzt, bei Verletzung, Geburt, Stress; 25-150 Hz (Scientific American), ähnliche Frequenzen in der Medizin zur Knochenheilung; Futter-Schnurren mit verstecktem Schrei ~380 Hz, wirkt 'more urgent and less pleasant' (McComb, Univ. Sussex, Current Biology 2009); Tipp: weiche Augen, entspannte Ohren, langsames Blinzeln = glücklich; angelegte Ohren, große Pupillen, Verstecken, nicht fressen = Tierarzt",
-  "titel": "A Purring Cat Isn't Always Happy",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-15T18:15:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3286577797314331619",
-  "quelle": "Live Science 2023; Scientific American; McComb et al., Current Biology 2009"
- },
- {
-  "datum": "2026-11-14T14:31:00+01:00",
-  "thema": "Kleidermotte (Mix-Stil): erwachsene Kleidermotten fressen nie, Mundwerkzeuge zurückgebildet, leben 2-4 Wochen von Reserven aus der Larvenzeit (NHM, Rutgers 16-28 Tage); Täter ist die weiße Larve (bis 13 mm, 1 Monat bis 2 Jahre), frisst Keratin (Wolle, Seide, Fell, Federn; nicht Baumwolle/reine Synthetik), liebt Schweiß-/Essensflecken; NHM-Zitat 'Adults do not feed ... and cause no damage to fabrics'; Motten an der Lampe meist andere Arten, Kleidermotten meiden Licht (NC State); Tipp: vor dem Einlagern waschen, luftdicht verpacken, befallene Teile eine Woche bei -20 °C einfrieren",
-  "titel": "That Moth Didn't Eat Your Sweater",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-15T20:30:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7201052248820369391",
-  "quelle": "Natural History Museum London (nhm.ac.uk Clothes moths identification guide), Rutgers/NC State Extension"
- },
- {
-  "datum": "2026-11-14T19:29:00+01:00",
-  "thema": "Eichhörnchen vergessen ihre Nüsse nicht (Mix-Stil): ein Hörnchen vergräbt bis zu 3.000 Nüsse pro Saison (Scientific American); merkt sich Verstecke über eine mentale Karte mit Landmarken; Feldversuch Macdonald 1997: Grauhörnchen gruben nach 20 Tagen in 62,5 % der Versuche innerhalb 5 cm; Fuchshörnchen sortieren nach Nussart (Chunking, Delgado & Jacobs 2017); Schein-Verstecke gegen Diebe (Smithsonian); Zitat Lisa Leaver (Univ. Exeter) 'They're not just burying a bunch of stuff and hoping ... They're strategizing quite a lot'; liegengebliebene Nüsse eher aufgegeben als vergessen (Britannica), werden Bäume; Tipp: nur ungesalzene Nüsse wie Haselnüsse in der Schale, wenig, alle paar Tage (RSPCA, Wildlife Trusts)",
-  "titel": "Squirrels Don't Forget Their Nuts",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-15T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8106601253591204079",
-  "quelle": "Scientific American 2023 (Do Squirrels Remember Where They Buried Their Nuts?)",
-  "notiz": "15.11. 10:23 mit Hermanns Okay vom Entwurf auf öffentlich 16:00 umgestellt"
- },
- {
-  "datum": "2026-11-15T08:24:00+01:00",
-  "thema": "Stubenfliege lebt nicht nur 1 Tag (Comedy-Story): erwachsene Stubenfliegen leben meist 15-25 Tage, bis 2 Monate (UF IFAS); Weibchen legt bis 500 Eier in Gelegen von 75-150; Ei bis Fliege in 7-10 Tagen; nachts inaktiv; können nicht kauen, verflüssigen Nahrung mit Speichel (Penn State); Rudi wartet die Nacht ab und verreist eine Woche -> Fliegenfamilie; Tipp: Essen abdecken, Müll leeren, Fenster öffnen",
-  "titel": "Flies Don't Live For Just One Day",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-16T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1764069629497721515",
-  "quelle": "University of Florida IFAS EENY-048; Penn State Extension"
- },
- {
-  "datum": "2026-11-15T12:56:00+01:00",
-  "thema": "Hundejahre (Comedy-Story): 1 Hundejahr = 7 Menschenjahre ist ein Mythos; AVMA-Faustregel (via AKC/UC Davis): 1. Jahr ~15, 2. Jahr +9 (~24), danach ~5 pro Jahr; große Hunde altern schneller (Senior ab 5-6); UC San Diego (Ideker, Cell Systems 2020) Epigenetik-Uhr an 104 Labradoren, Zitat 'a nine-month-old dog can have puppies'; Rudi hält einjährigen Max für ein Kleinkind -> Kinderparty (Max: cringe) -> Gute-Nacht-Geschichte (Max schleicht durch die Hundeklappe); Tipp: 15/9/5 rechnen, jährlicher Tierarztcheck",
-  "titel": "Dogs Don't Age 7 Years Per Year",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-16T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8002123953500540087",
-  "quelle": "AVMA/AKC, UC San Diego (Cell Systems 2020)"
- },
- {
-  "datum": "2026-11-15T14:26:00+01:00",
-  "thema": "Mäuse und Käse (Comedy-Story): Mäuse lieben Käse nicht besonders; Hausmäuse fressen v. a. Getreide, Samen, Obst (Univ. of Nebraska, BBC 2006 Dr David Holmes, Manchester Metropolitan University: starker Käse schreckt eher ab); Erdnussbutter ist Köder Nr. 1 (Live Science, Phifer-Rixey/Drexel; Pest-Profis); Rudi kauft stinkigsten Käse -> Falle (Maus geht zu den Keksen) -> sofagroßer Käse (Maus frisst Haferflocken); Tipp: erbsengroßer Klecks Erdnussbutter, bleistiftbreite Lücken abdichten, Müsli/Kekse in dichte Dosen",
-  "titel": "Mice Don't Actually Love Cheese",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-16T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5339213165888977850",
-  "quelle": "BBC News 2006 (Manchester Metropolitan University), Live Science 2023, Univ. of Nebraska Extension"
- },
- {
-  "datum": "2026-11-15T19:35:00+01:00",
-  "thema": "Katzen und Milch (Comedy-Story): nach dem Absetzen bilden Katzen viel weniger Laktase, viele/die meisten erwachsenen Katzen sind laktoseintolerant (PDSA, Cats Protection, Cornell, Hill's); Milchzucker gärt im Darm -> Gas, Krämpfe, Durchfall; PDSA-Zitat 'A saucer of milk for your cat is like you eating an entire 12 inch pizza'; Rudi gießt Untertasse -> kauft Kiste Milch (Katzenklo besetzt) -> holt eine Kuh (gleiches Bauchweh); Tipp: frisches Wasser, Katzenmilch nur selten",
-  "titel": "Your Cat Shouldn't Drink Milk",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-16T21:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6609263464750795394",
-  "quelle": "PDSA Vet Q&A; Cats Protection; Cornell Feline Health Center"
- },
- {
-  "datum": "2026-11-16T08:49:00+01:00",
-  "thema": "Kröten und Warzen (Comedy-Story): Kröten machen keine Warzen, Warzen kommen von einem menschlichen Virus (HPV); Buckel sind Hautdrüsen, Ohrdrüsen (Parotiden) hinter den Augen geben bitteres Gift ab, Hunde schäumen nach Kröten-Biss (Virginia DWR); Burke Museum 'No, there are no amphibians that give you warts'; eine Amerikanische Kröte frisst bis 10.000 Insekten pro Sommer (Virginia DWR), Erdkröte frisst Schnecken (Wildlife Trusts); Rudi mit Ofenhandschuhen (Kröte hüpft in den Gummistiefel) -> Wassergraben ums Haus (Krötenpoolparty); Tipp: in Ruhe lassen, Hände waschen, Hund fernhalten",
-  "titel": "Toads Don't Give You Warts",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-17T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-159229937627479165",
-  "quelle": "Burke Museum (Frog myths), Virginia DWR, The Wildlife Trusts"
- },
- {
-  "datum": "2026-11-16T12:30:00+01:00",
-  "thema": "Ohrwurm und Ohren (Comedy-Story): Ohrwürmer krabbeln nicht in Ohren und legen keine Eier ins Gehirn; Name aus europäischem Aberglauben, wörtlich 'ear creature' (Penn State); Virginia Tech Insect ID Lab 'This belief is totally unfounded'; Zangen zu schwach, um Menschen wirklich zu kneifen, beim Männchen gebogen, beim Weibchen gerade (VT, UMN); Weibchen bewacht 20-50 Eier und putzt sie (OSU, Clemson, NC State); fressen Blattläuse, auch Dahlien-Blüten (RHS); Rudi schläft mit Ohrenschützern (Ohrwurm frisst draußen Blumen) -> Raumhelm (Ohrwurm frisst Blattläuse); Tipp: umgedrehter Blumentopf mit Stroh am Stab, morgens ausschütteln, an Obstbäume umsiedeln (RHS)",
-  "titel": "Earwigs Don't Crawl Into Your Ears",
-  "status": "entwurf",
-  "geplant_fuer": "2026-12-01T13:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7904620688189010157",
-  "quelle": "Virginia Tech VCE 3101-1527; Penn State Extension; RHS",
-  "look": "2d",
-  "notiz": "17.11.2026 auf Hermanns Wunsch aus dem Plan genommen (3D startet sofort), als Entwurf behalten"
- },
- {
-  "datum": "2026-11-16T14:39:00+01:00",
-  "thema": "Fledermäuse sind nicht blind (Comedy-Story): alle Fledermäuse können sehen (Smithsonian, BCI 'First things first – bats are NOT blind!'); Netzhaut mit 300.000-800.000 Stäbchen/mm² vs. Mensch ~150.000 (BCI); Echoortung: rufen und hören auf das Echo (Bat Conservation Trust); Zwergfledermaus passt in eine Streichholzschachtel, frisst leicht 3.000 Insekten pro Nacht (Wildlife Trusts); 1.400+ Arten; Rudi bastelt Brille (Fledermaus fängt Motte ohne) -> Blindenhund (Fledermaus fliegt Kreise um ihn, Hund arbeitslos); Tipp: Fledermauskasten aufhängen, nie mit bloßen Händen anfassen",
-  "titel": "Bats Aren't Actually Blind",
-  "status": "entwurf",
-  "geplant_fuer": "2026-12-01T13:10:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3979603032089643844",
-  "quelle": "Bat Conservation International, Smithsonian, Wildlife Trusts",
-  "look": "2d",
-  "notiz": "17.11.2026 auf Hermanns Wunsch aus dem Plan genommen (3D startet sofort), als Entwurf behalten"
- },
- {
-  "datum": "2026-11-16T19:29:00+01:00",
-  "thema": "Trockene Hundenase heißt nicht krank (Hund Max + Rudi, Comedy-Story)",
-  "titel": "A Dry Dog Nose Doesn't Mean Sick",
-  "status": "entwurf",
-  "geplant_fuer": "2026-12-01T13:20:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4080876181386776572",
-  "quelle": "University of Melbourne (Dr Leonie Richards), VCA, AKC, Texas A&M",
-  "look": "2d",
-  "notiz": "17.11.2026 auf Hermanns Wunsch aus dem Plan genommen (3D startet sofort), als Entwurf behalten"
- },
- {
-  "datum": "2026-11-16T19:47:00+01:00",
-  "thema": "Schwanzwedeln heißt nicht glücklich (Comedy-Story, ERSTES 3D-VIDEO, A/B-Test 3D vs. 2D): Wedeln zeigt nur Erregung, nicht Freude (AKC: 'a wagging tail simply indicates that the dog is emotionally aroused'); Wedeln mehr nach rechts bei Besitzer/entspannt, nach links bei fremdem dominanten Hund/gestresst (Quaranta et al., Current Biology 2007); hoher steifer schneller Schwanz = Warnung (VCA, PetMD); Rudi will umarmen -> Wag-o-Meter zeigt 'super happy', Hund knurrt -> Ritterrüstung; Tipp: ganzen Hund lesen, locker+wackelig = ok, steif+starr = Abstand",
-  "titel": "Why A Wagging Tail Doesn't Mean Happy",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-16T21:30:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=197066385516283019",
-  "quelle": "AKC; Quaranta et al., Current Biology 2007; VCA Hospitals",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 36.7,
-  "youtube_titel": "Does A Wagging Tail Mean A Dog Is Happy? 🐶 #shorts"
- },
- {
-  "datum": "2026-11-17T08:44:00+01:00",
-  "thema": "Schnecken kommen zurück (Comedy-Story, 3D): Gartenschnecken haben Heimfinde-Instinkt, finden aus ~10 m zurück (Ruth Brooks & Dave Hodgson, Univ. Exeter 2010); David Dunstan (QMUL) markierte 2001 416 Schnecken mit weißem Punkt, warf sie 1385-mal ~5 m über die Gartenmauer, ~75 % kamen zurück, Rekord 17 Punkte; 20 m weit weg (Nachbar) kamen nur 3 von 151 zurück (New Scientist 2014, Physica Scripta 2014); Zitat Dunstan 'When we moved them 20 metres, almost none came back.'; RHS-Umfrage: jeder fünfte UK-Gärtner wirft Schnecken in Nachbars Garten; Rudi malt Punkt + wirft über Zaun (zurück) -> Riesenmauer (Schnecke klettert drüber); Tipp: 20 m weit in eine Wildecke tragen, nicht zum Nachbarn",
-  "titel": "Why Your Snails Keep Coming Back",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-17T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7736934399711922966",
-  "quelle": "Queen Mary University of London / University of Exeter (Dunstan & Hodgson, Physica Scripta 2014), New Scientist",
-  "kategorie": "garten",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 36.5,
-  "youtube_titel": "Do Snails Come Back If You Throw Them Away? 🐌 #shorts",
-  "notiz": "17.11.2026 auf Hermanns Wunsch von 18.11. 10:00 auf heute 16:00 vorgezogen"
- },
- {
-  "datum": "2026-11-17T12:03:00+01:00",
-  "thema": "Katze und Anstarren (Comedy-Story, 3D): langes Anstarren wirkt auf Katzen bedrohlich (Pilotversuche in Humphrey et al. 2020: direkter Blickkontakt kann als Drohung wirken); Slow Blink = 'Katzenlächeln'; Univ. of Sussex/Portsmouth, Scientific Reports 2020: 21 Katzen aus 14 Haushalten blinzelten öfter zurück, wenn Besitzer langsam blinzelten; 24 Katzen: eher Annäherung an Fremde nach Slow Blink; Zitat McComb 'Try narrowing your eyes at them as you would in a relaxed smile'; Rudi starrt -> Riesen-Grinsen (Katze versteckt sich hinterm Sofa) -> Thunfisch-Turm (frisst und geht); Tipp: Augen verengen, 2 s schließen",
-  "titel": "Why Your Cat Walks Away When You Stare",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-17T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7361935168732182852",
-  "quelle": "University of Sussex (Humphrey & McComb, Scientific Reports 2020), BBC Newsround",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 35.9,
-  "youtube_titel": "Why Does My Cat Walk Away When I Stare? 🐱 #shorts",
-  "notiz": "17.11.2026 auf Hermanns Wunsch (3D schon heute) außerhalb des Autopilot-Laufs gebaut"
- },
- {
-  "datum": "2026-11-17T12:40:00+01:00",
-  "thema": "Kaninchen hochheben (Comedy-Story, 3D): Kaninchen sind Beutetiere, Hochheben fühlt sich an wie von einem Greifvogel gepackt (PDSA, RSPCA); Vet Times (Guen Bradbury 2016) 'being lifted off the ground is usually a precursor to death'; Kaninchen, die oft hochgehoben werden, kommen seltener freiwillig zum Besitzer (Mullan & Main 2007); 'Trancing'/auf den Rücken legen = Totstellen (tonische Immobilität), Stress, Herzfrequenz und Corticosteron steigen (RSPCA); Rudi hebt sanft auf Kissen (Kaninchen schießt weg) -> Kaninchen-Aufzug (versteckt sich im Karton); Tipp: auf den Boden setzen, Kaninchen kommen lassen",
-  "titel": "Why Your Bunny Hates Being Picked Up",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-17T21:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5348746522796472171",
-  "quelle": "RSPCA, PDSA, Vet Times, Mullan & Main 2007",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 33.8,
-  "youtube_titel": "Why Does My Rabbit Hate Being Picked Up? 🐰 #shorts"
- },
- {
-  "datum": "2026-11-17T14:44:00+01:00",
-  "thema": "Meisenknödel im Netz (Comedy-Story, 3D): RSPB 'Never put out any food in mesh bags' – Netze können Füße einklemmen und Beine brechen, Spechte mit Widerhaken-Zunge bleiben mit dem Schnabel hängen; BTO: Blau-/Kohlmeisen verlieren bis 5 % Körpergewicht über Nacht, brauchen Fett im Winter; Rudi hängt Knödel im Netz (Meise hängt fest) -> 50 Netze (Rudi als Vogel-Rettung auf der Leiter); Tipp: Netz abschneiden, Metall-Knödelhalter",
-  "titel": "Why Fat Ball Nets Hurt Garden Birds",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-18T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-1403540085485646501",
-  "quelle": "RSPB, BTO",
-  "kategorie": "garten",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 32.0,
-  "youtube_titel": "Are Fat Ball Nets Bad For Birds? 🐦 #shorts"
- },
- {
-  "datum": "2026-11-17T19:40:00+01:00",
-  "thema": "Hamsterball (Comedy-Story, 3D): RSPCA rät von Hamsterbällen ab ('the RSPCA does not recommend their use'): Hamster sehen sehr schlecht, erkunden mit Tast-, Geruchs- und Hörsinn, Ball blockiert das; im Ball kein Zugang zu Futter, Wasser, Nest, Zusammenstöße mit Möbeln stressen, Pfoten können in Luftschlitzen hängen bleiben; wilde Hamster laufen bis zu 5 Meilen pro Nacht (RSPCA); Laufrad massiv, mind. 30 cm für Syrer (PDSA), alten Ball ohne Deckel als Versteck/Bett nutzen (Woodgreen); Rudi polstert das Zimmer mit Kissen (Hamster erstarrt) -> steigt selbst in einen Riesenball (Bonk an den Tisch); Tipp: großes Laufrad, Hamster kann jederzeit absteigen",
-  "titel": "Why Your Hamster Hates Its Ball",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-18T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2870077781425343567",
-  "quelle": "RSPCA (Hamster Balls), PDSA, Woodgreen",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 33.6,
-  "youtube_titel": "Are Hamster Balls Bad For Hamsters? 🐹 #shorts"
- },
- {
-  "datum": "2026-11-18T08:37:00+01:00",
-  "thema": "Kaninchenstall zu klein (Comedy-Story, 3D): RWAF/RSPCA/PDSA-Minimum 3 m x 2 m x 1 m hoch für zwei Kaninchen (Stall + Auslauf als ein Block, ständig zugänglich); RWAF 'A Hutch Is Not Enough', Stall nie einzige Unterkunft; obere Etage eines zweistöckigen Stalls zählt NICHT zur Grundfläche (RWAF); wer nicht aufrecht stehen kann, kann eine verformte Wirbelsäule bekommen (RWAF 'Seven Sins of Small Hutches'), zu wenig Bewegung -> Übergewicht; Kaninchen am aktivsten in der Dämmerung, Auslauf jederzeit offen (PDSA); Rudi kauft Stall mit 2. Etage (Kaninchen sitzt oben, gelangweilt) -> Luxus-Stall mit Mini-TV und Kronleuchter (Kaninchen richtet sich auf, BONK); Tipp: Stall als Schlafzimmer, großer Auslauf dran, rund um die Uhr offen",
-  "titel": "Why Your Bunny's Hutch Is Too Small",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-18T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-6946803551798276760",
-  "quelle": "RWAF (Minimum Space Requirements; A Hutch Is Not Enough), RSPCA, PDSA",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 34.9,
-  "youtube_titel": "How Big Should A Rabbit Hutch Be? 🐰 #shorts"
- },
- {
-  "datum": "2026-11-18T14:04:00+01:00",
-  "thema": "Laub rechen schadet Igeln (Comedy-Story, 3D): Igel halten etwa Nov bis März/April Winterschlaf, Winternester (hibernacula) sind 'sturdy structures made from deciduous leaves' unter Hecken/Brombeeren (PTES & BHPS 2026); ca. 30 % des Körpergewichts sind Fett zu Beginn (Hedgehog Street); Stören/Aufwecken verbraucht Energiereserven (PTES & BHPS); Rudi recht alles weg (Igel kullert aus dem Haufen) -> saugt den ganzen Rasen (Igel hat nur noch ein Blatt); Tipp: Laub zu einem Haufen unter die Hecke rechen und bis zum Frühling liegen lassen",
-  "titel": "Why Raking Every Leaf Hurts Hedgehogs",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-18T21:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2832734608809018671",
-  "quelle": "PTES & BHPS, Hedgehog Street",
-  "kategorie": "garten",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 36.0,
-  "youtube_titel": "Should You Leave Leaves For Hedgehogs? 🦔 #shorts"
- },
- {
-  "datum": "2026-11-18T14:53:00+01:00",
-  "thema": "Kaninchen und Meerschweinchen zusammen halten (Comedy-Story, 3D): RSPCA rät ab – unterschiedliche Kommunikation ('Rabbits behave and communicate in very different ways to guinea pigs'), Kaninchen können Meerschweinchen mit kräftigen Hinterbeinen verletzen ('Rabbits may injure guinea pigs, either intentionally or unintentionally') und mobben; Kaninchen tragen oft Bordetella bronchiseptica, laut RSPCA 'the most common cause of respiratory disease in guinea pigs', RWAF: kann für Meerschweinchen tödlich sein; Meerschweinchen können kein Vitamin C bilden, Kaninchen schon (andere Ernährung); RWAF: bestehende stabile Paare nicht trennen; Rudi kauft dem einsamen Kaninchen ein Meerschweinchen (Geschenkkarton) -> größerer Stall (Kaninchen kickt es weg) -> Rudi als Schiedsrichter mit Pfeife und roter Karte (Meerschweinchen niest); Tipp: Kaninchen zu Kaninchen, Meerschweinchen zu Meerschweinchen",
-  "titel": "Why Your Bunny Shouldn't Live With A Guinea Pig",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-19T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7286013223525173979",
-  "quelle": "RSPCA, RWAF",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 35.1,
-  "youtube_titel": "Can Rabbits And Guinea Pigs Live Together? 🐰 #shorts"
- },
- {
-  "datum": "2026-11-18T19:50:00+01:00",
-  "thema": "Kaninchen baden (Schock, Wirbelsäule, Unterkühlung) – stattdessen bürsten, Po mit feuchtem Tuch, Tierarzt",
-  "titel": "Why You Should Never Bathe Your Bunny",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-19T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3056984353654222905",
-  "quelle": "RWAF, RSPCA, House Rabbit Society",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 33.1,
-  "youtube_titel": "Can You Give A Rabbit A Bath? 🐰 #shorts"
- },
- {
-  "datum": "2026-11-19T08:39:00+01:00",
-  "thema": "Teich-Eis nicht zerschlagen (Comedy-Story, 3D): Zerschlagen schickt Schockwellen durchs Wasser, die Wildtiere töten können, Eissplitter können die Folie durchstechen (Froglife 'Don't be tempted to smash the ice either, the shock-waves can kill wildlife and ice shards could puncture the liner'); RSPCA: nie mit Gewalt aufbrechen, kann Fischen schaden; Grasfrosch-Männchen überwintern am Teichgrund ('Male frogs lie dormant on the bottom of the pond', Froglife), atmen durch die Haut (ARC); eigentliche Gefahr: Faulgase aus verrottendem Laub unter dem Eis ('Toxic gases can build up in frozen ponds, killing fish or frogs that may be hiding at the bottom', RSPCA), Winterkill (Garden Wildlife Health); Rudi haut mit Hammer aufs Eis (Frosch und Fisch sehen Sterne) -> Presslufthammer (Loch in der Folie, Wasser läuft aus); Tipp: Topf mit heißem Wasser aufs Eis stellen und ein Loch schmelzen lassen, nie heißes Wasser drauf kippen, kein Salz",
-  "titel": "Why You Should Never Smash Your Pond Ice",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-19T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-4754499209361144322",
-  "quelle": "Froglife, RSPCA, Garden Wildlife Health",
-  "kategorie": "garten",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 32.6,
-  "youtube_titel": "Should You Break The Ice On A Pond? 🐸 #shorts"
- },
- {
-  "datum": "2026-11-19T13:03:00+01:00",
-  "thema": "Syrischer Hamster will keinen Freund (Comedy-Story, 3D): RSPCA 'Syrian and Chinese hamsters aren't naturally sociable and should always live on their own', Streit kann zu schweren Verletzungen oder Tod führen, Hamster spielen nicht mit Raufen; Feldstudie Gattermann et al. 2001 (J. Zool.) bei Aleppo: kein bewohnter Bau mit mehr als einem erwachsenen Hamster, Gänge bis 9 m; Rudi kauft dem 'einsamen' Hamster einen Kumpel im Geschenkkarton (Rauferei) -> Villa mit zwei Etagen und zwei Laufrädern (Streit ums selbe Rad) -> Freundschafts-Party mit Torte (Tortenschlacht); Tipp: ein Hamster, großer Käfig, tiefe Einstreu, du als Freund",
-  "titel": "Why Your Hamster Doesn't Want A Friend",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-19T21:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-246856137300031905",
-  "quelle": "RSPCA (Hamster company), Gattermann et al. 2001 J. Zool.",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 34.3,
-  "youtube_titel": "Can Hamsters Live Together? 🐹 #shorts"
- },
- {
-  "datum": "2026-11-19T14:57:00+01:00",
-  "thema": "Kaninchen frisst eigenen Kot (Comedy-Story, 3D): Kaninchen bilden zwei Kotsorten, harte runde Köttel und weiche Blinddarmköttel (Caecotrophe/'night droppings'), die direkt vom After gefressen werden; HRS 'Cecotrope droppings look like tiny bunches of grapes', ca. 28-30 % Rohprotein, Vitamine (B12 u. a.) aus Darmbakterien; Companion Animals eXtension: ohne sie 'could eventually become malnourished'; liegengebliebene Büschel = zu viele Pellets/Leckerli, zu wenig Heu (80 % Heu, HRS) oder Gesundheitsproblem -> Tierarzt; Rudi fegt alle Köttel weg (Kaninchen frisst direkt vom Po) -> riesiger Leckschutz-Trichter (Kaninchen hungert); Tipp: lassen, mehr Heu, bei Resten Tierarzt",
-  "titel": "Why You Shouldn't Stop Your Bunny Eating Its Poop",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-20T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7063925062600407494",
-  "quelle": "House Rabbit Society (rabbit.org/care/cecotropes), Companion Animals eXtension",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 35.7,
-  "youtube_titel": "Why Do Rabbits Eat Their Poop? 🐰 #shorts"
- },
- {
-  "datum": "2026-11-19T19:47:00+01:00",
-  "thema": "Müde Hummel nicht mit Honig füttern (Comedy-Story, 3D): Honig kann Erreger enthalten, die Hummeln krank machen; meist ruht die Hummel nur, ~45 Min warten, auf Blume setzen, nur als letzte Rettung 1-2 Tropfen 50/50 weißes Zuckerwasser auf Löffel",
-  "titel": "Why You Should Never Give A Tired Bee Honey",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-20T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-6265450224546591881",
-  "quelle": "Bumblebee Conservation Trust (bumblebeeconservation.org/faqs/sugar-water)",
-  "kategorie": "garten",
-  "format": "comedy",
-  "look": "3d",
-  "dauer_s": 29.4,
-  "youtube_titel": "Can You Give Bees Honey? 🐝 #shorts"
- },
- {
-  "datum": "2026-11-20T09:46:00+01:00",
-  "thema": "Meerschweinchen nie allein halten (Comedy-Story, 3D, zweisprachig): RSPCA 'Guinea pigs get lonely and shouldn't be kept alone', in der Natur Gruppen von 5-10 (RSPCA), allein Verhaltensstörungen möglich ('can develop abnormal behaviour and may suffer', RSPCA); Schweiz: Tierschutzverordnung seit 2008, Meerschweinchen mind. zu zweit (swissinfo 2019, BLV), Miet-Meerschweinchen von Priska Küng (SPIEGEL/ABC 2011); Rudi: 'Ich reiche doch' -> Spiegel (keine Antwort) -> Meerschweinchen-Kostüm (es versteckt sich); Tipp: mind. zwei, zwei Weibchen oder kastriertes Männchen mit Weibchen",
-  "titel": "Why Your Guinea Pig Should Never Live Alone",
-  "titel_de": "Warum dein Meerschweinchen nie allein leben darf",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-20T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7192247981264712344",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2541312249326843707",
-  "quelle": "RSPCA; Schweizer Tierschutzverordnung (swissinfo)",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
+  {
+    "datum": "2026-11-10T09:19:00+01:00",
+    "thema": "Pistolenkrebs: Kavitationsblase so heiß wie die Sonnenoberfläche",
+    "titel": "Shrimp Hotter Than The Sun",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-10T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5158329376294613477",
+    "quelle": "Lohse, Schmitz & Versluis, Nature 413 (2001), doi:10.1038/35097152",
+    "hinweis": "veröffentlicht, aber ruckelige Version (alter Renderer)"
   },
-  "dauer_s": {
-   "de": 40.0,
-   "en": 34.5
+  {
+    "datum": "2026-11-10T09:19:00+01:00",
+    "thema": "Bombardierkäfer: 100 °C heißes Spray, ~500 Pulse pro Sekunde",
+    "titel": "The Beetle With A Boiling Butt",
+    "status": "entwurf",
+    "geplant_fuer": "2026-11-11T18:30:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=463941626733612203",
+    "quelle": "Dean et al., Science 248 (1990), doi:10.1126/science.2349480",
+    "hinweis": "Video am 10.11. durch flüssige 30-fps-Version ersetzt, mit Thumbnail"
   },
-  "youtube_titel": "Can Guinea Pigs Live Alone? 🐹 #shorts"
- },
- {
-  "datum": "2026-11-20T14:21:00+01:00",
-  "thema": "Goldfischglas ist zu klein (Comedy-Story, 3D, zweisprachig): RSPCA 'goldfish bowls, jars, or children's tanks have not been designed with fish welfare in mind' – zu klein, kein Platz für Filter, wenig Oberfläche = zu wenig Sauerstoff, Temperatur schwankt schnell; 'goldfish require at least 60 litres of water each'; Goldfische werden bis 25 Jahre alt und über 30 cm lang (RSPCA); typisches Glas ca. 10 Liter (sciencenorway 2024); Rudi kauft Glas (Fisch schnappt an der Oberfläche) -> Schnorchel -> Fisch wächst aus dem Glas; Roast 'Digga, Rudi... Fische haben Kiemen'; Tipp: langes Becken mit Filter und Pflanzen (60 L pro Fisch) oder Gartenteich",
-  "titel": "Why Your Goldfish Bowl Is A Tiny Prison",
-  "titel_de": "Warum dein Goldfischglas ein Knast ist",
-  "youtube_titel": "Can Goldfish Live In A Bowl? 🐠 #shorts",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-20T21:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8404727273841311806",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1357965287578158473",
-  "quelle": "RSPCA",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
+  {
+    "datum": "2026-11-10T13:42:00+01:00",
+    "thema": "Schleimaal: Schleim quillt ~10.000-fach auf und verstopft Haikiemen",
+    "titel": "Slime That Chokes Sharks",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-10T14:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-4064854574395339505",
+    "quelle": "Zintzen et al., Scientific Reports 1:131 (2011)"
   },
-  "dauer_s": 45.4,
-  "dauer_en_s": 36.2
- },
- {
-  "datum": "2026-11-20T16:19:00+01:00",
-  "thema": "Schuldblick beim Hund (Comedy-Story, 3D, zweisprachig): Der 'schuldige Blick' zeigt kein schlechtes Gewissen, sondern ist eine Reaktion auf das Verhalten des Besitzers (Horowitz 2009, Behavioural Processes, Barnard College, 14 Hunde): Hunde, die das verbotene Leckerli gefressen hatten, zeigten nicht mehr Schuldblick als die, die es nicht gefressen hatten; deutlich mehr bei Schimpfen, am stärksten bei unschuldigen, aber ausgeschimpften Hunden; Zitat 'a response to owner cues'; Schuldblick = Beschwichtigung/Angst (AKC, VCA); nachträgliches Schimpfen wirkt nicht (VCA, AKC); Rudi hält Standpauke (Tag 2: nächstes Kissen) -> stellt Hund vor Gericht als Richter mit Perücke (Hund frisst das Beweisstück); Tipp: ruhig aufräumen, Kauspielzeug geben",
-  "titel": "Why Your Dog's Guilty Look Isn't Guilt",
-  "titel_de": "Warum der Schuldblick deines Hundes täuscht",
-  "youtube_titel": "Do Dogs Feel Guilty? 🐶 #shorts",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-21T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5250212817192204762",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4220132949241512451",
-  "quelle": "Horowitz 2009, Behavioural Processes (Barnard College); AKC; VCA",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
+  {
+    "datum": "2026-11-10T13:42:00+01:00",
+    "thema": "Zombie-Ameisen-Pilz Ophiocordyceps: Todesbiss mittags, Stiel aus dem Kopf",
+    "titel": "The Fungus That Makes Zombies",
+    "status": "entwurf",
+    "geplant_fuer": "2026-11-11T19:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5192405189485478748",
+    "quelle": "Hughes et al., BMC Ecology 11:13 (2011)"
   },
-  "dauer_s": {
-   "de": 43.5,
-   "en": 36.2
+  {
+    "datum": "2026-11-10T14:15:00+01:00",
+    "thema": "Oktopus: drei Herzen, blaues Blut",
+    "titel": "Three Hearts, Blue Blood",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-10T14:30:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5346047445225980478",
+    "quelle": "National Geographic (Animals 101: Octopuses)",
+    "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
+  },
+  {
+    "datum": "2026-11-10T14:15:00+01:00",
+    "thema": "Bärtierchen überleben den Weltraum (FOTON-M3 2007)",
+    "titel": "Water Bears Survived Space",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-10T15:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-8026084487874328135",
+    "quelle": "Jönsson et al., Current Biology 18 (2008)",
+    "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
+  },
+  {
+    "datum": "2026-11-10T14:15:00+01:00",
+    "thema": "Texas-Krötenechse spritzt Blut aus den Augen",
+    "titel": "Lizard Shoots Blood From Eyes",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-10T15:30:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5404053206748383550",
+    "quelle": "Sherbrooke & Mason, Southwestern Naturalist 50 (2005)",
+    "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
+  },
+  {
+    "datum": "2026-11-10T14:15:00+01:00",
+    "thema": "Axolotl regeneriert Beine, Rückenmark, Herzgewebe",
+    "titel": "The Axolotl Regrows Its Body",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-10T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5272576975873753015",
+    "quelle": "Bölük et al., Developmental Dynamics 2022",
+    "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
+  },
+  {
+    "datum": "2026-11-10T14:15:00+01:00",
+    "thema": "Waldfrosch friert im Winter ein, Herz stoppt",
+    "titel": "The Frog That Freezes Solid",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-10T16:30:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-766996028700864528",
+    "quelle": "US National Park Service, Kobuk Valley; Layne et al., Am J Physiol 1989",
+    "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
+  },
+  {
+    "datum": "2026-11-10T14:15:00+01:00",
+    "thema": "Unsterbliche Qualle Turritopsis dohrnii wird wieder zum Polypen",
+    "titel": "The Jellyfish That Never Dies",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-10T17:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2787354241862091087",
+    "quelle": "AMNH; Piraino et al., Biol Bull 1996",
+    "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
+  },
+  {
+    "datum": "2026-11-10T14:15:00+01:00",
+    "thema": "Kuckucksküken wirft Wirtseier aus dem Nest",
+    "titel": "The Baby Bird Assassin",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-10T17:30:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-59892473352794591",
+    "quelle": "Davies, Current Biology 17 (2007), Univ. of Cambridge",
+    "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
+  },
+  {
+    "datum": "2026-11-10T14:15:00+01:00",
+    "thema": "Schnabeltier-Fell fluoresziert unter UV",
+    "titel": "The Platypus Glows In The Dark",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-10T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3457607961163812362",
+    "quelle": "Anich et al., Mammalia 85 (2021, online 2020)",
+    "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
+  },
+  {
+    "datum": "2026-11-10T14:15:00+01:00",
+    "thema": "Schützenfisch schießt Insekten mit Wasserstrahl ab",
+    "titel": "The Fish That Spits Snipes",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-10T18:30:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3984367791702915763",
+    "quelle": "Rischawy et al., Current Biology 25 (2015); BBC 2014",
+    "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
+  },
+  {
+    "datum": "2026-11-10T14:15:00+01:00",
+    "thema": "Leierschwanz imitiert Kettensäge und Kamera",
+    "titel": "The Bird That Sounds Like A Chainsaw",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-10T19:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=9089840177601793427",
+    "quelle": "BBC The Life of Birds (Attenborough); The Conversation 2014 (Kettenmimikry v. a. bei Vögeln in Menschenobhut)",
+    "hinweis": "Sonderaktion 10.11.: Halbstunden-Takt 14:30-19:00 auf Hermanns Wunsch"
+  },
+  {
+    "datum": "2026-11-10T15:30:00+01:00",
+    "thema": "Perlfisch lebt im After der Seegurke (Seegurken atmen durch den After)",
+    "titel": "The Fish That Lives In A Butt",
+    "status": "entwurf",
+    "geplant_fuer": "2026-11-11T19:30:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3249744983703794743",
+    "quelle": "Smithsonian Ocean"
+  },
+  {
+    "datum": "2026-11-10T15:30:00+01:00",
+    "thema": "Zitteraal springt aus dem Wasser, um Angreifer zu schocken (Catania 2016)",
+    "titel": "The Eel That Jumps To Shock You",
+    "status": "entwurf",
+    "geplant_fuer": "2026-11-11T20:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-6880940886676322366",
+    "quelle": "PNAS (Catania 2016)"
+  },
+  {
+    "datum": "2026-11-10T15:49:00+01:00",
+    "thema": "Fangschreckenkrebs: Schlag mit ~80 km/h, Kavitationsblasen, kann Aquariumglas knacken",
+    "titel": "The Shrimp That Punches Like A Bullet",
+    "status": "entwurf",
+    "geplant_fuer": "2026-11-11T20:30:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1828833893028939349",
+    "quelle": "Patek & Caldwell 2005, J Exp Biol; UT Austin Marine Science Institute"
+  },
+  {
+    "datum": "2026-11-10T15:49:00+01:00",
+    "thema": "Eule dreht den Kopf bis 270°, Blutreservoirs und weite Wirbelkanäle schützen Arterien",
+    "titel": "The Owl That Turns Its Head Around",
+    "status": "entwurf",
+    "geplant_fuer": "2026-11-11T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8959522829409339687",
+    "quelle": "de Kok-Mercado et al. 2013, Johns Hopkins Medicine (Science)"
+  },
+  {
+    "datum": "2026-11-10T19:28:00+01:00",
+    "thema": "Mistkäfer orientiert sich an der Milchstraße (Dacke 2013), mit Kappen nur im Kreis",
+    "titel": "The Beetle That Reads The Stars",
+    "status": "entwurf",
+    "geplant_fuer": "2026-11-11T21:30:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-9026409036300596947",
+    "quelle": "Current Biology 2013 (Dacke et al.)"
+  },
+  {
+    "datum": "2026-11-10T19:28:00+01:00",
+    "thema": "Seeotter halten beim Schlafen Pfoten (Raft), Kelp als Anker, Achseltasche mit Lieblingsstein",
+    "titel": "Why Sea Otters Hold Hands",
+    "status": "entwurf",
+    "geplant_fuer": "2026-11-11T22:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6325710825217475594",
+    "quelle": "NOAA Ocean Today / US FWS"
+  },
+  {
+    "datum": "2026-11-10T21:34:00+01:00",
+    "thema": "Zungen-Assel (Cymothoa exigua) frisst Fischzunge und ersetzt sie",
+    "titel": "This Fish's Tongue Is Alive",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-11T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7185375976132201763",
+    "quelle": "Smithsonian",
+    "stil": "gezeichnet v5 (von Hermann abgenommen)"
+  },
+  {
+    "datum": "2026-11-11T08:35:00+01:00",
+    "thema": "Nacktnasenwombat kotet Würfel: Darmwand mit steifen und dehnbaren Bändern formt Ecken, bis 100 Würfel pro Nacht, markiert Revier auf Steinen",
+    "titel": "The Animal That Poops Cubes",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-11T20:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-1716719999132612445",
+    "quelle": "Yang et al., Soft Matter 17 (2021) 475, doi:10.1039/d0sm01230k; BBC 2018",
+    "stil": "gezeichnet v5, Chatterbox-Stimme, 3 Prüfrunden bestanden",
+    "hinweis": "20:00 statt Bestzeit am Vormittag: 24-h-Grenze wegen Halbstunden-Aktion vom 10.11. (letzter Post 10.11. 19:00) und 2 h Abstand zur Zungen-Assel um 18:00"
+  },
+  {
+    "datum": "2026-11-11T12:44:00+01:00",
+    "thema": "Glasfrosch (Hyalinobatrachium): packt schlafend ~89 % der roten Blutkörperchen in die verspiegelte Leber, wird 2-3x durchsichtiger, ohne Gerinnsel",
+    "titel": "The Frog That Hides Its Blood",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-12T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8392565170053598927",
+    "quelle": "Taboada, Delia et al., Science 378 (2022) 1315"
+  },
+  {
+    "datum": "2026-11-11T14:37:00+01:00",
+    "thema": "Juwelwespe (Ampulex compressa): Stich in Brustganglion, dann ins Gehirn, Schabe wird Zombie ohne Fluchtwillen, Wespe führt sie am Fühler wie an der Leine in einen Bau, klebt 1 Ei ans Mittelbein, Larve frisst sie von innen",
+    "titel": "The Wasp That Walks A Zombie Roach",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-12T12:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3136300258765127956",
+    "quelle": "Scientific American (Catania 2021); Gal, Rosenberg & Libersat 2005"
+  },
+  {
+    "datum": "2026-11-11T19:38:00+01:00",
+    "thema": "Specht: Zunge mit Zungenbein liegt in einer Scheide unter der Haut um den Schädel, bei manchen Arten bis ins Nasenloch, bis 3x so lang wie der Schnabel, Widerhaken an der Spitze holen Larven aus Gängen",
+    "titel": "The Bird That Keeps Its Tongue On Its Head",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-12T18:15:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1228990782071194642",
+    "quelle": "Texas Parks & Wildlife (Introducing Birds: Woodpeckers); Colby College Maine Birds; WDFW Northern Flickers"
+  },
+  {
+    "datum": "2026-11-12T08:33:00+01:00",
+    "thema": "Igel und Milch (Mix-Stil): Igel sind laktoseintolerant, Milch macht Durchfall, im Herbst brauchen sie Fettreserven vor dem Winterschlaf; Brot kaum Nährwert; stattdessen fleischiges Katzen-/Hundefutter, zerdrückte Kekse, Wasser, Laubhaufen",
+    "titel": "Never Give Hedgehogs Milk",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-12T20:15:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-983458569605395528",
+    "quelle": "RSPCA, Hedgehogs in your garden; Scottish SPCA, What do hedgehogs eat?",
+    "netzwerke": [
+      "tiktok",
+      "youtube"
+    ]
+  },
+  {
+    "datum": "2026-11-12T12:27:00+01:00",
+    "thema": "Goldfisch-Gedächtnis (Mix-Stil): 3-Sekunden-Gedächtnis ist ein Mythos; Plymouth University (Phil Gee) Hebel-Futter-Versuch, Futter nur 1 Stunde am Tag; Erinnerungen über Monate; Culum Brown (Macquarie): tausende Studien; bis 20 Jahre alt; Glaskugel zu klein und schnell schmutzig; Tipp: Aquarium ab 50 Liter mit Filter, Pflanzen, Verstecke",
+    "titel": "Goldfish Don't Forget In 3 Seconds",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-13T10:15:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4069463040141511551",
+    "quelle": "Live Science 2021 (Culum Brown, Macquarie University); Guardian 2003 (Phil Gee, Plymouth University); RSPCA Australia Goldfish care"
+  },
+  {
+    "datum": "2026-11-12T14:38:00+01:00",
+    "thema": "Regenwurm halbieren (Mix-Stil): ergibt keine zwei Würmer; Kopfende mit Gürtel (Clitellum) kann überleben und oft nur einen kurzen Schwanz nachbilden, wenn hinter dem Gürtel geschnitten; Schwanzende bildet keinen Kopf und stirbt; vorne Mund, Gehirn, fünf Herzen; Tipp: mit Grabegabel statt Spaten langsam graben, Würmer auf feuchte Erde in den Schatten legen",
+    "titel": "Cut A Worm In Half? Not Two Worms",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-14T11:50:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=653326487391521666",
+    "quelle": "Live Science 2013 (Will Two Worms Grow from a Worm Cut in Half?); BBC Science Focus; Iowa DNR 2018",
+    "netzwerke": [
+      "tiktok",
+      "youtube"
+    ],
+    "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade (Limit-Fehler 13.11.)"
+  },
+  {
+    "datum": "2026-11-12T19:35:00+01:00",
+    "thema": "Amsel-Ästling am Boden (Mix-Stil): Jungvögel mit Federn, die hüpfen, sind Ästlinge (Fledglings), verlassen das Nest absichtlich vor dem Fliegen, wenige Tage bis eine Woche am Boden, Eltern in der Nähe füttern weiter; Audubon (Melanie Furr): 80 % der eingelieferten Jungvögel 'basically just been kidnapped'; Mythos 'Mutter verstößt angefasstes Küken' falsch (Cornell); Tipp: in Ruhe lassen, Katzen/Hunde fernhalten, bei Gefahr in nahen Busch in Hörweite, nackten Nestling zurück ins Nest",
+    "titel": "Stop Rescuing Baby Birds",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-14T14:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-1289635175014642939",
+    "quelle": "Audubon Magazine 2018; RSPB; Cornell Lab All About Birds",
+    "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade (Limit-Fehler 13.11.)"
+  },
+  {
+    "datum": "2026-11-13T08:36:00+01:00",
+    "thema": "Wespe nicht erschlagen (Mix-Stil): zerdrückte Wespe setzt aus der Giftblase einen Alarmstoff frei, der Wächter am Nest zum Angriff ruft (Peter Landolt, USDA/WSU); Wespen können anders als Honigbienen mehrmals stechen (OSU Extension); Wespenaugen reagieren auf plötzliche Bewegung, Fuchteln macht es schlimmer (BBC Science Focus); meist wollen sie nur Zucker; Tipp: ruhig bleiben, langsam weggehen, Getränk abdecken, drinnen unter Glas fangen und draußen freilassen",
+    "titel": "Never Swat A Wasp",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-14T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2572928630048705112",
+    "quelle": "WSU Insider 2013 (Peter Landolt, USDA), BBC Science Focus, Oklahoma State University Extension EPP-7305",
+    "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade (Limit-Fehler 13.11.)"
+  },
+  {
+    "datum": "2026-11-13T12:32:00+01:00",
+    "thema": "Kaninchen und Karotten (Mix-Stil): Karotten sind zuckerreich, nur seltene Leckerei; Wildkaninchen grasen 6-8 h/Tag; Zähne wachsen ständig, Heu/Gras schleift sie ab; zu viele Karotten -> Gewicht und Verdauungsprobleme; RSPCA-Zitat 'carrots aren't the main source of food for rabbits – nor should they be'; Tipp: Heu so groß wie das Kaninchen täglich, 85 % Heu/Gras, 10 % Blattgrün, 5 % Pellets, Karottengrün statt Karotte",
+    "titel": "Carrots Are Candy For Rabbits",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-14T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-668809590910533340",
+    "quelle": "RSPCA (What do rabbits eat?), RSPCA Australia, PDSA",
+    "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade; Hermann wollte heute mehr Posts (Ausnahme von 4/24h)"
+  },
+  {
+    "datum": "2026-11-13T16:29:00+01:00",
+    "thema": "Marienkäfer-Punkte (Mix-Stil): Punkte zeigen nicht das Alter; Marienkäfer leben ca. 1 Jahr; frisch geschlüpft ohne Punkte, Punkte erscheinen in etwa einem Tag und bleiben lebenslang gleich; Punkte zeigen die Art (2-, 7-, 14-, 22-Punkt), 46 Arten in UK; Rot = Warnfarbe, schmeckt Vögeln schlecht; Reflexbluten gelbe Flüssigkeit aus den Beingelenken; Tipp: überwinternde Käfer im Haus nicht aufsaugen, sanft nach draußen an einen Holzstapel bringen; im Frühling fressen sie Blattläuse",
+    "titel": "Ladybug Spots Don't Show Age",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-14T22:15:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8464025661002957352",
+    "quelle": "Sussex Wildlife Trust (Lovely Ladybirds, 2024), Natural History Museum, Buglife, Wildlife Trusts",
+    "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade; Hermann wollte heute mehr Posts (Ausnahme von 4/24h)"
+  },
+  {
+    "datum": "2026-11-13T19:32:00+01:00",
+    "thema": "Schmetterlingsflügel anfassen (Mix-Stil): Berühren tötet nicht; 'Staub' sind Schuppen (bis >1 Mio), gehen bei jedem Flug verloren; Monarch-Versuch 2017 ohne Schuppen flog weiter (Physics Today); Lepidopterists' Society 'It is most definitely NOT true'; alte zerfledderte Falter fliegen weiter (WSU); Schuppen machen Farben für Partnerwahl/Feindabwehr; Flügelspitzen können beim Kneifen brechen (Florida Museum); Tipp: nicht greifen, auf Finger klettern lassen und hinaustragen",
+    "titel": "Touching Butterflies Won't Kill Them",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-14T20:15:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-8767061194606819704",
+    "quelle": "The Lepidopterists' Society FAQ; Physics Today 2023; Library of Congress; WSU; Florida Museum",
+    "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade (Limit-Fehler 13.11.)"
+  },
+  {
+    "datum": "2026-11-14T08:36:00+01:00",
+    "thema": "Hunde sehen nicht schwarzweiß (Mix-Stil): Mythos geht auf Will Judy 1937 zurück ('highlights of black and gray'); Neitz 1989 (UC Santa Barbara) zeigte: Hunde sehen Blau und Gelb; 2 statt 3 Zapfenarten; Rot/Grün wirken graubraun; AKC: Rasen sieht aus wie 'a field of dead hay'; rote Bälle verschwinden im Gras, Hund sucht mit der Nase; mehr Stäbchen = besser im Dämmerlicht, Bewegung; Tipp: blaue/gelbe Spielzeuge",
+    "titel": "Dogs Don't See In Black And White",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-15T12:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1435471269391647997",
+    "quelle": "American Kennel Club (akc.org, Can Dogs See Color?); Scientific American 2023; VCA",
+    "hinweis": "neu eingeplant 14.11. nach Metricool-Upgrade (Limit-Fehler 13.11.)"
+  },
+  {
+    "datum": "2026-11-14T12:29:00+01:00",
+    "thema": "Katzen-Schnurren (Mix-Stil): Schnurren heißt nicht immer glücklich; meist positiv (Mikel Delgado, Live Science: 'Ninety percent of the time'), aber auch beim Tierarzt, bei Verletzung, Geburt, Stress; 25-150 Hz (Scientific American), ähnliche Frequenzen in der Medizin zur Knochenheilung; Futter-Schnurren mit verstecktem Schrei ~380 Hz, wirkt 'more urgent and less pleasant' (McComb, Univ. Sussex, Current Biology 2009); Tipp: weiche Augen, entspannte Ohren, langsames Blinzeln = glücklich; angelegte Ohren, große Pupillen, Verstecken, nicht fressen = Tierarzt",
+    "titel": "A Purring Cat Isn't Always Happy",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-15T18:15:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3286577797314331619",
+    "quelle": "Live Science 2023; Scientific American; McComb et al., Current Biology 2009"
+  },
+  {
+    "datum": "2026-11-14T14:31:00+01:00",
+    "thema": "Kleidermotte (Mix-Stil): erwachsene Kleidermotten fressen nie, Mundwerkzeuge zurückgebildet, leben 2-4 Wochen von Reserven aus der Larvenzeit (NHM, Rutgers 16-28 Tage); Täter ist die weiße Larve (bis 13 mm, 1 Monat bis 2 Jahre), frisst Keratin (Wolle, Seide, Fell, Federn; nicht Baumwolle/reine Synthetik), liebt Schweiß-/Essensflecken; NHM-Zitat 'Adults do not feed ... and cause no damage to fabrics'; Motten an der Lampe meist andere Arten, Kleidermotten meiden Licht (NC State); Tipp: vor dem Einlagern waschen, luftdicht verpacken, befallene Teile eine Woche bei -20 °C einfrieren",
+    "titel": "That Moth Didn't Eat Your Sweater",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-15T20:30:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7201052248820369391",
+    "quelle": "Natural History Museum London (nhm.ac.uk Clothes moths identification guide), Rutgers/NC State Extension"
+  },
+  {
+    "datum": "2026-11-14T19:29:00+01:00",
+    "thema": "Eichhörnchen vergessen ihre Nüsse nicht (Mix-Stil): ein Hörnchen vergräbt bis zu 3.000 Nüsse pro Saison (Scientific American); merkt sich Verstecke über eine mentale Karte mit Landmarken; Feldversuch Macdonald 1997: Grauhörnchen gruben nach 20 Tagen in 62,5 % der Versuche innerhalb 5 cm; Fuchshörnchen sortieren nach Nussart (Chunking, Delgado & Jacobs 2017); Schein-Verstecke gegen Diebe (Smithsonian); Zitat Lisa Leaver (Univ. Exeter) 'They're not just burying a bunch of stuff and hoping ... They're strategizing quite a lot'; liegengebliebene Nüsse eher aufgegeben als vergessen (Britannica), werden Bäume; Tipp: nur ungesalzene Nüsse wie Haselnüsse in der Schale, wenig, alle paar Tage (RSPCA, Wildlife Trusts)",
+    "titel": "Squirrels Don't Forget Their Nuts",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-15T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8106601253591204079",
+    "quelle": "Scientific American 2023 (Do Squirrels Remember Where They Buried Their Nuts?)",
+    "notiz": "15.11. 10:23 mit Hermanns Okay vom Entwurf auf öffentlich 16:00 umgestellt"
+  },
+  {
+    "datum": "2026-11-15T08:24:00+01:00",
+    "thema": "Stubenfliege lebt nicht nur 1 Tag (Comedy-Story): erwachsene Stubenfliegen leben meist 15-25 Tage, bis 2 Monate (UF IFAS); Weibchen legt bis 500 Eier in Gelegen von 75-150; Ei bis Fliege in 7-10 Tagen; nachts inaktiv; können nicht kauen, verflüssigen Nahrung mit Speichel (Penn State); Rudi wartet die Nacht ab und verreist eine Woche -> Fliegenfamilie; Tipp: Essen abdecken, Müll leeren, Fenster öffnen",
+    "titel": "Flies Don't Live For Just One Day",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-16T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1764069629497721515",
+    "quelle": "University of Florida IFAS EENY-048; Penn State Extension"
+  },
+  {
+    "datum": "2026-11-15T12:56:00+01:00",
+    "thema": "Hundejahre (Comedy-Story): 1 Hundejahr = 7 Menschenjahre ist ein Mythos; AVMA-Faustregel (via AKC/UC Davis): 1. Jahr ~15, 2. Jahr +9 (~24), danach ~5 pro Jahr; große Hunde altern schneller (Senior ab 5-6); UC San Diego (Ideker, Cell Systems 2020) Epigenetik-Uhr an 104 Labradoren, Zitat 'a nine-month-old dog can have puppies'; Rudi hält einjährigen Max für ein Kleinkind -> Kinderparty (Max: cringe) -> Gute-Nacht-Geschichte (Max schleicht durch die Hundeklappe); Tipp: 15/9/5 rechnen, jährlicher Tierarztcheck",
+    "titel": "Dogs Don't Age 7 Years Per Year",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-16T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8002123953500540087",
+    "quelle": "AVMA/AKC, UC San Diego (Cell Systems 2020)"
+  },
+  {
+    "datum": "2026-11-15T14:26:00+01:00",
+    "thema": "Mäuse und Käse (Comedy-Story): Mäuse lieben Käse nicht besonders; Hausmäuse fressen v. a. Getreide, Samen, Obst (Univ. of Nebraska, BBC 2006 Dr David Holmes, Manchester Metropolitan University: starker Käse schreckt eher ab); Erdnussbutter ist Köder Nr. 1 (Live Science, Phifer-Rixey/Drexel; Pest-Profis); Rudi kauft stinkigsten Käse -> Falle (Maus geht zu den Keksen) -> sofagroßer Käse (Maus frisst Haferflocken); Tipp: erbsengroßer Klecks Erdnussbutter, bleistiftbreite Lücken abdichten, Müsli/Kekse in dichte Dosen",
+    "titel": "Mice Don't Actually Love Cheese",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-16T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5339213165888977850",
+    "quelle": "BBC News 2006 (Manchester Metropolitan University), Live Science 2023, Univ. of Nebraska Extension"
+  },
+  {
+    "datum": "2026-11-15T19:35:00+01:00",
+    "thema": "Katzen und Milch (Comedy-Story): nach dem Absetzen bilden Katzen viel weniger Laktase, viele/die meisten erwachsenen Katzen sind laktoseintolerant (PDSA, Cats Protection, Cornell, Hill's); Milchzucker gärt im Darm -> Gas, Krämpfe, Durchfall; PDSA-Zitat 'A saucer of milk for your cat is like you eating an entire 12 inch pizza'; Rudi gießt Untertasse -> kauft Kiste Milch (Katzenklo besetzt) -> holt eine Kuh (gleiches Bauchweh); Tipp: frisches Wasser, Katzenmilch nur selten",
+    "titel": "Your Cat Shouldn't Drink Milk",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-16T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6609263464750795394",
+    "quelle": "PDSA Vet Q&A; Cats Protection; Cornell Feline Health Center"
+  },
+  {
+    "datum": "2026-11-16T08:49:00+01:00",
+    "thema": "Kröten und Warzen (Comedy-Story): Kröten machen keine Warzen, Warzen kommen von einem menschlichen Virus (HPV); Buckel sind Hautdrüsen, Ohrdrüsen (Parotiden) hinter den Augen geben bitteres Gift ab, Hunde schäumen nach Kröten-Biss (Virginia DWR); Burke Museum 'No, there are no amphibians that give you warts'; eine Amerikanische Kröte frisst bis 10.000 Insekten pro Sommer (Virginia DWR), Erdkröte frisst Schnecken (Wildlife Trusts); Rudi mit Ofenhandschuhen (Kröte hüpft in den Gummistiefel) -> Wassergraben ums Haus (Krötenpoolparty); Tipp: in Ruhe lassen, Hände waschen, Hund fernhalten",
+    "titel": "Toads Don't Give You Warts",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-17T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-159229937627479165",
+    "quelle": "Burke Museum (Frog myths), Virginia DWR, The Wildlife Trusts"
+  },
+  {
+    "datum": "2026-11-16T12:30:00+01:00",
+    "thema": "Ohrwurm und Ohren (Comedy-Story): Ohrwürmer krabbeln nicht in Ohren und legen keine Eier ins Gehirn; Name aus europäischem Aberglauben, wörtlich 'ear creature' (Penn State); Virginia Tech Insect ID Lab 'This belief is totally unfounded'; Zangen zu schwach, um Menschen wirklich zu kneifen, beim Männchen gebogen, beim Weibchen gerade (VT, UMN); Weibchen bewacht 20-50 Eier und putzt sie (OSU, Clemson, NC State); fressen Blattläuse, auch Dahlien-Blüten (RHS); Rudi schläft mit Ohrenschützern (Ohrwurm frisst draußen Blumen) -> Raumhelm (Ohrwurm frisst Blattläuse); Tipp: umgedrehter Blumentopf mit Stroh am Stab, morgens ausschütteln, an Obstbäume umsiedeln (RHS)",
+    "titel": "Earwigs Don't Crawl Into Your Ears",
+    "status": "entwurf",
+    "geplant_fuer": "2026-12-01T13:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7904620688189010157",
+    "quelle": "Virginia Tech VCE 3101-1527; Penn State Extension; RHS",
+    "look": "2d",
+    "notiz": "17.11.2026 auf Hermanns Wunsch aus dem Plan genommen (3D startet sofort), als Entwurf behalten"
+  },
+  {
+    "datum": "2026-11-16T14:39:00+01:00",
+    "thema": "Fledermäuse sind nicht blind (Comedy-Story): alle Fledermäuse können sehen (Smithsonian, BCI 'First things first – bats are NOT blind!'); Netzhaut mit 300.000-800.000 Stäbchen/mm² vs. Mensch ~150.000 (BCI); Echoortung: rufen und hören auf das Echo (Bat Conservation Trust); Zwergfledermaus passt in eine Streichholzschachtel, frisst leicht 3.000 Insekten pro Nacht (Wildlife Trusts); 1.400+ Arten; Rudi bastelt Brille (Fledermaus fängt Motte ohne) -> Blindenhund (Fledermaus fliegt Kreise um ihn, Hund arbeitslos); Tipp: Fledermauskasten aufhängen, nie mit bloßen Händen anfassen",
+    "titel": "Bats Aren't Actually Blind",
+    "status": "entwurf",
+    "geplant_fuer": "2026-12-01T13:10:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3979603032089643844",
+    "quelle": "Bat Conservation International, Smithsonian, Wildlife Trusts",
+    "look": "2d",
+    "notiz": "17.11.2026 auf Hermanns Wunsch aus dem Plan genommen (3D startet sofort), als Entwurf behalten"
+  },
+  {
+    "datum": "2026-11-16T19:29:00+01:00",
+    "thema": "Trockene Hundenase heißt nicht krank (Hund Max + Rudi, Comedy-Story)",
+    "titel": "A Dry Dog Nose Doesn't Mean Sick",
+    "status": "entwurf",
+    "geplant_fuer": "2026-12-01T13:20:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4080876181386776572",
+    "quelle": "University of Melbourne (Dr Leonie Richards), VCA, AKC, Texas A&M",
+    "look": "2d",
+    "notiz": "17.11.2026 auf Hermanns Wunsch aus dem Plan genommen (3D startet sofort), als Entwurf behalten"
+  },
+  {
+    "datum": "2026-11-16T19:47:00+01:00",
+    "thema": "Schwanzwedeln heißt nicht glücklich (Comedy-Story, ERSTES 3D-VIDEO, A/B-Test 3D vs. 2D): Wedeln zeigt nur Erregung, nicht Freude (AKC: 'a wagging tail simply indicates that the dog is emotionally aroused'); Wedeln mehr nach rechts bei Besitzer/entspannt, nach links bei fremdem dominanten Hund/gestresst (Quaranta et al., Current Biology 2007); hoher steifer schneller Schwanz = Warnung (VCA, PetMD); Rudi will umarmen -> Wag-o-Meter zeigt 'super happy', Hund knurrt -> Ritterrüstung; Tipp: ganzen Hund lesen, locker+wackelig = ok, steif+starr = Abstand",
+    "titel": "Why A Wagging Tail Doesn't Mean Happy",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-16T21:30:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=197066385516283019",
+    "quelle": "AKC; Quaranta et al., Current Biology 2007; VCA Hospitals",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 36.7,
+    "youtube_titel": "Does A Wagging Tail Mean A Dog Is Happy? 🐶 #shorts"
+  },
+  {
+    "datum": "2026-11-17T08:44:00+01:00",
+    "thema": "Schnecken kommen zurück (Comedy-Story, 3D): Gartenschnecken haben Heimfinde-Instinkt, finden aus ~10 m zurück (Ruth Brooks & Dave Hodgson, Univ. Exeter 2010); David Dunstan (QMUL) markierte 2001 416 Schnecken mit weißem Punkt, warf sie 1385-mal ~5 m über die Gartenmauer, ~75 % kamen zurück, Rekord 17 Punkte; 20 m weit weg (Nachbar) kamen nur 3 von 151 zurück (New Scientist 2014, Physica Scripta 2014); Zitat Dunstan 'When we moved them 20 metres, almost none came back.'; RHS-Umfrage: jeder fünfte UK-Gärtner wirft Schnecken in Nachbars Garten; Rudi malt Punkt + wirft über Zaun (zurück) -> Riesenmauer (Schnecke klettert drüber); Tipp: 20 m weit in eine Wildecke tragen, nicht zum Nachbarn",
+    "titel": "Why Your Snails Keep Coming Back",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-17T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7736934399711922966",
+    "quelle": "Queen Mary University of London / University of Exeter (Dunstan & Hodgson, Physica Scripta 2014), New Scientist",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 36.5,
+    "youtube_titel": "Do Snails Come Back If You Throw Them Away? 🐌 #shorts",
+    "notiz": "17.11.2026 auf Hermanns Wunsch von 18.11. 10:00 auf heute 16:00 vorgezogen"
+  },
+  {
+    "datum": "2026-11-17T12:03:00+01:00",
+    "thema": "Katze und Anstarren (Comedy-Story, 3D): langes Anstarren wirkt auf Katzen bedrohlich (Pilotversuche in Humphrey et al. 2020: direkter Blickkontakt kann als Drohung wirken); Slow Blink = 'Katzenlächeln'; Univ. of Sussex/Portsmouth, Scientific Reports 2020: 21 Katzen aus 14 Haushalten blinzelten öfter zurück, wenn Besitzer langsam blinzelten; 24 Katzen: eher Annäherung an Fremde nach Slow Blink; Zitat McComb 'Try narrowing your eyes at them as you would in a relaxed smile'; Rudi starrt -> Riesen-Grinsen (Katze versteckt sich hinterm Sofa) -> Thunfisch-Turm (frisst und geht); Tipp: Augen verengen, 2 s schließen",
+    "titel": "Why Your Cat Walks Away When You Stare",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-17T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7361935168732182852",
+    "quelle": "University of Sussex (Humphrey & McComb, Scientific Reports 2020), BBC Newsround",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 35.9,
+    "youtube_titel": "Why Does My Cat Walk Away When I Stare? 🐱 #shorts",
+    "notiz": "17.11.2026 auf Hermanns Wunsch (3D schon heute) außerhalb des Autopilot-Laufs gebaut"
+  },
+  {
+    "datum": "2026-11-17T12:40:00+01:00",
+    "thema": "Kaninchen hochheben (Comedy-Story, 3D): Kaninchen sind Beutetiere, Hochheben fühlt sich an wie von einem Greifvogel gepackt (PDSA, RSPCA); Vet Times (Guen Bradbury 2016) 'being lifted off the ground is usually a precursor to death'; Kaninchen, die oft hochgehoben werden, kommen seltener freiwillig zum Besitzer (Mullan & Main 2007); 'Trancing'/auf den Rücken legen = Totstellen (tonische Immobilität), Stress, Herzfrequenz und Corticosteron steigen (RSPCA); Rudi hebt sanft auf Kissen (Kaninchen schießt weg) -> Kaninchen-Aufzug (versteckt sich im Karton); Tipp: auf den Boden setzen, Kaninchen kommen lassen",
+    "titel": "Why Your Bunny Hates Being Picked Up",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-17T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5348746522796472171",
+    "quelle": "RSPCA, PDSA, Vet Times, Mullan & Main 2007",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 33.8,
+    "youtube_titel": "Why Does My Rabbit Hate Being Picked Up? 🐰 #shorts"
+  },
+  {
+    "datum": "2026-11-17T14:44:00+01:00",
+    "thema": "Meisenknödel im Netz (Comedy-Story, 3D): RSPB 'Never put out any food in mesh bags' – Netze können Füße einklemmen und Beine brechen, Spechte mit Widerhaken-Zunge bleiben mit dem Schnabel hängen; BTO: Blau-/Kohlmeisen verlieren bis 5 % Körpergewicht über Nacht, brauchen Fett im Winter; Rudi hängt Knödel im Netz (Meise hängt fest) -> 50 Netze (Rudi als Vogel-Rettung auf der Leiter); Tipp: Netz abschneiden, Metall-Knödelhalter",
+    "titel": "Why Fat Ball Nets Hurt Garden Birds",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-18T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-1403540085485646501",
+    "quelle": "RSPB, BTO",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 32.0,
+    "youtube_titel": "Are Fat Ball Nets Bad For Birds? 🐦 #shorts"
+  },
+  {
+    "datum": "2026-11-17T19:40:00+01:00",
+    "thema": "Hamsterball (Comedy-Story, 3D): RSPCA rät von Hamsterbällen ab ('the RSPCA does not recommend their use'): Hamster sehen sehr schlecht, erkunden mit Tast-, Geruchs- und Hörsinn, Ball blockiert das; im Ball kein Zugang zu Futter, Wasser, Nest, Zusammenstöße mit Möbeln stressen, Pfoten können in Luftschlitzen hängen bleiben; wilde Hamster laufen bis zu 5 Meilen pro Nacht (RSPCA); Laufrad massiv, mind. 30 cm für Syrer (PDSA), alten Ball ohne Deckel als Versteck/Bett nutzen (Woodgreen); Rudi polstert das Zimmer mit Kissen (Hamster erstarrt) -> steigt selbst in einen Riesenball (Bonk an den Tisch); Tipp: großes Laufrad, Hamster kann jederzeit absteigen",
+    "titel": "Why Your Hamster Hates Its Ball",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-18T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2870077781425343567",
+    "quelle": "RSPCA (Hamster Balls), PDSA, Woodgreen",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 33.6,
+    "youtube_titel": "Are Hamster Balls Bad For Hamsters? 🐹 #shorts"
+  },
+  {
+    "datum": "2026-11-18T08:37:00+01:00",
+    "thema": "Kaninchenstall zu klein (Comedy-Story, 3D): RWAF/RSPCA/PDSA-Minimum 3 m x 2 m x 1 m hoch für zwei Kaninchen (Stall + Auslauf als ein Block, ständig zugänglich); RWAF 'A Hutch Is Not Enough', Stall nie einzige Unterkunft; obere Etage eines zweistöckigen Stalls zählt NICHT zur Grundfläche (RWAF); wer nicht aufrecht stehen kann, kann eine verformte Wirbelsäule bekommen (RWAF 'Seven Sins of Small Hutches'), zu wenig Bewegung -> Übergewicht; Kaninchen am aktivsten in der Dämmerung, Auslauf jederzeit offen (PDSA); Rudi kauft Stall mit 2. Etage (Kaninchen sitzt oben, gelangweilt) -> Luxus-Stall mit Mini-TV und Kronleuchter (Kaninchen richtet sich auf, BONK); Tipp: Stall als Schlafzimmer, großer Auslauf dran, rund um die Uhr offen",
+    "titel": "Why Your Bunny's Hutch Is Too Small",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-18T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-6946803551798276760",
+    "quelle": "RWAF (Minimum Space Requirements; A Hutch Is Not Enough), RSPCA, PDSA",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 34.9,
+    "youtube_titel": "How Big Should A Rabbit Hutch Be? 🐰 #shorts"
+  },
+  {
+    "datum": "2026-11-18T14:04:00+01:00",
+    "thema": "Laub rechen schadet Igeln (Comedy-Story, 3D): Igel halten etwa Nov bis März/April Winterschlaf, Winternester (hibernacula) sind 'sturdy structures made from deciduous leaves' unter Hecken/Brombeeren (PTES & BHPS 2026); ca. 30 % des Körpergewichts sind Fett zu Beginn (Hedgehog Street); Stören/Aufwecken verbraucht Energiereserven (PTES & BHPS); Rudi recht alles weg (Igel kullert aus dem Haufen) -> saugt den ganzen Rasen (Igel hat nur noch ein Blatt); Tipp: Laub zu einem Haufen unter die Hecke rechen und bis zum Frühling liegen lassen",
+    "titel": "Why Raking Every Leaf Hurts Hedgehogs",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-18T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2832734608809018671",
+    "quelle": "PTES & BHPS, Hedgehog Street",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 36.0,
+    "youtube_titel": "Should You Leave Leaves For Hedgehogs? 🦔 #shorts"
+  },
+  {
+    "datum": "2026-11-18T14:53:00+01:00",
+    "thema": "Kaninchen und Meerschweinchen zusammen halten (Comedy-Story, 3D): RSPCA rät ab – unterschiedliche Kommunikation ('Rabbits behave and communicate in very different ways to guinea pigs'), Kaninchen können Meerschweinchen mit kräftigen Hinterbeinen verletzen ('Rabbits may injure guinea pigs, either intentionally or unintentionally') und mobben; Kaninchen tragen oft Bordetella bronchiseptica, laut RSPCA 'the most common cause of respiratory disease in guinea pigs', RWAF: kann für Meerschweinchen tödlich sein; Meerschweinchen können kein Vitamin C bilden, Kaninchen schon (andere Ernährung); RWAF: bestehende stabile Paare nicht trennen; Rudi kauft dem einsamen Kaninchen ein Meerschweinchen (Geschenkkarton) -> größerer Stall (Kaninchen kickt es weg) -> Rudi als Schiedsrichter mit Pfeife und roter Karte (Meerschweinchen niest); Tipp: Kaninchen zu Kaninchen, Meerschweinchen zu Meerschweinchen",
+    "titel": "Why Your Bunny Shouldn't Live With A Guinea Pig",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-19T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7286013223525173979",
+    "quelle": "RSPCA, RWAF",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 35.1,
+    "youtube_titel": "Can Rabbits And Guinea Pigs Live Together? 🐰 #shorts"
+  },
+  {
+    "datum": "2026-11-18T19:50:00+01:00",
+    "thema": "Kaninchen baden (Schock, Wirbelsäule, Unterkühlung) – stattdessen bürsten, Po mit feuchtem Tuch, Tierarzt",
+    "titel": "Why You Should Never Bathe Your Bunny",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-19T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3056984353654222905",
+    "quelle": "RWAF, RSPCA, House Rabbit Society",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 33.1,
+    "youtube_titel": "Can You Give A Rabbit A Bath? 🐰 #shorts"
+  },
+  {
+    "datum": "2026-11-19T08:39:00+01:00",
+    "thema": "Teich-Eis nicht zerschlagen (Comedy-Story, 3D): Zerschlagen schickt Schockwellen durchs Wasser, die Wildtiere töten können, Eissplitter können die Folie durchstechen (Froglife 'Don't be tempted to smash the ice either, the shock-waves can kill wildlife and ice shards could puncture the liner'); RSPCA: nie mit Gewalt aufbrechen, kann Fischen schaden; Grasfrosch-Männchen überwintern am Teichgrund ('Male frogs lie dormant on the bottom of the pond', Froglife), atmen durch die Haut (ARC); eigentliche Gefahr: Faulgase aus verrottendem Laub unter dem Eis ('Toxic gases can build up in frozen ponds, killing fish or frogs that may be hiding at the bottom', RSPCA), Winterkill (Garden Wildlife Health); Rudi haut mit Hammer aufs Eis (Frosch und Fisch sehen Sterne) -> Presslufthammer (Loch in der Folie, Wasser läuft aus); Tipp: Topf mit heißem Wasser aufs Eis stellen und ein Loch schmelzen lassen, nie heißes Wasser drauf kippen, kein Salz",
+    "titel": "Why You Should Never Smash Your Pond Ice",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-19T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-4754499209361144322",
+    "quelle": "Froglife, RSPCA, Garden Wildlife Health",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 32.6,
+    "youtube_titel": "Should You Break The Ice On A Pond? 🐸 #shorts"
+  },
+  {
+    "datum": "2026-11-19T13:03:00+01:00",
+    "thema": "Syrischer Hamster will keinen Freund (Comedy-Story, 3D): RSPCA 'Syrian and Chinese hamsters aren't naturally sociable and should always live on their own', Streit kann zu schweren Verletzungen oder Tod führen, Hamster spielen nicht mit Raufen; Feldstudie Gattermann et al. 2001 (J. Zool.) bei Aleppo: kein bewohnter Bau mit mehr als einem erwachsenen Hamster, Gänge bis 9 m; Rudi kauft dem 'einsamen' Hamster einen Kumpel im Geschenkkarton (Rauferei) -> Villa mit zwei Etagen und zwei Laufrädern (Streit ums selbe Rad) -> Freundschafts-Party mit Torte (Tortenschlacht); Tipp: ein Hamster, großer Käfig, tiefe Einstreu, du als Freund",
+    "titel": "Why Your Hamster Doesn't Want A Friend",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-19T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-246856137300031905",
+    "quelle": "RSPCA (Hamster company), Gattermann et al. 2001 J. Zool.",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 34.3,
+    "youtube_titel": "Can Hamsters Live Together? 🐹 #shorts"
+  },
+  {
+    "datum": "2026-11-19T14:57:00+01:00",
+    "thema": "Kaninchen frisst eigenen Kot (Comedy-Story, 3D): Kaninchen bilden zwei Kotsorten, harte runde Köttel und weiche Blinddarmköttel (Caecotrophe/'night droppings'), die direkt vom After gefressen werden; HRS 'Cecotrope droppings look like tiny bunches of grapes', ca. 28-30 % Rohprotein, Vitamine (B12 u. a.) aus Darmbakterien; Companion Animals eXtension: ohne sie 'could eventually become malnourished'; liegengebliebene Büschel = zu viele Pellets/Leckerli, zu wenig Heu (80 % Heu, HRS) oder Gesundheitsproblem -> Tierarzt; Rudi fegt alle Köttel weg (Kaninchen frisst direkt vom Po) -> riesiger Leckschutz-Trichter (Kaninchen hungert); Tipp: lassen, mehr Heu, bei Resten Tierarzt",
+    "titel": "Why You Shouldn't Stop Your Bunny Eating Its Poop",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-20T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7063925062600407494",
+    "quelle": "House Rabbit Society (rabbit.org/care/cecotropes), Companion Animals eXtension",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 35.7,
+    "youtube_titel": "Why Do Rabbits Eat Their Poop? 🐰 #shorts"
+  },
+  {
+    "datum": "2026-11-19T19:47:00+01:00",
+    "thema": "Müde Hummel nicht mit Honig füttern (Comedy-Story, 3D): Honig kann Erreger enthalten, die Hummeln krank machen; meist ruht die Hummel nur, ~45 Min warten, auf Blume setzen, nur als letzte Rettung 1-2 Tropfen 50/50 weißes Zuckerwasser auf Löffel",
+    "titel": "Why You Should Never Give A Tired Bee Honey",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-20T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-6265450224546591881",
+    "quelle": "Bumblebee Conservation Trust (bumblebeeconservation.org/faqs/sugar-water)",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "dauer_s": 29.4,
+    "youtube_titel": "Can You Give Bees Honey? 🐝 #shorts"
+  },
+  {
+    "datum": "2026-11-20T09:46:00+01:00",
+    "thema": "Meerschweinchen nie allein halten (Comedy-Story, 3D, zweisprachig): RSPCA 'Guinea pigs get lonely and shouldn't be kept alone', in der Natur Gruppen von 5-10 (RSPCA), allein Verhaltensstörungen möglich ('can develop abnormal behaviour and may suffer', RSPCA); Schweiz: Tierschutzverordnung seit 2008, Meerschweinchen mind. zu zweit (swissinfo 2019, BLV), Miet-Meerschweinchen von Priska Küng (SPIEGEL/ABC 2011); Rudi: 'Ich reiche doch' -> Spiegel (keine Antwort) -> Meerschweinchen-Kostüm (es versteckt sich); Tipp: mind. zwei, zwei Weibchen oder kastriertes Männchen mit Weibchen",
+    "titel": "Why Your Guinea Pig Should Never Live Alone",
+    "titel_de": "Warum dein Meerschweinchen nie allein leben darf",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-20T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7192247981264712344",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2541312249326843707",
+    "quelle": "RSPCA; Schweizer Tierschutzverordnung (swissinfo)",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": {
+      "de": 40.0,
+      "en": 34.5
+    },
+    "youtube_titel": "Can Guinea Pigs Live Alone? 🐹 #shorts"
+  },
+  {
+    "datum": "2026-11-20T14:21:00+01:00",
+    "thema": "Goldfischglas ist zu klein (Comedy-Story, 3D, zweisprachig): RSPCA 'goldfish bowls, jars, or children's tanks have not been designed with fish welfare in mind' – zu klein, kein Platz für Filter, wenig Oberfläche = zu wenig Sauerstoff, Temperatur schwankt schnell; 'goldfish require at least 60 litres of water each'; Goldfische werden bis 25 Jahre alt und über 30 cm lang (RSPCA); typisches Glas ca. 10 Liter (sciencenorway 2024); Rudi kauft Glas (Fisch schnappt an der Oberfläche) -> Schnorchel -> Fisch wächst aus dem Glas; Roast 'Digga, Rudi... Fische haben Kiemen'; Tipp: langes Becken mit Filter und Pflanzen (60 L pro Fisch) oder Gartenteich",
+    "titel": "Why Your Goldfish Bowl Is A Tiny Prison",
+    "titel_de": "Warum dein Goldfischglas ein Knast ist",
+    "youtube_titel": "Can Goldfish Live In A Bowl? 🐠 #shorts",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-20T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8404727273841311806",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1357965287578158473",
+    "quelle": "RSPCA",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": 45.4,
+    "dauer_en_s": 36.2
+  },
+  {
+    "datum": "2026-11-20T16:19:00+01:00",
+    "thema": "Schuldblick beim Hund (Comedy-Story, 3D, zweisprachig): Der 'schuldige Blick' zeigt kein schlechtes Gewissen, sondern ist eine Reaktion auf das Verhalten des Besitzers (Horowitz 2009, Behavioural Processes, Barnard College, 14 Hunde): Hunde, die das verbotene Leckerli gefressen hatten, zeigten nicht mehr Schuldblick als die, die es nicht gefressen hatten; deutlich mehr bei Schimpfen, am stärksten bei unschuldigen, aber ausgeschimpften Hunden; Zitat 'a response to owner cues'; Schuldblick = Beschwichtigung/Angst (AKC, VCA); nachträgliches Schimpfen wirkt nicht (VCA, AKC); Rudi hält Standpauke (Tag 2: nächstes Kissen) -> stellt Hund vor Gericht als Richter mit Perücke (Hund frisst das Beweisstück); Tipp: ruhig aufräumen, Kauspielzeug geben",
+    "titel": "Why Your Dog's Guilty Look Isn't Guilt",
+    "titel_de": "Warum der Schuldblick deines Hundes täuscht",
+    "youtube_titel": "Do Dogs Feel Guilty? 🐶 #shorts",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-21T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5250212817192204762",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4220132949241512451",
+    "quelle": "Horowitz 2009, Behavioural Processes (Barnard College); AKC; VCA",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": {
+      "de": 43.5,
+      "en": 36.2
+    }
+  },
+  {
+    "datum": "2026-11-20T20:53:00+01:00",
+    "thema": "Enten mit Brot füttern (Comedy-Story, 3D, zweisprachig): Brot ist für Enten Junkfood – macht satt, aber kaum Eiweiß/Vitamine/Mineralien (Utrecht University 2021: 'deficient in amino acids, fatty acids and several vitamins and minerals'), Enten suchen dann kein natürliches Futter mehr (Canal & River Trust: Bread 'fills the duck's stomach so that it doesn't forage'), LBV: 'Brot ist kein geeignetes Futter' (zu viel Salz, quillt auf); bei Jungvögeln mit Engelsflügel (Angel Wing) in Verbindung gebracht (Dacorum Council, RI DEM, Weirich 2021); Reste faulen, verbrauchen Sauerstoff, Algen, locken Ratten (LBV, Canal & River Trust; Utrecht: Überschuss ernährt ~153 Ratten pro Gebiet); Rudi wirft Brot (Held) -> ganze Tüte (Enten pappsatt, Rest versinkt) -> Riesenbaguette (Ratten kommen, 'Ratten-Imbiss'); Roast 'Digga, Rudi... Fastfood-Restaurant für Ratten'; Tipp: Haferflocken, aufgetaute Erbsen, Mais, nur eine kleine Handvoll, an Land",
+    "titel": "Why Bread Is Junk Food For Ducks",
+    "titel_de": "Warum dein Brot für Enten Junkfood ist",
+    "youtube_titel": "Can You Feed Ducks Bread? 🦆 #shorts",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-21T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7239770942724945087",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4639928455873184654",
+    "quelle": "Canal & River Trust, LBV, Utrecht University",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": {
+      "de": 43.3,
+      "en": 37.3
+    }
+  },
+  {
+    "datum": "2026-11-21T10:23:00+01:00",
+    "thema": "Hamster-Laufrad zu klein (Comedy-Story, 3D, zweisprachig): PDSA 'At least 30cm (12″) for Syrian Hamsters', zu kleine Räder 'forcing the hamster to run with a curve in their back which can cause long-term pain'; Blue Cross: mit dem Käfig gelieferte Räder oft zu klein; TVT: mind. 30 cm für Goldhamster; PetMD: bis zu 5 Meilen (8 km) pro Nacht; Reebs & St-Onge 2005 (Laboratory Animals, Univ. Moncton): Hamster wählen 35 cm statt 23 cm, mit nur dem 23-cm-Rad liefen sie halb so viel; Rudi kauft Starter-Set mit Mini-Rad (Hamster rennt wie eine Banane) -> quetscht sich selbst in ein Mini-Rad (Rücken knackt) -> Riesenrad (Hamster kriegt es nicht gedreht); Roast 'Digga, Rudi... statt ein Lineal zu nehmen'; Tipp: geschlossenes Rad ab 30 cm, Rücken gerade",
+    "titel": "Why Your Hamster's Wheel Is Wrecking Its Back",
+    "titel_de": "Warum das Laufrad deinem Hamster schadet",
+    "youtube_titel": "Is My Hamster Wheel Too Small? 🐹 #shorts",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-21T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5984851394613169249",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5722235966033215125",
+    "quelle": "PDSA, TVT, Univ. Moncton 2005",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": {
+      "de": 43.6,
+      "en": 37.5
+    }
+  },
+  {
+    "datum": "2026-11-21T13:57:00+01:00",
+    "thema": "Katzenbauch ist eine Falle (Comedy-Story, 3D, zweisprachig, Opener-Stil horror-trailer): Bauch zeigen ist Vertrauen/Begrüßung, keine Einladung zum Kraulen (Cats Protection, International Cat Care 'a display of trust'); Bauch ist besonders verletzlich (Sarah Ellis, iCatCare, Live Science 2026); Cats Protection Behaviour Guide: 'most are merely tolerating it or dislike it', Kraulen kann mit Kratzer oder Biss enden; besser Ohrenansatz, Wangen, Kinn (Mikel Delgado, Purdue); Rudi krault (Katze klammert, beißt, Hasentritt) -> Ofenhandschuhe (Katze geht) -> Kraul-O-Mat (nach 2 Sekunden zerlegt); Roast 'drei Akte, null dazugelernt ... Goldene Kralle'; Tipp: Wangen und Kinn kraulen oder Hallo sagen",
+    "titel": "Why Your Cat's Belly Is A Trap",
+    "titel_de": "Warum der Bauch deiner Katze eine Falle ist",
+    "youtube_titel": "Why Do Cats Attack When You Rub Their Belly? 🐱 #shorts",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-21T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6166479495283887950",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7502816298552673509",
+    "quelle": "Cats Protection, International Cat Care",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": {
+      "de": 41.7,
+      "en": 35.4
+    },
+    "opener_stil": "horror-trailer"
+  },
+  {
+    "datum": "2026-11-21T16:36:00+01:00",
+    "thema": "Vogelhäuschen als Keimschleuder (Comedy-Story, 3D, zweisprachig, Opener-Stil nachrichten): im klassischen Futterhäuschen sitzen die Vögel direkt im Futter und verunreinigen es mit Kot (LBV), Krankheiten wie Salmonellose und Trichomonaden übertragen sich dort besonders schnell (LBV); 2009 starben schätzungsweise 70.000-80.000 Grünfinken an Trichomonaden, Ansteckung an Futter-/Wasserstellen (NABU/LBV); NABU/LBV empfehlen Futtersäulen/Silos, klassisches Futterhaus täglich ausfegen und regelmäßig heiß auswaschen; Rudi baut Luxus-Villa (Meisen landen im Futter, kacken rein) -> Mini-Vogelklos (benutzt keiner) -> schrubbt stündlich (Platsch); Pointe 'Fünf-Sterne-Restaurant mit Klo im Teller'; Tipp: Futtersäule, altes Häuschen täglich ausfegen",
+    "titel": "Why Your Bird Feeder Is A Germ Bomb",
+    "titel_de": "Warum dein Vogelhäuschen eine Keimschleuder ist",
+    "youtube_titel": "Is Your Bird Feeder Making Birds Sick? 🐦 #shorts",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-22T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2052510325942435663",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=9122304369850208164",
+    "quelle": "LBV, NABU",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": {
+      "de": 41.2,
+      "en": 35.6
+    },
+    "opener_stil": "nachrichten"
+  },
+  {
+    "datum": "2026-11-21T21:02:00+01:00",
+    "thema": "Katzen-Wassernapf neben dem Futter (Comedy-Story, 3D, zweisprachig, Opener-Stil gameshow): Katzen trinken nicht gern direkt neben dem Futter (iCatCare 'Away from the food bowl: cats prefer not to drink next to their food', 'Avoid double bowls'); Vorfahren (Afrikanische Wildkatzen) fressen und trinken an verschiedenen Orten, damit Beutereste das Wasser nicht verunreinigen (Cats Protection); viele Katzen trinken zu wenig (VCA), mehr Trinken hilft bei Nieren/Blase (iCatCare); 4-kg-Katze ca. 200 ml/Tag (Cats Protection); Spielshow 'Was will die Katze?': Rudi stellt Wasser neben Futter (Katze trinkt aus der Blumenvase) -> goldener Doppelnapf (Katze trinkt aus Rudis Glas) -> Näpfe getrennt, Hauptpreis; Tipp: Wasser weg von Futter und Katzenklo, breite Schale, randvoll",
+    "titel": "Why Your Cat Won't Drink From Her Water Bowl",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-22T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=9028827825434805309",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7012491111924910570",
+    "quelle": "International Cat Care, Cats Protection",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "titel_de": "Warum deine Katze nicht aus ihrem Napf trinkt",
+    "dauer_s": {
+      "de": 43.0,
+      "en": 33.6
+    },
+    "youtube_titel": "Why Won't My Cat Drink From Her Water Bowl? 🐱 #shorts",
+    "opener_stil": "gameshow"
+  },
+  {
+    "datum": "2026-11-22T10:40:00+01:00",
+    "thema": "Hamsterwatte ist eine Falle (Comedy-Story, 3D, zweisprachig, Opener-Stil wetterbericht): flauschige Nestwatte (Watte, Kapok, Bambusflausch) trennt sich in dünne Fäden, die kaum reißen; Hamster verheddern sich, Fäden schnüren Beinchen ab bis zum Durchblutungsverlust, Amputation oder Einschläfern (RSPCA 'loss of circulation in tangled limbs resulting in amputation'); gefressen lebensgefährlicher Darmverschluss, oft als 'hamstersicher' verkauft (PDSA 'often marketed as safe for hamsters'); Woodgreen: Backentaschen-Vorfall; Wetterbericht 'Hamsterkäfig: 100 % Schnee' -> Rudi glaubt, Hamster friert, kippt Kuschelwatte rein (Backen voll) -> Faden am Bein, Rudis Lösung Schneekanone (Watteberg); Pointe 'Kuschelnest... Schneekugel'; Tipp: einfaches unparfümiertes Klopapier und Heu, tiefe Einstreu 25 cm (PDSA)",
+    "titel": "Why Fluffy Hamster Bedding Is A Trap",
+    "titel_de": "Warum Hamsterwatte eine Falle ist",
+    "youtube_titel": "Is Fluffy Bedding Safe For Hamsters? 🐹 #shorts",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-22T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7729572003706521400",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-358872890370471010",
+    "quelle": "RSPCA, PDSA",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "opener_stil": "wetterbericht",
+    "dauer_s": {
+      "de": 42.6,
+      "en": 35.5
+    }
+  },
+  {
+    "datum": "2026-11-22T14:30:00+01:00",
+    "thema": "Insektenhotel aus dem Baumarkt bleibt leer (Comedy-Story, 3D, zweisprachig, Opener-Stil hotelbewertung): Tannen-/Fichtenzapfen, Stroh, Lochziegel sind völlig sinnlos ('Keine Wildbiene möchte dort ein Ei legen', NABU Aachen); Bohrungen ins Stirnholz reißen, Bienen reißen sich daran die Flügel ein (NABU Aachen, NABU BW); Nisthilfen 'regelmäßig säubern' = 'Die sicherste Insekten-Vernichtungs-Methode ohne Chemie-Einsatz!' (NABU Aachen), in zugemauerten Röhrchen überwintert der Nachwuchs; Ein-Stern-Bewertung von Frau Mauerbiene -> Rudi bohrt in Baumscheibe (Holz reißt, Flügel kaputt) -> putzt im Herbst alles raus (Babys rausgeworfen); Tipp: Hartholz seitlich bohren 3-9 mm, 10 cm tief, glatt, hinten zu, sonnig, Blumen, im Winter in Ruhe lassen (NABU BW, NABU)",
+    "titel": "Why Your Bee Hotel Is A Ghost House",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-22T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7307957124376184921",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2791061325548402094",
+    "quelle": "NABU Aachen, NABU Baden-Württemberg",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "titel_de": "Warum dein Insektenhotel ein Geisterhaus ist",
+    "dauer_s": {
+      "de": 43.5,
+      "en": 35.8
+    },
+    "youtube_titel": "Why Is My Bee Hotel Empty? 🐝 #shorts",
+    "opener_stil": "hotelbewertung"
+  },
+  {
+    "datum": "2026-11-22T16:01:00+01:00",
+    "thema": "Igel nicht mit Mehlwürmern füttern (Comedy-Story, 3D): Mehlwürmer haben viel Phosphor und wenig Kalzium -> Kalzium-Phosphor-Ungleichgewicht, metabolische Knochenkrankheit, Igel können nicht mehr laufen (Cornwall Wildlife Trust 'contain a lot of phosphorus, which can lead to metabolic bone disease'); Igel fressen sie suchtartig und lassen anderes Futter stehen, besuchen nachts viele Gärten, 'nur ein paar als Leckerli' summiert sich (Wildlife Online); Woodland Trust: Vogelfutter inkl. Mehlwürmer meiden; Opener Selbsthilfegruppe 'Anonyme Wurmfresser' -> Rudis Schale Würmer -> Wurm-Automat 24/7 -> Wurm-Bar; Tipp: Katzenfutter mit Fleisch + flache Schale Wasser, nie Milch (RSPCA)",
+    "titel": "Why Mealworms Are Bad For Hedgehogs",
+    "titel_de": "Warum Mehlwürmer deinem Igel schaden",
+    "youtube_titel": "Can Hedgehogs Eat Mealworms? 🦔 #shorts",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-23T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6804641510953402655",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3562469426364134406",
+    "quelle": "Cornwall Wildlife Trust, Woodland Trust, RSPCA",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "opener_stil": "selbsthilfegruppe",
+    "dauer_s": {
+      "de": 42.0,
+      "en": 38.3
+    }
+  },
+  {
+    "datum": "2026-11-22T20:21:00+01:00",
+    "thema": "Hunde mögen keine Umarmungen (Comedy-Story, 3D, zweisprachig, Opener-Stil ueberwachungskamera): Umarmung schränkt Bewegung ein und wirkt bedrohlich, viele Hunde tolerieren sie nur (AKC); Coren: in 250 Fotos zeigten 81 % der umarmten Hunde Stress-Signale (AKC); Signale Lippen lecken, Gähnen, Weißes im Auge (Wal-Auge), Kopf weg, Ohren zurück (AKC); Rate-Frage 'Wie viele umarmte Hunde haben Stress?' (8 von 10 richtig); Überwachungskamera 18:03 Rudi mit offenen Armen -> Kuschelmaschine (Kuschel-O-Mat) -> Hund flieht hinters Sofa, Rudi im Teddykostüm; Tipp: Hund von selbst kommen lassen, sanft an der Schulter kraulen (RSPCA Australia)",
+    "titel": "Why Your Dog Secretly Hates Your Hugs",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-23T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2804164336067130754",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7982628746349887130",
+    "quelle": "AKC (Coren, 250 Fotos, 81 %), RSPCA Australia",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "titel_de": "Warum dein Hund deine Umarmungen hasst",
+    "dauer_s": 33.7,
+    "dauer_en_s": 33.3,
+    "youtube_titel": "Do Dogs Like Hugs? 🐶 #shorts",
+    "opener_stil": "ueberwachungskamera",
+    "rate_frage": {
+      "frage": "Wie viele umarmte Hunde haben Stress?",
+      "optionen": [
+        "8 von 10",
+        "Jeder 2.",
+        "1 von 10"
+      ],
+      "richtig": 0
+    }
+  },
+  {
+    "datum": "2026-11-23T10:57:00+01:00",
+    "thema": "Joghurtdrops für Kaninchen (Comedy-Story, 3D Look v3, zweisprachig, Opener werbespot): Leckerlis wie Joghurtdrops vermeiden (RWAF), zu viel Süßes kann tödliche Verdauungsprobleme auslösen; Zähne wachsen lebenslang, nur Heu schleift ab (PDSA); täglich Heu so groß wie das Kaninchen (RSPCA). Rate-Frage Heumenge, richtig B 'kaninchengroß'.",
+    "titel": "Why Yogurt Drops Are Junk Food For Your Rabbit",
+    "titel_de": "Warum Joghurtdrops Junkfood für dein Kaninchen sind",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-23T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-8463505523261878428",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8300470013037987555",
+    "quelle": "RWAF, RSPCA, PDSA",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": 33.8,
+    "dauer_en_s": 31.9,
+    "youtube_titel": "Are Yogurt Drops Bad For Rabbits? 🐰 #shorts",
+    "opener_stil": "werbespot"
+  },
+  {
+    "datum": "2026-11-23T13:22:00+01:00",
+    "thema": "Hamster nie baden (Comedy-Story, 3D Look v3, nur TikTok DE wegen 21-Uhr-Slot, Opener tatort): Wasserbad kühlt aus (Unterkühlung, krank), wäscht Hautfett aus, Stress (PetMD, Chewy); wilde Hamster wälzen sich in Sand; Chinchilla-Sand statt Staub (PetMD), Selbstputzen + Sandbad (RSPCA). Rate-Frage 'Worin baden wilde Hamster?', richtig B 'Sand'.",
+    "titel": "Why You Should Never Bathe Your Hamster",
+    "titel_de": "Warum du deinen Hamster nie baden solltest",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-23T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2967568539489514230",
+    "quelle": "PetMD, RSPCA, Chewy (Tierarzt-geprüft)",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de"
+    },
+    "dauer_s": 32.2,
+    "youtube_titel": null,
+    "opener_stil": "tatort"
+  },
+  {
+    "datum": "2026-11-23T16:21:00+01:00",
+    "thema": "Hamster tagsüber nie wecken (Comedy-Story, 3D Look v3, zweisprachig, Opener du-pov): Hamster sollen tagsüber ungestört schlafen, Anfassen beim Ruhen ist Stress (RSPCA); nur wach anfassen, schlafend werden sie Angst haben und beißen (PDSA); Uni Bristol Vet School: Überraschen im Schlaf 'will almost certainly result in you being bitten'; Ultraschall von Fernseher, Bildschirmen, Staubsauger stresst Hamster (RSPCA). Riesenhand reißt Dach ab -> POV Riese Rudi -> Rudi will mittags kuscheln (Biss) -> weckt sanft mit Trompete. Rate-Frage 'Was stresst Hamster mit Tönen, die du nicht hörst?' richtig A Fernseher. Tipp: abends, leise rascheln, Hamster selbst kommen lassen.",
+    "titel": "Why You Should Never Wake Your Hamster",
+    "titel_de": "Warum du deinen Hamster tagsüber nie wecken solltest",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-24T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-1877135687080849711",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-1397832720662051154",
+    "quelle": "RSPCA, PDSA, University of Bristol Vet School",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": 33.2,
+    "dauer_en_s": 31.0,
+    "youtube_titel": "Should You Wake Up Your Hamster? 🐹 #shorts",
+    "opener_stil": "du-pov",
+    "rate_frage": {
+      "frage": "Was stresst Hamster mit Tönen, die du nicht hörst?",
+      "optionen": [
+        "Fernseher",
+        "Zimmerpflanze",
+        "Teppich"
+      ],
+      "richtig": 0
+    }
+  },
+  {
+    "datum": "2026-11-23T21:16:00+01:00",
+    "thema": "Kaninchen-Trinkflasche statt Schale (Comedy-Story, 3D Look v3, zweisprachig, Opener nachrichten): RWAF 'Bowls are better than bottles as lapping from a bowl is more natural', Röhrchen verstopft und friert im Winter ein; Uni Zürich (Tschudin 2011): Kaninchen bevorzugen offene Schalen, auch wenn sie Nippeltränken gewohnt sind; aus der Flasche 3-4x so lange für dieselbe Menge. Eilmeldung Durststreik -> Riesenflasche (1 Tropfen) -> Flasche gefriert, Rudi föhnt. Rate-Frage 'Wie viel länger dauert die Flasche?' richtig A 3-4x. Tipp: schwere Keramikschale, täglich frisch, Flasche nur Reserve.",
+    "titel": "Why Your Bunny Secretly Hates Its Water Bottle",
+    "titel_de": "Warum dein Kaninchen seine Trinkflasche hasst",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-24T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6879970931756582823",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=410803331844949777",
+    "quelle": "RWAF, Uni Zürich (Tschudin et al. 2011)",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": 33.6,
+    "dauer_en_s": 30.8,
+    "youtube_titel": "Water Bottle Or Bowl For Rabbits? 🐰 #shorts",
+    "opener_stil": "nachrichten",
+    "rate_frage": {
+      "frage": "Wie viel länger dauert Trinken aus der Flasche? / How much longer does drinking from a bottle take?",
+      "optionen": [
+        "3–4× so lang / 3–4× longer",
+        "Gleich lang / Same time",
+        "Doppelt so lang / Twice as long"
+      ],
+      "richtig": 0
+    }
+  },
+  {
+    "datum": "2026-11-24T10:27:00+01:00",
+    "thema": "Stauden im Herbst nicht abschneiden (Comedy-Story, 3D Look v3, zweisprachig, Opener kuendigung): hohle Stängel und Samenstände bis zum Frühjahr stehen lassen (NABU Niedersachsen, NABU BW); Marienkäfer und Florfliegen brauchen Staudenstängel als Quartier, britische Studie: im Schnitt über 120 Insektenlarven pro Schilfhalm (NABU Bremen); Samen als Winterfutter für Stieglitz (NABU BW, NABU Bremen). Kündigung von Vermieter Rudi an Marienkäfer Lotti -> Heckenschere ratzekahl, Käfer ziehen mit Koffern aus -> Plastikblumen für den Stieglitz (KLONK). Rate-Frage 'Wie viele Larven in einem Halm?' richtig B 'Über 120'. Tipp: Stängel bis Frühling stehen lassen, Laub unter die Hecke.",
+    "titel": "Why You're Evicting Ladybugs Every Fall",
+    "titel_de": "Warum du im Herbst Marienkäfer rauswirfst",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-24T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5087622190764308312",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2195116596738832357",
+    "quelle": "NABU (Bremen, Niedersachsen, Baden-Württemberg)",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": {
+      "de": 33.9,
+      "en": 34.3
+    },
+    "youtube_titel": "Should You Cut Back Perennials In Fall? 🐞 #shorts",
+    "opener_stil": "kuendigung"
+  },
+  {
+    "datum": "2026-11-24T13:17:00+01:00",
+    "thema": "Meerschweinchen Vitamin C (Comedy-Story, 3D Look v3): kann wie der Mensch kein Vitamin C bilden, Pellets verlieren bis zur Hälfte in 90 Tagen, Vitamin C im Wasser zerfällt in Stunden, Tipp täglich Paprika + frisches Futter. Opener piratenfilm (Logbuch Tag 90, Krümel mit Dreispitz)",
+    "titel": "Why Your Guinea Pig Gets A Pirate Disease",
+    "titel_de": "Warum dein Meerschweinchen Piraten-Krankheit kriegt",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-24T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3530804331580114093",
+    "quelle": "Merck Vet Manual, US National Research Council (NCBI), NC State Vet Hospital, PetMD",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de"
+    },
+    "dauer_s": 32.5,
+    "youtube_titel": null,
+    "opener_stil": "piratenfilm",
+    "rate_frage": {
+      "frage": "Wer kann Vitamin C auch nicht selbst bilden?",
+      "optionen": [
+        "Du",
+        "Dein Hund",
+        "Deine Katze"
+      ],
+      "richtig": 0
+    }
+  },
+  {
+    "datum": "2026-11-24T15:53:00+01:00",
+    "thema": "Kaninchen an der Leine (Comedy-Story, 3D Look v3, zweisprachig, Opener tierdoku): RWAF rät von Geschirr-Spaziergängen ab (Gefahr durch Krankheiten wie Myxomatose/RHD, Hunde/Katzen, Flucht, Verletzung), Kaninchen am aktivsten in der Dämmerung und rennen in kurzen, schnellen Sprints; RSPCA: ängstliche Kaninchen flüchten und verstecken sich, die Leine verhindert das -> Stress, Verletzung beim Aufprall am Leinenende. Tierdoku durchs Fernglas -> Hund bellt, Hoppel flitzt, Leine zu Ende -> Rudi joggt, Hoppel parkt. Rate-Frage 'Wann wollen Kaninchen rennen?' richtig B Dämmerung. Tipp: großes sicheres Gehege, rund um die Uhr offen.",
+    "titel": "Why Your Bunny Secretly Hates The Leash",
+    "titel_de": "Warum dein Kaninchen die Leine hasst",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-25T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2385770011507012513",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2213320382016078377",
+    "quelle": "RWAF, RSPCA",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": 34.6,
+    "youtube_titel": "Should You Walk Your Rabbit On A Leash? 🐰 #shorts"
+  },
+  {
+    "datum": "2026-11-24T21:20:00+01:00",
+    "thema": "Tiefsee-Anglerfisch: Zwerg-Männchen beißt sich am Weibchen fest und verschmilzt (gemeinsamer Blutkreislauf, Augen/Flossen/Organe schrumpfen); Weibchen bis >60x länger und ~500.000x schwerer (Ceratias holboelli); Grund: in der Tiefsee treffen sich Weibchen und Männchen sonst nur selten (UW News 2020, Pietsch; Isakov 2022; Swann et al. 2020 Science/MPI Freiburg). Rudi taucht als Moderator von 'Tiefsee-Dating' (Safari/Expedition-Format), sucht den Bräutigam mit Taschenlampe, der klebt am Bauch",
+    "titel": "Why Does A Male Anglerfish Fuse With His Mate?",
+    "titel_de": "Warum der Anglerfisch-Mann mit seiner Frau verschmilzt",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-25T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2770634428801200429",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4062593506298619",
+    "quelle": "University of Washington News 2020 (Pietsch), MPI Freiburg / Science 2020",
+    "kategorie": "exotisch",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": 32.8,
+    "dauer_en_s": 32.0,
+    "youtube_titel": "Why Do Male Anglerfish Fuse With Females? 🐟 #shorts",
+    "opener_stil": "dating-show",
+    "rate_frage": {
+      "frage": "Wie viel schwerer ist sie als ihr Mann?",
+      "optionen": [
+        "500.000-mal",
+        "1.000-mal",
+        "10-mal"
+      ],
+      "richtig": 0
+    }
+  },
+  {
+    "datum": "2026-11-25T12:48:00+01:00",
+    "thema": "Hamster nagt am Gitter = Stressverhalten, kein Hunger/Zähne: wilde Goldhamster graben 36-106 cm tief (Ø 65 cm, Gattermann 2001 Uni Halle); Studie Uni Bern (Hauzenberger et al. 2006): 10 cm Einstreu viel Gitternagen, bei 80 cm nie, ab 40 cm bauen alle eigene Baue; Vet Record 2024: flachere Einstreu -> mehr Gitterbeißen. Tipp mind. 40 cm Einstreu festdrücken (Comedy-Story, 3D Look v3, zweisprachig; Rudi: Futter, Nagestab, Ohrstöpsel)",
+    "titel": "Why Your Hamster Chews The Cage Bars",
+    "titel_de": "Warum dein Hamster am Gitter nagt",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-25T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3568074419760116697",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=442987772310472549",
+    "quelle": "Hauzenberger, Gebhardt-Henrich & Steiger 2006 (Uni Bern), Gattermann et al. 2001 J Zool (Uni Halle), Fox et al. 2024 Vet Record",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": 33.6,
+    "dauer_en_s": 27.2,
+    "youtube_titel": "Why Does My Hamster Bite The Cage Bars? 🐹 #shorts",
+    "opener_stil": "knast-ausbruch",
+    "erstes_bild": "Goldhamster steht auf den Hinterbeinen und beißt mit gebleckten Zähnen in einen Gitterstab, Blick direkt in die Kamera, Späne fliegen, KRRK-Geräuschtext, roter Stempel AUSBRUCH?! ab Bild 1, Kamera zoomt schnell auf sein Gesicht",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 0.7,
+      "hell": 157.6,
+      "kontrast": 71.4,
+      "bewegung": 6.62,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "rate_frage": {
+      "frage": "Wie tief buddeln wilde Hamster?",
+      "optionen": [
+        "Eine Handbreit",
+        "Über 1 Meter",
+        "5 Meter"
+      ],
+      "richtig": 1
+    }
+  },
+  {
+    "datum": "2026-11-25T14:21:00+01:00",
+    "thema": "Spatz braucht im Winter eine Badewanne (Comedy-Story, 3D Look v3, nur TikTok DE wegen 21-Uhr-Slot, Opener hotel-bewertung): Vögel brauchen im Winter Wasser zum Trinken und Baden, saubere Federn plustern sich auf und halten die Körperwärme (RSPB); im Herbst wird das Gefieder vom Haussperling 70 % schwerer (BTO); bei Frost ist die Gartentränke oft die einzige offene Wasserstelle (BTO); nie Salz, Frostschutz, Glycerin oder Zucker ins Wasser, schadet den Federn oder ist giftig (RSPB, RSPCA). Hotelbewertung 1 Stern (Wanne gefroren, Chef Rudi) -> Rudi kippt Salz aufs Eis (GIFTIG) -> Rudi strickt Pulli, Spatz hat schon einen. Rate-Frage 'Wie viel schwerer wird das Gefieder im Herbst?' richtig B +70 %. Tipp: flache Schale, täglich frisch, Tischtennisball gegen Eis (RSPB).",
+    "titel": "Why Your Sparrow Needs A Bath In Winter",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-25T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1533938298182582849",
+    "quelle": "RSPB (Keep water available for birds in winter; bird bath buying guide), BTO (Garden birds in winter)",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de"
+    },
+    "titel_de": "Warum dein Spatz im Winter eine Badewanne braucht",
+    "dauer_s": 33.5,
+    "youtube_titel": null,
+    "opener_stil": "hotel-bewertung",
+    "rate_frage": {
+      "frage": "Wie viel schwerer wird das Gefieder vom Spatz im Herbst? / How much heavier does a sparrow's plumage get in fall?",
+      "optionen": [
+        "+7 %",
+        "+70 %",
+        "Doppelt / Double"
+      ],
+      "richtig": 1
+    },
+    "erstes_bild": "Spatz rutscht mit gespreizten Beinen und flatternden Flügeln über die zugefrorene Vogeltränke, Schnee wirbelt, Kamera zoomt schnell ran, gelber 1-STERN-Stempel knallt sofort quer ins Bild",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 8.7,
+      "hell": 205.7,
+      "kontrast": 43.6,
+      "bewegung": 2.86,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    }
+  },
+  {
+    "datum": "2026-11-25T16:42:00+01:00",
+    "thema": "Zombie-Schnecke: Saugwurm Leucochloridium paradoxum wächst in den Fühlern der Bernsteinschnecke zu gestreiften, pulsierenden Brutschläuchen (bis ~80x/min), die wie Raupen aussehen; bis zu 250 Larven pro Brutschlauch (BBC Wildlife/Discover Wildlife); infizierte Schnecken sitzen 'more exposed, better illuminated, higher in the vegetation' (Wesołowska & Wesołowski 2014, J. of Zoology, Białowieża); Vogel frisst Brutschlauch, Eier im Kot, nächste Schnecke frisst den Kot; kommt auch in Deutschland vor. Rudi auf Expedition hält die Fühler für tanzende Raupen -> Schirm (Schnecke kriecht zurück ins Licht) -> Höhle (klettert aufs Dach, Amsel landet). Opener kinotrailer. Rate-Frage Larven pro Fühler, richtig C 'bis zu 250' (Comedy-Story, 3D Look v3, zweisprachig, exotisch Safari-Format)",
+    "titel": "Why Does This Snail Want To Get Eaten?",
+    "titel_de": "Warum diese Schnecke gefressen werden will",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-26T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2322638578071682992",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4210065743374336696",
+    "quelle": "Wesołowska & Wesołowski 2014, Journal of Zoology 292:151-155; BBC Wildlife (Discover Wildlife) 2026",
+    "kategorie": "exotisch",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "dauer_s": 32.5,
+    "dauer_en_s": 34.3,
+    "youtube_titel": "What Is The Zombie Snail Parasite? 🐌 #shorts",
+    "opener_stil": "kinotrailer",
+    "erstes_bild": "Nahaufnahme Bernsteinschnecke oben auf einem Schilfblatt, beide Fühler dick grün gestreift und pulsierend, Amsel stürzt von oben ins Bild, schnelle Kamerafahrt, roter Stempel FRISS MICH! ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 12.0,
+      "hell": 189.0,
+      "kontrast": 39.8,
+      "bewegung": 3.82,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    }
+  },
+  {
+    "datum": "2026-11-25T21:30:00+01:00",
+    "thema": "Kaninchen-Müsli ruiniert die Zähne (Zähne wachsen 2-2,5 mm/Woche, selektives Fressen, Studie Uni Edinburgh)",
+    "titel": "Why Rabbit Muesli Wrecks Your Bunny's Teeth",
+    "status": "entwurf",
+    "geplant_fuer": "2026-11-26T16:00:00+01:00",
+    "plannerUrl": {
+      "tiktok": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4180027805224750666",
+      "youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3107708353454556158"
+    },
+    "quelle": "PDSA, BVNA (Lord 2022), Uni Edinburgh (Meredith et al.)",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "de",
+      "youtube": "en"
+    },
+    "titel_de": "Warum Müsli die Zähne deines Kaninchens ruiniert",
+    "dauer_s": 30.7,
+    "youtube_titel": "Is Muesli Bad For Rabbits? 🐰 #shorts",
+    "erstes_bild": "Kaninchen Hoppel mit riesigen, viel zu langen Schneidezähnen sitzt groß in der Bildmitte, bunte Müsliflocken prasseln von oben auf ihn, schnelle Zoomfahrt, roter Stempel AUA! ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 0.1,
+      "hell": 99.6,
+      "kontrast": 74.9,
+      "bewegung": 4.88,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "tierart": "kaninchen",
+    "notiz": "25.11.2026 22:06 von Hermann gestoppt (zu viele Kaninchen-Videos); TikTok + YouTube in Metricool auf Entwurf gesetzt, 26.11. 16:00 ist wieder frei."
+  },
+  {
+    "datum": "2026-11-30T15:10:00+01:00",
+    "thema": "Landschildkröte im Kühlschrank überwintern (4-6 °C, über 10 °C wacht sie auf, unter 0 °C Blindheit; Tierarzt-Check, Thermometer, wöchentlich wiegen)",
+    "titel": "Why Your Tortoise Belongs In The Fridge",
+    "status": "geplant",
+    "geplant_fuer": "2026-11-30T16:00:00+01:00",
+    "plannerUrl": {
+      "tiktok": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8960229111587226694",
+      "youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-8591419239344812867"
+    },
+    "quelle": "Tortoise Protection Group, BVA",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en",
+      "youtube": "en"
+    },
+    "dauer_s": 29.9,
+    "youtube_titel": "Should You Hibernate A Tortoise In The Fridge? 🐢 #shorts",
+    "erstes_bild": "Kühlschranktür schwingt auf, kalter Nebel quillt heraus, die Landschildkröte sitzt groß zwischen Milch und Käse im Fach und guckt empört in die Kamera, Kamera zoomt schnell ran, blauer 5-GRAD-Stempel knallt sofort ins Bild",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 2.4,
+      "hell": 206.6,
+      "kontrast": 36.5,
+      "bewegung": 1.47,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "tierart": "schildkroete",
+    "opener_stil": "superheld",
+    "notiz": "Gebaut 26.11. (Lauf abgebrochen), eingeplant 30.11. Nach PR #29 TikTok englisch (Fassung ohne Abo-Schild)."
+  },
+  {
+    "datum": "2026-11-30T15:39:00+01:00",
+    "thema": "Spiegel im Wellensittich-Käfig: Welli erkennt sich nicht, hält Spiegelbild für Partnerin, würgt Körner hoch, schluckt sie wieder -> Kropfentzündung, kann tödlich enden (Deutscher Tierschutzbund). Rudi verheiratet Pieps mit einem 2-Dollar-Spiegel, hängt drei weitere Bräute dazu. Rate-Frage 'Was schenkt Pieps seinen Spiegel-Bräuten?' richtig B 'hochgewürgte Körner'. Tipp: Spiegel raus, echter Kumpel rein (Comedy-Story, 3D Look v3, nur Englisch)",
+    "titel": "Why This Mirror Is Making Your Budgie Sick",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-30T18:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7236579928367776968",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5664739512370349082",
+    "quelle": "Deutscher Tierschutzbund, Broschüre 'Haltung von Wellensittichen' (EN: 'Keeping budgies'); SPCA NZ",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en",
+      "youtube": "en"
+    },
+    "tierart": "wellensittich",
+    "dauer_s": 30.0,
+    "youtube_titel": "Are Mirrors Bad For Budgies? 🦜 #shorts",
+    "opener_stil": "hochzeit",
+    "rate_frage": {
+      "frage": "Was schenkt Pieps seinen Spiegel-Bräuten? / What does Pieps give his mirror brides?",
+      "optionen": [
+        "Ein Liebeslied / A love song",
+        "Hochgewürgte Körner / Thrown-up seeds",
+        "Eine Feder / A feather"
+      ],
+      "richtig": 1
+    },
+    "erstes_bild": "Grüner Wellensittich schnäbelt hektisch mit seinem Spiegelbild, Herzen ploppen aus dem Käfig, Kamera zoomt schnell auf die beiden Schnäbel am Spiegel, pinker VERLIEBT!-Stempel ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 7.9,
+      "hell": 200.0,
+      "kontrast": 36.4,
+      "bewegung": 2.44,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    }
+  },
+  {
+    "datum": "2026-11-30",
+    "thema": "Saitenwurm (Paragordius/Spinochordodes) steuert Grille in den Pool: Wurm bis 1 foot lang, 81,5 % der befallenen vs 9,8 % gesunder Grillen springen ins Wasser (Thomas 2008), harmlos für Menschen, taucht in Pools/Waschbecken/Toiletten auf (Comedy-Story, 3D Look v3, nur Englisch)",
+    "titel": "Why Did This Cricket Just Jump Into The Pool?",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-11-30T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-4268924659919205280",
+    "quelle": "Thomas et al. 2002 J. Evol. Biol.; Thomas et al. 2008 Animal Behaviour; UC IPM; Colorado State Univ. Extension",
+    "kategorie": "exotisch",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en"
+    },
+    "tierart": "grille",
+    "dauer_s": 32.6,
+    "youtube_titel": null,
+    "opener_stil": "sportkommentar",
+    "erstes_bild": "Heimchen fliegt groß mitten im Sprung über Rudis Pool in der Nacht, Kamera rast mit, Wasser spritzt hoch, roter Stempel SPLASH! ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 6.7,
+      "hell": 182.0,
+      "kontrast": 73.9,
+      "bewegung": 3.01,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "rate_frage": {
+      "frage": "How long is the worm hiding inside the cricket?",
+      "optionen": [
+        "A  One foot",
+        "B  One inch",
+        "C  Four inches"
+      ],
+      "richtig": 0
+    }
+  },
+  {
+    "datum": "2026-12-01",
+    "thema": "Erwachsene Katzen miauen kaum andere Katzen an, nur Menschen; Kätzchen miauen die Mutter an, unter Katzen Fauchen/Knurren/Körpersprache (ASPCA, Cats Protection) (Comedy-Story, 3D Look v3, nur Englisch, Viral-Bausteine)",
+    "titel": "Your Cat Never Meows At Other Cats",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-01T10:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3025618702495431885",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6884403704555850695",
+    "tiktok_url": "https://www.tiktok.com/@dailynatureguy/video/7714260098792574230",
+    "youtube_url": "https://www.youtube.com/shorts/S5k7h_hHCWg",
+    "quelle": "ASPCA (Meowing and Yowling); Cats Protection",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en",
+      "youtube": "en"
+    },
+    "tierart": "katze",
+    "dauer_s": 24.8,
+    "youtube_titel": "Why Does My Cat Meow At Me But Not Other Cats? 🐱 #shorts",
+    "hook_typ": "behauptung",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "opener_stil": "countdown",
+    "erstes_bild": "Graue Katze Luna groß im Bild mitten im Miauen mit offenem Maul zu Rudi am Laptop, Kamera schiebt schnell heran, roter MEOW!-Stempel ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 11.7,
+      "hell": 192.3,
+      "kontrast": 36.3,
+      "bewegung": 2.95,
+      "still_bilder": 5,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "rate_frage": {
+      "frage": "Who do grown cats meow at?",
+      "optionen": [
+        "A  Other cats",
+        "B  Humans"
+      ],
+      "richtig": 1,
+      "koeder": 0,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Rudis Job-Interview per Videocall",
+      "frist": "10 Minuten"
+    },
+    "finte": "Rudi holt Luna einen Kater als Gesprächspartner und tippt selbstsicher auf A, die zwei Katzen sitzen sich gegenüber, als würden sie gleich plaudern",
+    "rehook_beat": 5,
+    "callback": "Letztes Bild ist wieder die Laptop-Einstellung vom Anfang, aber jetzt miaut Rudi selbst ins laufende Interview und Luna schaut entsetzt zur Kamera",
+    "schauplaetze": [
+      "wohnzimmer"
+    ]
+  },
+  {
+    "datum": "2026-12-01",
+    "thema": "Hausspinnen rausbringen tötet sie oft: <5 % der Spinnen im Haus waren je draußen, Hausspinnen-Arten leben seit der Römerzeit in Gebäuden, viele sterben draußen (v. a. im Winter); Tipp: in Garage/Keller umsetzen (Comedy-Story, 3D Look v3, nur Englisch)",
+    "titel": "Putting Spiders Outside Often Kills Them",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-01T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3094914300814117057",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=172527046150344489",
+    "quelle": "Burke Museum (Rod Crawford, Spider Myths); National Geographic 2024; Live Science",
+    "kategorie": "haus-kueche",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en",
+      "youtube": "en"
+    },
+    "tierart": "spinne",
+    "dauer_s": 25.3,
+    "youtube_titel": "Should You Put Spiders Outside? 🕷️ #shorts",
+    "opener_stil": "wetterbericht",
+    "erstes_bild": "Großes Wasserglas knallt von oben über eine Winkelspinne auf dem Flurboden, Kamera rast heran, Beine zappeln, Schnee weht rein, roter Stempel GOTCHA! ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 11.6,
+      "hell": 186.1,
+      "kontrast": 43.4,
+      "bewegung": 5.02,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "rate_frage": {
+      "frage": "How many house spiders ever lived outside?",
+      "optionen": [
+        "A  Most of them",
+        "B  Under 1 in 20"
+      ],
+      "richtig": 1,
+      "koeder": 0,
+      "aufloesung_beat": 6
+    },
+    "hook_typ": "behauptung",
+    "stimme": "liam",
+    "stimme_tempo": 1.12,
+    "viral_bausteine": true,
+    "einsatz": {
+      "verlust": "Oma kommt zu Besuch und hasst Spinnen",
+      "frist": "5 Minuten (Wanduhr und Countdown 5:00 im Bild)"
+    },
+    "finte": "Rudi ist sicher, dass die Spinne vor der Kälte reingekommen ist (also Antwort A), und kippt sie selbstbewusst in den Schnee, bevor die EXPECTED/ACTUALLY-Karte B zeigt.",
+    "rehook_beat": 5,
+    "callback": "Letztes Bild ist wieder die Glas-Knall-Einstellung vom Anfang, aber jetzt trägt die Spinne Rudis rote Bommelmütze und auf dem Glas klebt das Schild GARAGE.",
+    "schauplaetze": [
+      "Rudis Flur",
+      "Haustür im Schnee"
+    ]
+  },
+  {
+    "datum": "2026-12-04",
+    "thema": "Kompost im Winter nicht umsetzen: Kröten, Frösche, Blindschleichen überwintern darin",
+    "titel": "Why You Should Never Turn Your Compost In Winter",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-04 16:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-771844421246958331",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-9180301429006647247",
+    "quelle": "Froglife (froglife.org/info-advice/compost-heaps)",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en",
+      "youtube": "en"
+    },
+    "tierart": "kroete",
+    "dauer_s": 24.4,
+    "youtube_titel": "Should You Turn Your Compost In Winter? #shorts",
+    "opener_stil": "naturdoku-fluestern",
+    "hook_typ": "why",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "erstes_bild": "Eine Grabegabel knallt von oben in den Komposthaufen, Erde spritzt, direkt daneben schießt der Kopf einer Erdkröte mit riesigen Kupferaugen aus dem Kompost, Kamera rast heran, Stempel THUNK! ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 7.9,
+      "hell": 169.9,
+      "kontrast": 53.0,
+      "bewegung": 5.77,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "rate_frage": {
+      "frage": "Who else sleeps in a winter compost heap?",
+      "optionen": [
+        "A  Just worms",
+        "B  Frogs & lizards"
+      ],
+      "richtig": 1,
+      "koeder": 0,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Pokal beim Gartenwettbewerb (Rudi braucht frische Erde fürs Beet)",
+      "frist": "Jury kommt um 12:00 (Uhr 11:58 und Pokal im Bild)"
+    },
+    "finte": "Rudi ist sich sicher, dass nur Würmer drin wohnen (A), sagt es laut mit Stempel JUST WORMS! und gräbt weiter, bevor der Querschnitt Frosch und Blindschleiche zeigt und die EXPECTED/ACTUALLY-Karte B bestätigt.",
+    "rehook_beat": 5,
+    "callback": "Letztes Bild ist wieder die Gabel-Einstellung vom Anfang, aber die Gabel steckt jetzt mit Schild DO NOT DISTURB neben dem Haufen und die Kröte schläft zugedeckt unter einem Laubblatt.",
+    "schauplaetze": [
+      "Garten am Komposthaufen",
+      "Querschnitt durch den Kompost"
+    ],
+    "elevenlabs_credits": 332
   }
- },
- {
-  "datum": "2026-11-20T20:53:00+01:00",
-  "thema": "Enten mit Brot füttern (Comedy-Story, 3D, zweisprachig): Brot ist für Enten Junkfood – macht satt, aber kaum Eiweiß/Vitamine/Mineralien (Utrecht University 2021: 'deficient in amino acids, fatty acids and several vitamins and minerals'), Enten suchen dann kein natürliches Futter mehr (Canal & River Trust: Bread 'fills the duck's stomach so that it doesn't forage'), LBV: 'Brot ist kein geeignetes Futter' (zu viel Salz, quillt auf); bei Jungvögeln mit Engelsflügel (Angel Wing) in Verbindung gebracht (Dacorum Council, RI DEM, Weirich 2021); Reste faulen, verbrauchen Sauerstoff, Algen, locken Ratten (LBV, Canal & River Trust; Utrecht: Überschuss ernährt ~153 Ratten pro Gebiet); Rudi wirft Brot (Held) -> ganze Tüte (Enten pappsatt, Rest versinkt) -> Riesenbaguette (Ratten kommen, 'Ratten-Imbiss'); Roast 'Digga, Rudi... Fastfood-Restaurant für Ratten'; Tipp: Haferflocken, aufgetaute Erbsen, Mais, nur eine kleine Handvoll, an Land",
-  "titel": "Why Bread Is Junk Food For Ducks",
-  "titel_de": "Warum dein Brot für Enten Junkfood ist",
-  "youtube_titel": "Can You Feed Ducks Bread? 🦆 #shorts",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-21T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7239770942724945087",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4639928455873184654",
-  "quelle": "Canal & River Trust, LBV, Utrecht University",
-  "kategorie": "garten",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "dauer_s": {
-   "de": 43.3,
-   "en": 37.3
-  }
- },
- {
-  "datum": "2026-11-21T10:23:00+01:00",
-  "thema": "Hamster-Laufrad zu klein (Comedy-Story, 3D, zweisprachig): PDSA 'At least 30cm (12″) for Syrian Hamsters', zu kleine Räder 'forcing the hamster to run with a curve in their back which can cause long-term pain'; Blue Cross: mit dem Käfig gelieferte Räder oft zu klein; TVT: mind. 30 cm für Goldhamster; PetMD: bis zu 5 Meilen (8 km) pro Nacht; Reebs & St-Onge 2005 (Laboratory Animals, Univ. Moncton): Hamster wählen 35 cm statt 23 cm, mit nur dem 23-cm-Rad liefen sie halb so viel; Rudi kauft Starter-Set mit Mini-Rad (Hamster rennt wie eine Banane) -> quetscht sich selbst in ein Mini-Rad (Rücken knackt) -> Riesenrad (Hamster kriegt es nicht gedreht); Roast 'Digga, Rudi... statt ein Lineal zu nehmen'; Tipp: geschlossenes Rad ab 30 cm, Rücken gerade",
-  "titel": "Why Your Hamster's Wheel Is Wrecking Its Back",
-  "titel_de": "Warum das Laufrad deinem Hamster schadet",
-  "youtube_titel": "Is My Hamster Wheel Too Small? 🐹 #shorts",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-21T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5984851394613169249",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5722235966033215125",
-  "quelle": "PDSA, TVT, Univ. Moncton 2005",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "dauer_s": {
-   "de": 43.6,
-   "en": 37.5
-  }
- },
- {
-  "datum": "2026-11-21T13:57:00+01:00",
-  "thema": "Katzenbauch ist eine Falle (Comedy-Story, 3D, zweisprachig, Opener-Stil horror-trailer): Bauch zeigen ist Vertrauen/Begrüßung, keine Einladung zum Kraulen (Cats Protection, International Cat Care 'a display of trust'); Bauch ist besonders verletzlich (Sarah Ellis, iCatCare, Live Science 2026); Cats Protection Behaviour Guide: 'most are merely tolerating it or dislike it', Kraulen kann mit Kratzer oder Biss enden; besser Ohrenansatz, Wangen, Kinn (Mikel Delgado, Purdue); Rudi krault (Katze klammert, beißt, Hasentritt) -> Ofenhandschuhe (Katze geht) -> Kraul-O-Mat (nach 2 Sekunden zerlegt); Roast 'drei Akte, null dazugelernt ... Goldene Kralle'; Tipp: Wangen und Kinn kraulen oder Hallo sagen",
-  "titel": "Why Your Cat's Belly Is A Trap",
-  "titel_de": "Warum der Bauch deiner Katze eine Falle ist",
-  "youtube_titel": "Why Do Cats Attack When You Rub Their Belly? 🐱 #shorts",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-21T21:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6166479495283887950",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7502816298552673509",
-  "quelle": "Cats Protection, International Cat Care",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "dauer_s": {
-   "de": 41.7,
-   "en": 35.4
-  },
-  "opener_stil": "horror-trailer"
- },
- {
-  "datum": "2026-11-21T16:36:00+01:00",
-  "thema": "Vogelhäuschen als Keimschleuder (Comedy-Story, 3D, zweisprachig, Opener-Stil nachrichten): im klassischen Futterhäuschen sitzen die Vögel direkt im Futter und verunreinigen es mit Kot (LBV), Krankheiten wie Salmonellose und Trichomonaden übertragen sich dort besonders schnell (LBV); 2009 starben schätzungsweise 70.000-80.000 Grünfinken an Trichomonaden, Ansteckung an Futter-/Wasserstellen (NABU/LBV); NABU/LBV empfehlen Futtersäulen/Silos, klassisches Futterhaus täglich ausfegen und regelmäßig heiß auswaschen; Rudi baut Luxus-Villa (Meisen landen im Futter, kacken rein) -> Mini-Vogelklos (benutzt keiner) -> schrubbt stündlich (Platsch); Pointe 'Fünf-Sterne-Restaurant mit Klo im Teller'; Tipp: Futtersäule, altes Häuschen täglich ausfegen",
-  "titel": "Why Your Bird Feeder Is A Germ Bomb",
-  "titel_de": "Warum dein Vogelhäuschen eine Keimschleuder ist",
-  "youtube_titel": "Is Your Bird Feeder Making Birds Sick? 🐦 #shorts",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-22T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2052510325942435663",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=9122304369850208164",
-  "quelle": "LBV, NABU",
-  "kategorie": "garten",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "dauer_s": {
-   "de": 41.2,
-   "en": 35.6
-  },
-  "opener_stil": "nachrichten"
- },
- {
-  "datum": "2026-11-21T21:02:00+01:00",
-  "thema": "Katzen-Wassernapf neben dem Futter (Comedy-Story, 3D, zweisprachig, Opener-Stil gameshow): Katzen trinken nicht gern direkt neben dem Futter (iCatCare 'Away from the food bowl: cats prefer not to drink next to their food', 'Avoid double bowls'); Vorfahren (Afrikanische Wildkatzen) fressen und trinken an verschiedenen Orten, damit Beutereste das Wasser nicht verunreinigen (Cats Protection); viele Katzen trinken zu wenig (VCA), mehr Trinken hilft bei Nieren/Blase (iCatCare); 4-kg-Katze ca. 200 ml/Tag (Cats Protection); Spielshow 'Was will die Katze?': Rudi stellt Wasser neben Futter (Katze trinkt aus der Blumenvase) -> goldener Doppelnapf (Katze trinkt aus Rudis Glas) -> Näpfe getrennt, Hauptpreis; Tipp: Wasser weg von Futter und Katzenklo, breite Schale, randvoll",
-  "titel": "Why Your Cat Won't Drink From Her Water Bowl",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-22T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=9028827825434805309",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7012491111924910570",
-  "quelle": "International Cat Care, Cats Protection",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "titel_de": "Warum deine Katze nicht aus ihrem Napf trinkt",
-  "dauer_s": {
-   "de": 43.0,
-   "en": 33.6
-  },
-  "youtube_titel": "Why Won't My Cat Drink From Her Water Bowl? 🐱 #shorts",
-  "opener_stil": "gameshow"
- },
- {
-  "datum": "2026-11-22T10:40:00+01:00",
-  "thema": "Hamsterwatte ist eine Falle (Comedy-Story, 3D, zweisprachig, Opener-Stil wetterbericht): flauschige Nestwatte (Watte, Kapok, Bambusflausch) trennt sich in dünne Fäden, die kaum reißen; Hamster verheddern sich, Fäden schnüren Beinchen ab bis zum Durchblutungsverlust, Amputation oder Einschläfern (RSPCA 'loss of circulation in tangled limbs resulting in amputation'); gefressen lebensgefährlicher Darmverschluss, oft als 'hamstersicher' verkauft (PDSA 'often marketed as safe for hamsters'); Woodgreen: Backentaschen-Vorfall; Wetterbericht 'Hamsterkäfig: 100 % Schnee' -> Rudi glaubt, Hamster friert, kippt Kuschelwatte rein (Backen voll) -> Faden am Bein, Rudis Lösung Schneekanone (Watteberg); Pointe 'Kuschelnest... Schneekugel'; Tipp: einfaches unparfümiertes Klopapier und Heu, tiefe Einstreu 25 cm (PDSA)",
-  "titel": "Why Fluffy Hamster Bedding Is A Trap",
-  "titel_de": "Warum Hamsterwatte eine Falle ist",
-  "youtube_titel": "Is Fluffy Bedding Safe For Hamsters? 🐹 #shorts",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-22T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7729572003706521400",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-358872890370471010",
-  "quelle": "RSPCA, PDSA",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "opener_stil": "wetterbericht",
-  "dauer_s": {
-   "de": 42.6,
-   "en": 35.5
-  }
- },
- {
-  "datum": "2026-11-22T14:30:00+01:00",
-  "thema": "Insektenhotel aus dem Baumarkt bleibt leer (Comedy-Story, 3D, zweisprachig, Opener-Stil hotelbewertung): Tannen-/Fichtenzapfen, Stroh, Lochziegel sind völlig sinnlos ('Keine Wildbiene möchte dort ein Ei legen', NABU Aachen); Bohrungen ins Stirnholz reißen, Bienen reißen sich daran die Flügel ein (NABU Aachen, NABU BW); Nisthilfen 'regelmäßig säubern' = 'Die sicherste Insekten-Vernichtungs-Methode ohne Chemie-Einsatz!' (NABU Aachen), in zugemauerten Röhrchen überwintert der Nachwuchs; Ein-Stern-Bewertung von Frau Mauerbiene -> Rudi bohrt in Baumscheibe (Holz reißt, Flügel kaputt) -> putzt im Herbst alles raus (Babys rausgeworfen); Tipp: Hartholz seitlich bohren 3-9 mm, 10 cm tief, glatt, hinten zu, sonnig, Blumen, im Winter in Ruhe lassen (NABU BW, NABU)",
-  "titel": "Why Your Bee Hotel Is A Ghost House",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-22T21:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7307957124376184921",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2791061325548402094",
-  "quelle": "NABU Aachen, NABU Baden-Württemberg",
-  "kategorie": "garten",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "titel_de": "Warum dein Insektenhotel ein Geisterhaus ist",
-  "dauer_s": {
-   "de": 43.5,
-   "en": 35.8
-  },
-  "youtube_titel": "Why Is My Bee Hotel Empty? 🐝 #shorts",
-  "opener_stil": "hotelbewertung"
- },
- {
-  "datum": "2026-11-22T16:01:00+01:00",
-  "thema": "Igel nicht mit Mehlwürmern füttern (Comedy-Story, 3D): Mehlwürmer haben viel Phosphor und wenig Kalzium -> Kalzium-Phosphor-Ungleichgewicht, metabolische Knochenkrankheit, Igel können nicht mehr laufen (Cornwall Wildlife Trust 'contain a lot of phosphorus, which can lead to metabolic bone disease'); Igel fressen sie suchtartig und lassen anderes Futter stehen, besuchen nachts viele Gärten, 'nur ein paar als Leckerli' summiert sich (Wildlife Online); Woodland Trust: Vogelfutter inkl. Mehlwürmer meiden; Opener Selbsthilfegruppe 'Anonyme Wurmfresser' -> Rudis Schale Würmer -> Wurm-Automat 24/7 -> Wurm-Bar; Tipp: Katzenfutter mit Fleisch + flache Schale Wasser, nie Milch (RSPCA)",
-  "titel": "Why Mealworms Are Bad For Hedgehogs",
-  "titel_de": "Warum Mehlwürmer deinem Igel schaden",
-  "youtube_titel": "Can Hedgehogs Eat Mealworms? 🦔 #shorts",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-23T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6804641510953402655",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3562469426364134406",
-  "quelle": "Cornwall Wildlife Trust, Woodland Trust, RSPCA",
-  "kategorie": "garten",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "opener_stil": "selbsthilfegruppe",
-  "dauer_s": {
-   "de": 42.0,
-   "en": 38.3
-  }
- },
- {
-  "datum": "2026-11-22T20:21:00+01:00",
-  "thema": "Hunde mögen keine Umarmungen (Comedy-Story, 3D, zweisprachig, Opener-Stil ueberwachungskamera): Umarmung schränkt Bewegung ein und wirkt bedrohlich, viele Hunde tolerieren sie nur (AKC); Coren: in 250 Fotos zeigten 81 % der umarmten Hunde Stress-Signale (AKC); Signale Lippen lecken, Gähnen, Weißes im Auge (Wal-Auge), Kopf weg, Ohren zurück (AKC); Rate-Frage 'Wie viele umarmte Hunde haben Stress?' (8 von 10 richtig); Überwachungskamera 18:03 Rudi mit offenen Armen -> Kuschelmaschine (Kuschel-O-Mat) -> Hund flieht hinters Sofa, Rudi im Teddykostüm; Tipp: Hund von selbst kommen lassen, sanft an der Schulter kraulen (RSPCA Australia)",
-  "titel": "Why Your Dog Secretly Hates Your Hugs",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-23T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2804164336067130754",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7982628746349887130",
-  "quelle": "AKC (Coren, 250 Fotos, 81 %), RSPCA Australia",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "titel_de": "Warum dein Hund deine Umarmungen hasst",
-  "dauer_s": 33.7,
-  "dauer_en_s": 33.3,
-  "youtube_titel": "Do Dogs Like Hugs? 🐶 #shorts",
-  "opener_stil": "ueberwachungskamera",
-  "rate_frage": {
-   "frage": "Wie viele umarmte Hunde haben Stress?",
-   "optionen": [
-    "8 von 10",
-    "Jeder 2.",
-    "1 von 10"
-   ],
-   "richtig": 0
-  }
- },
- {
-  "datum": "2026-11-23T10:57:00+01:00",
-  "thema": "Joghurtdrops für Kaninchen (Comedy-Story, 3D Look v3, zweisprachig, Opener werbespot): Leckerlis wie Joghurtdrops vermeiden (RWAF), zu viel Süßes kann tödliche Verdauungsprobleme auslösen; Zähne wachsen lebenslang, nur Heu schleift ab (PDSA); täglich Heu so groß wie das Kaninchen (RSPCA). Rate-Frage Heumenge, richtig B 'kaninchengroß'.",
-  "titel": "Why Yogurt Drops Are Junk Food For Your Rabbit",
-  "titel_de": "Warum Joghurtdrops Junkfood für dein Kaninchen sind",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-23T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-8463505523261878428",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8300470013037987555",
-  "quelle": "RWAF, RSPCA, PDSA",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "dauer_s": 33.8,
-  "dauer_en_s": 31.9,
-  "youtube_titel": "Are Yogurt Drops Bad For Rabbits? 🐰 #shorts",
-  "opener_stil": "werbespot"
- },
- {
-  "datum": "2026-11-23T13:22:00+01:00",
-  "thema": "Hamster nie baden (Comedy-Story, 3D Look v3, nur TikTok DE wegen 21-Uhr-Slot, Opener tatort): Wasserbad kühlt aus (Unterkühlung, krank), wäscht Hautfett aus, Stress (PetMD, Chewy); wilde Hamster wälzen sich in Sand; Chinchilla-Sand statt Staub (PetMD), Selbstputzen + Sandbad (RSPCA). Rate-Frage 'Worin baden wilde Hamster?', richtig B 'Sand'.",
-  "titel": "Why You Should Never Bathe Your Hamster",
-  "titel_de": "Warum du deinen Hamster nie baden solltest",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-23T21:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2967568539489514230",
-  "quelle": "PetMD, RSPCA, Chewy (Tierarzt-geprüft)",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de"
-  },
-  "dauer_s": 32.2,
-  "youtube_titel": null,
-  "opener_stil": "tatort"
- },
- {
-  "datum": "2026-11-23T16:21:00+01:00",
-  "thema": "Hamster tagsüber nie wecken (Comedy-Story, 3D Look v3, zweisprachig, Opener du-pov): Hamster sollen tagsüber ungestört schlafen, Anfassen beim Ruhen ist Stress (RSPCA); nur wach anfassen, schlafend werden sie Angst haben und beißen (PDSA); Uni Bristol Vet School: Überraschen im Schlaf 'will almost certainly result in you being bitten'; Ultraschall von Fernseher, Bildschirmen, Staubsauger stresst Hamster (RSPCA). Riesenhand reißt Dach ab -> POV Riese Rudi -> Rudi will mittags kuscheln (Biss) -> weckt sanft mit Trompete. Rate-Frage 'Was stresst Hamster mit Tönen, die du nicht hörst?' richtig A Fernseher. Tipp: abends, leise rascheln, Hamster selbst kommen lassen.",
-  "titel": "Why You Should Never Wake Your Hamster",
-  "titel_de": "Warum du deinen Hamster tagsüber nie wecken solltest",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-24T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-1877135687080849711",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-1397832720662051154",
-  "quelle": "RSPCA, PDSA, University of Bristol Vet School",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "dauer_s": 33.2,
-  "dauer_en_s": 31.0,
-  "youtube_titel": "Should You Wake Up Your Hamster? 🐹 #shorts",
-  "opener_stil": "du-pov",
-  "rate_frage": {
-   "frage": "Was stresst Hamster mit Tönen, die du nicht hörst?",
-   "optionen": [
-    "Fernseher",
-    "Zimmerpflanze",
-    "Teppich"
-   ],
-   "richtig": 0
-  }
- },
- {
-  "datum": "2026-11-23T21:16:00+01:00",
-  "thema": "Kaninchen-Trinkflasche statt Schale (Comedy-Story, 3D Look v3, zweisprachig, Opener nachrichten): RWAF 'Bowls are better than bottles as lapping from a bowl is more natural', Röhrchen verstopft und friert im Winter ein; Uni Zürich (Tschudin 2011): Kaninchen bevorzugen offene Schalen, auch wenn sie Nippeltränken gewohnt sind; aus der Flasche 3-4x so lange für dieselbe Menge. Eilmeldung Durststreik -> Riesenflasche (1 Tropfen) -> Flasche gefriert, Rudi föhnt. Rate-Frage 'Wie viel länger dauert die Flasche?' richtig A 3-4x. Tipp: schwere Keramikschale, täglich frisch, Flasche nur Reserve.",
-  "titel": "Why Your Bunny Secretly Hates Its Water Bottle",
-  "titel_de": "Warum dein Kaninchen seine Trinkflasche hasst",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-24T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6879970931756582823",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=410803331844949777",
-  "quelle": "RWAF, Uni Zürich (Tschudin et al. 2011)",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "dauer_s": 33.6,
-  "dauer_en_s": 30.8,
-  "youtube_titel": "Water Bottle Or Bowl For Rabbits? 🐰 #shorts",
-  "opener_stil": "nachrichten",
-  "rate_frage": {
-   "frage": "Wie viel länger dauert Trinken aus der Flasche? / How much longer does drinking from a bottle take?",
-   "optionen": [
-    "3–4× so lang / 3–4× longer",
-    "Gleich lang / Same time",
-    "Doppelt so lang / Twice as long"
-   ],
-   "richtig": 0
-  }
- },
- {
-  "datum": "2026-11-24T10:27:00+01:00",
-  "thema": "Stauden im Herbst nicht abschneiden (Comedy-Story, 3D Look v3, zweisprachig, Opener kuendigung): hohle Stängel und Samenstände bis zum Frühjahr stehen lassen (NABU Niedersachsen, NABU BW); Marienkäfer und Florfliegen brauchen Staudenstängel als Quartier, britische Studie: im Schnitt über 120 Insektenlarven pro Schilfhalm (NABU Bremen); Samen als Winterfutter für Stieglitz (NABU BW, NABU Bremen). Kündigung von Vermieter Rudi an Marienkäfer Lotti -> Heckenschere ratzekahl, Käfer ziehen mit Koffern aus -> Plastikblumen für den Stieglitz (KLONK). Rate-Frage 'Wie viele Larven in einem Halm?' richtig B 'Über 120'. Tipp: Stängel bis Frühling stehen lassen, Laub unter die Hecke.",
-  "titel": "Why You're Evicting Ladybugs Every Fall",
-  "titel_de": "Warum du im Herbst Marienkäfer rauswirfst",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-24T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5087622190764308312",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2195116596738832357",
-  "quelle": "NABU (Bremen, Niedersachsen, Baden-Württemberg)",
-  "kategorie": "garten",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "dauer_s": {
-   "de": 33.9,
-   "en": 34.3
-  },
-  "youtube_titel": "Should You Cut Back Perennials In Fall? 🐞 #shorts",
-  "opener_stil": "kuendigung"
- },
- {
-  "datum": "2026-11-24T13:17:00+01:00",
-  "thema": "Meerschweinchen Vitamin C (Comedy-Story, 3D Look v3): kann wie der Mensch kein Vitamin C bilden, Pellets verlieren bis zur Hälfte in 90 Tagen, Vitamin C im Wasser zerfällt in Stunden, Tipp täglich Paprika + frisches Futter. Opener piratenfilm (Logbuch Tag 90, Krümel mit Dreispitz)",
-  "titel": "Why Your Guinea Pig Gets A Pirate Disease",
-  "titel_de": "Warum dein Meerschweinchen Piraten-Krankheit kriegt",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-24T21:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3530804331580114093",
-  "quelle": "Merck Vet Manual, US National Research Council (NCBI), NC State Vet Hospital, PetMD",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de"
-  },
-  "dauer_s": 32.5,
-  "youtube_titel": null,
-  "opener_stil": "piratenfilm",
-  "rate_frage": {
-   "frage": "Wer kann Vitamin C auch nicht selbst bilden?",
-   "optionen": [
-    "Du",
-    "Dein Hund",
-    "Deine Katze"
-   ],
-   "richtig": 0
-  }
- },
- {
-  "datum": "2026-11-24T15:53:00+01:00",
-  "thema": "Kaninchen an der Leine (Comedy-Story, 3D Look v3, zweisprachig, Opener tierdoku): RWAF rät von Geschirr-Spaziergängen ab (Gefahr durch Krankheiten wie Myxomatose/RHD, Hunde/Katzen, Flucht, Verletzung), Kaninchen am aktivsten in der Dämmerung und rennen in kurzen, schnellen Sprints; RSPCA: ängstliche Kaninchen flüchten und verstecken sich, die Leine verhindert das -> Stress, Verletzung beim Aufprall am Leinenende. Tierdoku durchs Fernglas -> Hund bellt, Hoppel flitzt, Leine zu Ende -> Rudi joggt, Hoppel parkt. Rate-Frage 'Wann wollen Kaninchen rennen?' richtig B Dämmerung. Tipp: großes sicheres Gehege, rund um die Uhr offen.",
-  "titel": "Why Your Bunny Secretly Hates The Leash",
-  "titel_de": "Warum dein Kaninchen die Leine hasst",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-25T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2385770011507012513",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2213320382016078377",
-  "quelle": "RWAF, RSPCA",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "dauer_s": 34.6,
-  "youtube_titel": "Should You Walk Your Rabbit On A Leash? 🐰 #shorts"
- },
- {
-  "datum": "2026-11-24T21:20:00+01:00",
-  "thema": "Tiefsee-Anglerfisch: Zwerg-Männchen beißt sich am Weibchen fest und verschmilzt (gemeinsamer Blutkreislauf, Augen/Flossen/Organe schrumpfen); Weibchen bis >60x länger und ~500.000x schwerer (Ceratias holboelli); Grund: in der Tiefsee treffen sich Weibchen und Männchen sonst nur selten (UW News 2020, Pietsch; Isakov 2022; Swann et al. 2020 Science/MPI Freiburg). Rudi taucht als Moderator von 'Tiefsee-Dating' (Safari/Expedition-Format), sucht den Bräutigam mit Taschenlampe, der klebt am Bauch",
-  "titel": "Why Does A Male Anglerfish Fuse With His Mate?",
-  "titel_de": "Warum der Anglerfisch-Mann mit seiner Frau verschmilzt",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-25T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2770634428801200429",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4062593506298619",
-  "quelle": "University of Washington News 2020 (Pietsch), MPI Freiburg / Science 2020",
-  "kategorie": "exotisch",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "dauer_s": 32.8,
-  "dauer_en_s": 32.0,
-  "youtube_titel": "Why Do Male Anglerfish Fuse With Females? 🐟 #shorts",
-  "opener_stil": "dating-show",
-  "rate_frage": {
-   "frage": "Wie viel schwerer ist sie als ihr Mann?",
-   "optionen": [
-    "500.000-mal",
-    "1.000-mal",
-    "10-mal"
-   ],
-   "richtig": 0
-  }
- },
- {
-  "datum": "2026-11-25T12:48:00+01:00",
-  "thema": "Hamster nagt am Gitter = Stressverhalten, kein Hunger/Zähne: wilde Goldhamster graben 36-106 cm tief (Ø 65 cm, Gattermann 2001 Uni Halle); Studie Uni Bern (Hauzenberger et al. 2006): 10 cm Einstreu viel Gitternagen, bei 80 cm nie, ab 40 cm bauen alle eigene Baue; Vet Record 2024: flachere Einstreu -> mehr Gitterbeißen. Tipp mind. 40 cm Einstreu festdrücken (Comedy-Story, 3D Look v3, zweisprachig; Rudi: Futter, Nagestab, Ohrstöpsel)",
-  "titel": "Why Your Hamster Chews The Cage Bars",
-  "titel_de": "Warum dein Hamster am Gitter nagt",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-25T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3568074419760116697",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=442987772310472549",
-  "quelle": "Hauzenberger, Gebhardt-Henrich & Steiger 2006 (Uni Bern), Gattermann et al. 2001 J Zool (Uni Halle), Fox et al. 2024 Vet Record",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "dauer_s": 33.6,
-  "dauer_en_s": 27.2,
-  "youtube_titel": "Why Does My Hamster Bite The Cage Bars? 🐹 #shorts",
-  "opener_stil": "knast-ausbruch",
-  "erstes_bild": "Goldhamster steht auf den Hinterbeinen und beißt mit gebleckten Zähnen in einen Gitterstab, Blick direkt in die Kamera, Späne fliegen, KRRK-Geräuschtext, roter Stempel AUSBRUCH?! ab Bild 1, Kamera zoomt schnell auf sein Gesicht",
-  "erste_sekunde": {
-   "cover": true,
-   "cover_sprung": 0.7,
-   "hell": 157.6,
-   "kontrast": 71.4,
-   "bewegung": 6.62,
-   "still_bilder": 0,
-   "ton_start_s": 0.0,
-   "bestanden": true
-  },
-  "rate_frage": {
-   "frage": "Wie tief buddeln wilde Hamster?",
-   "optionen": [
-    "Eine Handbreit",
-    "Über 1 Meter",
-    "5 Meter"
-   ],
-   "richtig": 1
-  }
- },
- {
-  "datum": "2026-11-25T14:21:00+01:00",
-  "thema": "Spatz braucht im Winter eine Badewanne (Comedy-Story, 3D Look v3, nur TikTok DE wegen 21-Uhr-Slot, Opener hotel-bewertung): Vögel brauchen im Winter Wasser zum Trinken und Baden, saubere Federn plustern sich auf und halten die Körperwärme (RSPB); im Herbst wird das Gefieder vom Haussperling 70 % schwerer (BTO); bei Frost ist die Gartentränke oft die einzige offene Wasserstelle (BTO); nie Salz, Frostschutz, Glycerin oder Zucker ins Wasser, schadet den Federn oder ist giftig (RSPB, RSPCA). Hotelbewertung 1 Stern (Wanne gefroren, Chef Rudi) -> Rudi kippt Salz aufs Eis (GIFTIG) -> Rudi strickt Pulli, Spatz hat schon einen. Rate-Frage 'Wie viel schwerer wird das Gefieder im Herbst?' richtig B +70 %. Tipp: flache Schale, täglich frisch, Tischtennisball gegen Eis (RSPB).",
-  "titel": "Why Your Sparrow Needs A Bath In Winter",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-25T21:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1533938298182582849",
-  "quelle": "RSPB (Keep water available for birds in winter; bird bath buying guide), BTO (Garden birds in winter)",
-  "kategorie": "garten",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de"
-  },
-  "titel_de": "Warum dein Spatz im Winter eine Badewanne braucht",
-  "dauer_s": 33.5,
-  "youtube_titel": null,
-  "opener_stil": "hotel-bewertung",
-  "rate_frage": {
-   "frage": "Wie viel schwerer wird das Gefieder vom Spatz im Herbst? / How much heavier does a sparrow's plumage get in fall?",
-   "optionen": [
-    "+7 %",
-    "+70 %",
-    "Doppelt / Double"
-   ],
-   "richtig": 1
-  },
-  "erstes_bild": "Spatz rutscht mit gespreizten Beinen und flatternden Flügeln über die zugefrorene Vogeltränke, Schnee wirbelt, Kamera zoomt schnell ran, gelber 1-STERN-Stempel knallt sofort quer ins Bild",
-  "erste_sekunde": {
-   "cover": true,
-   "cover_sprung": 8.7,
-   "hell": 205.7,
-   "kontrast": 43.6,
-   "bewegung": 2.86,
-   "still_bilder": 0,
-   "ton_start_s": 0.0,
-   "bestanden": true
-  }
- },
- {
-  "datum": "2026-11-25T16:42:00+01:00",
-  "thema": "Zombie-Schnecke: Saugwurm Leucochloridium paradoxum wächst in den Fühlern der Bernsteinschnecke zu gestreiften, pulsierenden Brutschläuchen (bis ~80x/min), die wie Raupen aussehen; bis zu 250 Larven pro Brutschlauch (BBC Wildlife/Discover Wildlife); infizierte Schnecken sitzen 'more exposed, better illuminated, higher in the vegetation' (Wesołowska & Wesołowski 2014, J. of Zoology, Białowieża); Vogel frisst Brutschlauch, Eier im Kot, nächste Schnecke frisst den Kot; kommt auch in Deutschland vor. Rudi auf Expedition hält die Fühler für tanzende Raupen -> Schirm (Schnecke kriecht zurück ins Licht) -> Höhle (klettert aufs Dach, Amsel landet). Opener kinotrailer. Rate-Frage Larven pro Fühler, richtig C 'bis zu 250' (Comedy-Story, 3D Look v3, zweisprachig, exotisch Safari-Format)",
-  "titel": "Why Does This Snail Want To Get Eaten?",
-  "titel_de": "Warum diese Schnecke gefressen werden will",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-26T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2322638578071682992",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4210065743374336696",
-  "quelle": "Wesołowska & Wesołowski 2014, Journal of Zoology 292:151-155; BBC Wildlife (Discover Wildlife) 2026",
-  "kategorie": "exotisch",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "dauer_s": 32.5,
-  "dauer_en_s": 34.3,
-  "youtube_titel": "What Is The Zombie Snail Parasite? 🐌 #shorts",
-  "opener_stil": "kinotrailer",
-  "erstes_bild": "Nahaufnahme Bernsteinschnecke oben auf einem Schilfblatt, beide Fühler dick grün gestreift und pulsierend, Amsel stürzt von oben ins Bild, schnelle Kamerafahrt, roter Stempel FRISS MICH! ab Bild 1",
-  "erste_sekunde": {
-   "cover": true,
-   "cover_sprung": 12.0,
-   "hell": 189.0,
-   "kontrast": 39.8,
-   "bewegung": 3.82,
-   "still_bilder": 0,
-   "ton_start_s": 0.0,
-   "bestanden": true
-  }
- },
- {
-  "datum": "2026-11-25T21:30:00+01:00",
-  "thema": "Kaninchen-Müsli ruiniert die Zähne (Zähne wachsen 2-2,5 mm/Woche, selektives Fressen, Studie Uni Edinburgh)",
-  "titel": "Why Rabbit Muesli Wrecks Your Bunny's Teeth",
-  "status": "entwurf",
-  "geplant_fuer": "2026-11-26T16:00:00+01:00",
-  "plannerUrl": {
-   "tiktok": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4180027805224750666",
-   "youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3107708353454556158"
-  },
-  "quelle": "PDSA, BVNA (Lord 2022), Uni Edinburgh (Meredith et al.)",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "de",
-   "youtube": "en"
-  },
-  "titel_de": "Warum Müsli die Zähne deines Kaninchens ruiniert",
-  "dauer_s": 30.7,
-  "youtube_titel": "Is Muesli Bad For Rabbits? 🐰 #shorts",
-  "erstes_bild": "Kaninchen Hoppel mit riesigen, viel zu langen Schneidezähnen sitzt groß in der Bildmitte, bunte Müsliflocken prasseln von oben auf ihn, schnelle Zoomfahrt, roter Stempel AUA! ab Bild 1",
-  "erste_sekunde": {
-   "cover": true,
-   "cover_sprung": 0.1,
-   "hell": 99.6,
-   "kontrast": 74.9,
-   "bewegung": 4.88,
-   "still_bilder": 0,
-   "ton_start_s": 0.0,
-   "bestanden": true
-  },
-  "tierart": "kaninchen",
-  "notiz": "25.11.2026 22:06 von Hermann gestoppt (zu viele Kaninchen-Videos); TikTok + YouTube in Metricool auf Entwurf gesetzt, 26.11. 16:00 ist wieder frei."
- },
- {
-  "datum": "2026-11-30T15:10:00+01:00",
-  "thema": "Landschildkröte im Kühlschrank überwintern (4-6 °C, über 10 °C wacht sie auf, unter 0 °C Blindheit; Tierarzt-Check, Thermometer, wöchentlich wiegen)",
-  "titel": "Why Your Tortoise Belongs In The Fridge",
-  "status": "geplant",
-  "geplant_fuer": "2026-11-30T16:00:00+01:00",
-  "plannerUrl": {
-   "tiktok": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8960229111587226694",
-   "youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-8591419239344812867"
-  },
-  "quelle": "Tortoise Protection Group, BVA",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "en",
-   "youtube": "en"
-  },
-  "dauer_s": 29.9,
-  "youtube_titel": "Should You Hibernate A Tortoise In The Fridge? 🐢 #shorts",
-  "erstes_bild": "Kühlschranktür schwingt auf, kalter Nebel quillt heraus, die Landschildkröte sitzt groß zwischen Milch und Käse im Fach und guckt empört in die Kamera, Kamera zoomt schnell ran, blauer 5-GRAD-Stempel knallt sofort ins Bild",
-  "erste_sekunde": {
-   "cover": true,
-   "cover_sprung": 2.4,
-   "hell": 206.6,
-   "kontrast": 36.5,
-   "bewegung": 1.47,
-   "still_bilder": 0,
-   "ton_start_s": 0.0,
-   "bestanden": true
-  },
-  "tierart": "schildkroete",
-  "opener_stil": "superheld",
-  "notiz": "Gebaut 26.11. (Lauf abgebrochen), eingeplant 30.11. Nach PR #29 TikTok englisch (Fassung ohne Abo-Schild)."
- },
- {
-  "datum": "2026-11-30T15:39:00+01:00",
-  "thema": "Spiegel im Wellensittich-Käfig: Welli erkennt sich nicht, hält Spiegelbild für Partnerin, würgt Körner hoch, schluckt sie wieder -> Kropfentzündung, kann tödlich enden (Deutscher Tierschutzbund). Rudi verheiratet Pieps mit einem 2-Dollar-Spiegel, hängt drei weitere Bräute dazu. Rate-Frage 'Was schenkt Pieps seinen Spiegel-Bräuten?' richtig B 'hochgewürgte Körner'. Tipp: Spiegel raus, echter Kumpel rein (Comedy-Story, 3D Look v3, nur Englisch)",
-  "titel": "Why This Mirror Is Making Your Budgie Sick",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-30T18:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7236579928367776968",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5664739512370349082",
-  "quelle": "Deutscher Tierschutzbund, Broschüre 'Haltung von Wellensittichen' (EN: 'Keeping budgies'); SPCA NZ",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "en",
-   "youtube": "en"
-  },
-  "tierart": "wellensittich",
-  "dauer_s": 30.0,
-  "youtube_titel": "Are Mirrors Bad For Budgies? 🦜 #shorts",
-  "opener_stil": "hochzeit",
-  "rate_frage": {
-   "frage": "Was schenkt Pieps seinen Spiegel-Bräuten? / What does Pieps give his mirror brides?",
-   "optionen": [
-    "Ein Liebeslied / A love song",
-    "Hochgewürgte Körner / Thrown-up seeds",
-    "Eine Feder / A feather"
-   ],
-   "richtig": 1
-  },
-  "erstes_bild": "Grüner Wellensittich schnäbelt hektisch mit seinem Spiegelbild, Herzen ploppen aus dem Käfig, Kamera zoomt schnell auf die beiden Schnäbel am Spiegel, pinker VERLIEBT!-Stempel ab Bild 1",
-  "erste_sekunde": {
-   "cover": true,
-   "cover_sprung": 7.9,
-   "hell": 200.0,
-   "kontrast": 36.4,
-   "bewegung": 2.44,
-   "still_bilder": 0,
-   "ton_start_s": 0.0,
-   "bestanden": true
-  }
- },
- {
-  "datum": "2026-11-30",
-  "thema": "Saitenwurm (Paragordius/Spinochordodes) steuert Grille in den Pool: Wurm bis 1 foot lang, 81,5 % der befallenen vs 9,8 % gesunder Grillen springen ins Wasser (Thomas 2008), harmlos für Menschen, taucht in Pools/Waschbecken/Toiletten auf (Comedy-Story, 3D Look v3, nur Englisch)",
-  "titel": "Why Did This Cricket Just Jump Into The Pool?",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-11-30T21:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-4268924659919205280",
-  "quelle": "Thomas et al. 2002 J. Evol. Biol.; Thomas et al. 2008 Animal Behaviour; UC IPM; Colorado State Univ. Extension",
-  "kategorie": "exotisch",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "en"
-  },
-  "tierart": "grille",
-  "dauer_s": 32.6,
-  "youtube_titel": null,
-  "opener_stil": "sportkommentar",
-  "erstes_bild": "Heimchen fliegt groß mitten im Sprung über Rudis Pool in der Nacht, Kamera rast mit, Wasser spritzt hoch, roter Stempel SPLASH! ab Bild 1",
-  "erste_sekunde": {
-   "cover": true,
-   "cover_sprung": 6.7,
-   "hell": 182.0,
-   "kontrast": 73.9,
-   "bewegung": 3.01,
-   "still_bilder": 0,
-   "ton_start_s": 0.0,
-   "bestanden": true
-  },
-  "rate_frage": {
-   "frage": "How long is the worm hiding inside the cricket?",
-   "optionen": [
-    "A  One foot",
-    "B  One inch",
-    "C  Four inches"
-   ],
-   "richtig": 0
-  }
- },
- {
-  "datum": "2026-12-01",
-  "thema": "Erwachsene Katzen miauen kaum andere Katzen an, nur Menschen; Kätzchen miauen die Mutter an, unter Katzen Fauchen/Knurren/Körpersprache (ASPCA, Cats Protection) (Comedy-Story, 3D Look v3, nur Englisch, Viral-Bausteine)",
-  "titel": "Your Cat Never Meows At Other Cats",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-12-01T10:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3025618702495431885",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6884403704555850695",
-  "tiktok_url": "https://www.tiktok.com/@dailynatureguy/video/7714260098792574230",
-  "youtube_url": "https://www.youtube.com/shorts/S5k7h_hHCWg",
-  "quelle": "ASPCA (Meowing and Yowling); Cats Protection",
-  "kategorie": "haustier",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "en",
-   "youtube": "en"
-  },
-  "tierart": "katze",
-  "dauer_s": 24.8,
-  "youtube_titel": "Why Does My Cat Meow At Me But Not Other Cats? 🐱 #shorts",
-  "hook_typ": "behauptung",
-  "stimme": "liam",
-  "viral_bausteine": true,
-  "opener_stil": "countdown",
-  "erstes_bild": "Graue Katze Luna groß im Bild mitten im Miauen mit offenem Maul zu Rudi am Laptop, Kamera schiebt schnell heran, roter MEOW!-Stempel ab Bild 1",
-  "erste_sekunde": {
-   "cover": true,
-   "cover_sprung": 11.7,
-   "hell": 192.3,
-   "kontrast": 36.3,
-   "bewegung": 2.95,
-   "still_bilder": 5,
-   "ton_start_s": 0.0,
-   "bestanden": true
-  },
-  "rate_frage": {
-   "frage": "Who do grown cats meow at?",
-   "optionen": [
-    "A  Other cats",
-    "B  Humans"
-   ],
-   "richtig": 1,
-   "koeder": 0,
-   "aufloesung_beat": 6
-  },
-  "einsatz": {
-   "verlust": "Rudis Job-Interview per Videocall",
-   "frist": "10 Minuten"
-  },
-  "finte": "Rudi holt Luna einen Kater als Gesprächspartner und tippt selbstsicher auf A, die zwei Katzen sitzen sich gegenüber, als würden sie gleich plaudern",
-  "rehook_beat": 5,
-  "callback": "Letztes Bild ist wieder die Laptop-Einstellung vom Anfang, aber jetzt miaut Rudi selbst ins laufende Interview und Luna schaut entsetzt zur Kamera",
-  "schauplaetze": [
-   "wohnzimmer"
-  ]
- },
- {
-  "datum": "2026-12-01",
-  "thema": "Hausspinnen rausbringen tötet sie oft: <5 % der Spinnen im Haus waren je draußen, Hausspinnen-Arten leben seit der Römerzeit in Gebäuden, viele sterben draußen (v. a. im Winter); Tipp: in Garage/Keller umsetzen (Comedy-Story, 3D Look v3, nur Englisch)",
-  "titel": "Putting Spiders Outside Often Kills Them",
-  "status": "oeffentlich",
-  "geplant_fuer": "2026-12-01T16:00:00+01:00",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3094914300814117057",
-  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=172527046150344489",
-  "quelle": "Burke Museum (Rod Crawford, Spider Myths); National Geographic 2024; Live Science",
-  "kategorie": "haus-kueche",
-  "format": "comedy",
-  "look": "3d",
-  "sprachen": {
-   "tiktok": "en",
-   "youtube": "en"
-  },
-  "tierart": "spinne",
-  "dauer_s": 25.3,
-  "youtube_titel": "Should You Put Spiders Outside? 🕷️ #shorts",
-  "opener_stil": "wetterbericht",
-  "erstes_bild": "Großes Wasserglas knallt von oben über eine Winkelspinne auf dem Flurboden, Kamera rast heran, Beine zappeln, Schnee weht rein, roter Stempel GOTCHA! ab Bild 1",
-  "erste_sekunde": {
-   "cover": true,
-   "cover_sprung": 11.6,
-   "hell": 186.1,
-   "kontrast": 43.4,
-   "bewegung": 5.02,
-   "still_bilder": 0,
-   "ton_start_s": 0.0,
-   "bestanden": true
-  },
-  "rate_frage": {
-   "frage": "How many house spiders ever lived outside?",
-   "optionen": [
-    "A  Most of them",
-    "B  Under 1 in 20"
-   ],
-   "richtig": 1,
-   "koeder": 0,
-   "aufloesung_beat": 6
-  },
-  "hook_typ": "behauptung",
-  "stimme": "liam",
-  "stimme_tempo": 1.12,
-  "viral_bausteine": true,
-  "einsatz": {
-   "verlust": "Oma kommt zu Besuch und hasst Spinnen",
-   "frist": "5 Minuten (Wanduhr und Countdown 5:00 im Bild)"
-  },
-  "finte": "Rudi ist sicher, dass die Spinne vor der Kälte reingekommen ist (also Antwort A), und kippt sie selbstbewusst in den Schnee, bevor die EXPECTED/ACTUALLY-Karte B zeigt.",
-  "rehook_beat": 5,
-  "callback": "Letztes Bild ist wieder die Glas-Knall-Einstellung vom Anfang, aber jetzt trägt die Spinne Rudis rote Bommelmütze und auf dem Glas klebt das Schild GARAGE.",
-  "schauplaetze": [
-   "Rudis Flur",
-   "Haustür im Schnee"
-  ]
- }
 ]
