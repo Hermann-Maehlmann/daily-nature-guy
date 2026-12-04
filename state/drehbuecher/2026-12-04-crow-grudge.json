@@ -1,0 +1,94 @@
+{
+ "titel": "That Crow Remembers Your Face For Years",
+ "thumbnail": "*Grudge* bird",
+ "hook_typ": "behauptung",
+ "hook": "IT REMEMBERS\nYOUR FACE",
+ "key": "#ffd84d",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "opener_stil": "nachrichten",
+ "erstes_bild": "Eine Krähe landet mit weit ausgebreiteten Flügeln und offenem Schnabel groß auf einem roten Autodach, starrt mit zusammengekniffenen Augen direkt in die Kamera, Kamera rast heran, Stempel I SEE YOU ab Bild 1",
+ "schauplaetze": [
+  "Einfahrt mit Rudis Auto",
+  "Infografik-Studio"
+ ],
+ "einsatz": {
+  "verlust": "Job (Rudi kommt zu spät zur Arbeit)",
+  "frist": "Uhr 8:59, Arbeit beginnt um 9:00"
+ },
+ "rate_frage": {
+  "frage": "How long does a crow hold a grudge?",
+  "optionen": [
+   "A  1 year",
+   "B  17 years"
+  ],
+  "richtig": 1,
+  "koeder": 0,
+  "aufloesung_beat": 6
+ },
+ "finte": "Rudi wettet laut 'a week, tops' (Stempel ONE WEEK, TOPS) und fährt entspannt los, alle erwarten eher kurz (A 1 year); die Auflösung zeigt mit EXPECTED/ACTUALLY-Karte 17 Jahre.",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild ist wieder die Krähe groß auf dem Autodach wie am Anfang, aber Rudi legt ihr eine Erdnuss hin und die Krähe schaut freundlich, Stempel TRUCE?",
+ "quelle": "Marzluff et al., University of Washington (Caveman-Masken-Studie, PNAS 2012; Yale University Press 2025)",
+ "sceneFile": "2026-12-04-crow-grudge-szenen.js",
+ "beats": [
+  {
+   "say": "That crow *remembers* your face. For years.",
+   "scene": {
+    "shot": "kHook"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Breaking: late Rudi swats a crow off his *car.*",
+   "scene": {
+    "shot": "kSwat"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "\"I'll *remember* you,\" says the crow.",
+   "scene": {
+    "shot": "kTalk"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Guess: how long is the grudge? A or B?",
+   "scene": {
+    "shot": "kQuiz"
+   },
+   "sfx": "soft"
+  },
+  {
+   "say": "Rudi bets a week. Next morning: *ambush.*",
+   "scene": {
+    "shot": "kAmbush"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "How do the others know? Crows *teach* his face.",
+   "scene": {
+    "shot": "kTeach"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "B! Masked scientists got scolded for *17 years.*",
+   "scene": {
+    "shot": "kReveal"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Be nice. Send this to whoever shoos crows:",
+   "scene": {
+    "shot": "kLoop"
+   },
+   "sfx": "soft"
+  }
+ ],
+ "thumb_at": 0.1
+}

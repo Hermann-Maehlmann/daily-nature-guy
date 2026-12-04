@@ -1567,5 +1567,62 @@
       "Querschnitt durch den Kompost"
     ],
     "elevenlabs_credits": 332
+  },
+  {
+    "datum": "2026-12-04",
+    "thema": "Krähen merken sich Gesichter jahrelang und bringen es anderen Krähen bei (Caveman-Masken-Studie)",
+    "titel": "That Crow Remembers Your Face For Years",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-04T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7847270703205692720",
+    "plannerUrl_youtube": null,
+    "quelle": "Marzluff et al., University of Washington (Caveman-Masken-Studie, PNAS 2012; Yale University Press 2025)",
+    "kategorie": "exotisch",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en"
+    },
+    "tierart": "kraehe",
+    "dauer_s": 25.3,
+    "youtube_titel": null,
+    "opener_stil": "nachrichten",
+    "hook_typ": "behauptung",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "erstes_bild": "Eine Krähe landet mit weit ausgebreiteten Flügeln und offenem Schnabel groß auf einem roten Autodach, starrt mit zusammengekniffenen Augen direkt in die Kamera, Kamera rast heran, Stempel I SEE YOU ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 8.1,
+      "hell": 181.0,
+      "kontrast": 52.8,
+      "bewegung": 5.63,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "rate_frage": {
+      "frage": "How long does a crow hold a grudge?",
+      "optionen": [
+        "A  1 year",
+        "B  17 years"
+      ],
+      "richtig": 1,
+      "koeder": 0,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Job (Rudi kommt zu spät zur Arbeit)",
+      "frist": "Uhr 8:59, Arbeit beginnt um 9:00"
+    },
+    "finte": "Rudi wettet laut 'a week, tops' (Stempel ONE WEEK, TOPS) und fährt entspannt los, alle erwarten eher kurz (A 1 year); die Auflösung zeigt mit EXPECTED/ACTUALLY-Karte 17 Jahre.",
+    "rehook_beat": 5,
+    "callback": "Letztes Bild ist wieder die Krähe groß auf dem Autodach wie am Anfang, aber Rudi legt ihr eine Erdnuss hin und die Krähe schaut freundlich, Stempel TRUCE?",
+    "schauplaetze": [
+      "Einfahrt mit Rudis Auto",
+      "Infografik-Studio"
+    ],
+    "thumb_at": 0.1,
+    "elevenlabs_credits": 331
   }
 ]
