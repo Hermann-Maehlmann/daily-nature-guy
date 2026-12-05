@@ -1624,5 +1624,61 @@
     ],
     "thumb_at": 0.1,
     "elevenlabs_credits": 331
+  },
+  {
+    "datum": "2026-12-05",
+    "thema": "Streusalz an Hundepfoten: Hunde lecken es ab (RSPCA)",
+    "titel": "The Salt, Not The Snow, Hurts Your Dog",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-05T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2138328166825675339",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5470705928422574582",
+    "quelle": "RSPCA, Rock salt poisoning + Winter care for dogs (rspca.org.uk)",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en",
+      "youtube": "en"
+    },
+    "tierart": "hund",
+    "dauer_s": 25.3,
+    "youtube_titel": "Is Road Salt Bad For Dogs' Paws? #shorts",
+    "opener_stil": "gameshow",
+    "hook_typ": "behauptung",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "erstes_bild": "Beagle Bello groß in der Mitte hüpft auf einem gestreuten Schneeweg, reißt eine Vorderpfote hoch, Salzkörner spritzen weg, Augen weit aufgerissen, Kamera fährt heran, Stempel OUCH! ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 8.5,
+      "hell": 209.1,
+      "kontrast": 45.0,
+      "bewegung": 2.31,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "rate_frage": {
+      "frage": "How do dogs swallow road salt?",
+      "optionen": [
+        "A  Eating snow",
+        "B  Licking paws"
+      ],
+      "richtig": 1,
+      "koeder": 0,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Gameshow-Pokal SNOW WALK CHAMPION",
+      "frist": "Countdown 1:00, eine Minute über die Salzstraße"
+    },
+    "finte": "Rudi hält Bello mit 'No snow, Bello!' vom Schneefressen ab und feiert sich (Stempel SAVED!), alle tippen deshalb A Eating snow; die Auflösung zeigt EXPECTED Eating snow / ACTUALLY Licking paws.",
+    "rehook_beat": 5,
+    "callback": "Letztes Bild ist wieder Bello groß auf dem Salzweg wie am Anfang, aber Rudi wischt ihm mit einem Handtuch die Pfote ab und Bello wedelt, Stempel CLEAN!",
+    "schauplaetze": [
+      "Verschneiter Gehweg vor Rudis Haus",
+      "Infografik-Studio"
+    ]
   }
 ]

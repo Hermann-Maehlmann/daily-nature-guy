@@ -1,0 +1,30 @@
+{
+ "titel": "The Salt, Not The Snow, Hurts Your Dog",
+ "thumbnail": "Toxic *paws*",
+ "hook_typ": "behauptung",
+ "hook": "SALT, NOT\nSNOW",
+ "key": "#ffd84d",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "opener_stil": "gameshow",
+ "erstes_bild": "Beagle Bello groß in der Mitte hüpft auf einem gestreuten Schneeweg, reißt eine Vorderpfote hoch, Salzkörner spritzen weg, Augen weit aufgerissen, Kamera fährt heran, Stempel OUCH! ab Bild 1",
+ "schauplaetze": ["Verschneiter Gehweg vor Rudis Haus", "Infografik-Studio"],
+ "einsatz": {"verlust": "Gameshow-Pokal SNOW WALK CHAMPION", "frist": "Countdown 1:00, eine Minute über die Salzstraße"},
+ "rate_frage": {"frage": "How do dogs swallow road salt?", "optionen": ["A  Eating snow", "B  Licking paws"], "richtig": 1, "koeder": 0, "aufloesung_beat": 6},
+ "finte": "Rudi hält Bello mit 'No snow, Bello!' vom Schneefressen ab und feiert sich (Stempel SAVED!), alle tippen deshalb A Eating snow; die Auflösung zeigt EXPECTED Eating snow / ACTUALLY Licking paws.",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild ist wieder Bello groß auf dem Salzweg wie am Anfang, aber Rudi wischt ihm mit einem Handtuch die Pfote ab und Bello wedelt, Stempel CLEAN!",
+ "quelle": "RSPCA (Rock salt poisoning, Winter care for dogs)",
+ "sceneFile": "2026-12-05-dog-salt-paws-szenen.js",
+ "beats": [
+  {"say": "The salt, not the snow, hurts your *dog.*", "scene": {"shot": "sHook"}, "sfx": "boom"},
+  {"say": "Gameshow! Rudi has one minute to cross the *salt.*", "scene": {"shot": "sShow"}, "sfx": "whoosh"},
+  {"say": "\"No *snow*, Bello!\" Rudi yells. Saved.", "scene": {"shot": "sSnow"}, "sfx": "squish"},
+  {"say": "Guess: how do dogs swallow salt? A or B?", "scene": {"shot": "sQuiz"}, "sfx": "soft"},
+  {"say": "At home, Bello *licks* his paws.", "scene": {"shot": "sLick"}, "sfx": "whoosh"},
+  {"say": "Worst part? Salt can damage *kidneys.*", "scene": {"shot": "sKidney"}, "sfx": "boom"},
+  {"say": "B! Licking paws. So *wipe* them after walks.", "scene": {"shot": "sReveal"}, "sfx": "squish"},
+  {"say": "Send this to every dog walker:", "scene": {"shot": "sLoop"}, "sfx": "soft"}
+ ]
+}
