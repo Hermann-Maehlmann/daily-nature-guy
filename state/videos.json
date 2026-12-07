@@ -1736,5 +1736,60 @@
       "Verschneiter Garten mit Nistkasten am Pfahl",
       "Infografik-Studio"
     ]
+  },
+  {
+    "datum": "2026-12-07",
+    "thema": "Vampirfledermäuse teilen Blut mit Freunden, die ihnen früher geholfen haben (Reziprozität > Verwandtschaft)",
+    "titel": "Why Do Vampire Bats Share Their Blood Dinner?",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-07T21:00:00 Europe/Berlin",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3269651145523376211",
+    "plannerUrl_youtube": null,
+    "quelle": "Carter & Wilkinson, Proc. R. Soc. B 2013 (food sharing, reciprocity > kinship); Smithsonian STRI; Scientific American 2026 (about two nights without food = death)",
+    "kategorie": "exotisch",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en"
+    },
+    "tierart": "vampirfledermaus",
+    "dauer_s": 25.0,
+    "youtube_titel": null,
+    "opener_stil": "horror-trailer",
+    "hook_typ": "why",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "erstes_bild": "Zwei Vampirfledermäuse hängen kopfüber groß von der Höhlendecke, Mund an Mund, die satte gibt der dünnen einen roten Tropfen weiter, die dünne zappelt aufgeregt, Augen weit offen, Kamera rast heran, Stempel GULP! ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 6.1,
+      "hell": 63.1,
+      "kontrast": 37.4,
+      "bewegung": 1.84,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "rate_frage": {
+      "frage": "Who gets fed?",
+      "optionen": [
+        "Only family",
+        "Old friends"
+      ],
+      "richtig": 1,
+      "koeder": 0,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Ranger-Abzeichen BAT HERO",
+      "frist": "Prüfung endet um Mitternacht (Uhr 11:59)"
+    },
+    "finte": "Die hungrige Fledermaus ist kleiner und wirkt wie ein Baby, Rudi ruft 'Must be her mom!' (Stempel MOM?), deshalb tippen fast alle A Only family; die Auflösung zeigt EXPECTED Only family / ACTUALLY Old friends.",
+    "rehook_beat": 5,
+    "callback": "Letztes Bild ist wieder das Fledermaus-Paar kopfüber unter der Decke wie am Anfang, aber jetzt steht Rudi darunter und reicht der dünnen Fledermaus eine dampfende Suppenschüssel hoch, Stempel FRIENDS!",
+    "schauplaetze": [
+      "Fledermaushöhle bei Nacht",
+      "Infografik-Studio"
+    ]
   }
 ]

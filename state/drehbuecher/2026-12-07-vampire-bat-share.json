@@ -1,0 +1,93 @@
+{
+ "titel": "Why Do Vampire Bats Share Their Blood Dinner?",
+ "thumbnail": "Bat *BFFs*",
+ "hook_typ": "why",
+ "hook": "WHY SHARE\nBLOOD?",
+ "key": "#ff5a6a",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "opener_stil": "horror-trailer",
+ "erstes_bild": "Zwei Vampirfledermäuse hängen kopfüber groß von der Höhlendecke, Mund an Mund, die satte gibt der dünnen einen roten Tropfen weiter, die dünne zappelt aufgeregt, Augen weit offen, Kamera rast heran, Stempel GULP! ab Bild 1",
+ "schauplaetze": [
+  "Fledermaushöhle bei Nacht",
+  "Infografik-Studio"
+ ],
+ "einsatz": {
+  "verlust": "Ranger-Abzeichen BAT HERO",
+  "frist": "Prüfung endet um Mitternacht (Uhr 11:59)"
+ },
+ "rate_frage": {
+  "frage": "Who gets fed?",
+  "optionen": [
+   "Only family",
+   "Old friends"
+  ],
+  "richtig": 1,
+  "koeder": 0,
+  "aufloesung_beat": 6
+ },
+ "finte": "Die hungrige Fledermaus ist kleiner und wirkt wie ein Baby, Rudi ruft 'Must be her mom!' (Stempel MOM?), deshalb tippen fast alle A Only family; die Auflösung zeigt EXPECTED Only family / ACTUALLY Old friends.",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild ist wieder das Fledermaus-Paar kopfüber unter der Decke wie am Anfang, aber jetzt steht Rudi darunter und reicht der dünnen Fledermaus eine dampfende Suppenschüssel hoch, Stempel FRIENDS!",
+ "quelle": "Carter & Wilkinson, Proc. R. Soc. B 2013 (food sharing, reciprocity > kinship); Smithsonian STRI; Scientific American 2026 (about two nights without food = death)",
+ "sceneFile": "2026-12-07-vampire-bat-share-szenen.js",
+ "beats": [
+  {
+   "say": "Why does this vampire bat share its blood *dinner?*",
+   "scene": {
+    "shot": "vHook"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Midnight. Rudi \"saves\" a bat from a *vampire!*",
+   "scene": {
+    "shot": "vSave"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "\"That was my *dinner!*\" squeaks the hungry one.",
+   "scene": {
+    "shot": "vTalk"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Guess: who gets fed? Family, or old *friends?*",
+   "scene": {
+    "shot": "vQuiz"
+   },
+   "sfx": "soft"
+  },
+  {
+   "say": "Miss two nights of blood, and a bat can *starve.*",
+   "scene": {
+    "shot": "vStarve"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So why share? Bats keep *score.*",
+   "scene": {
+    "shot": "vScore"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "B! Most weren't family. They repay *favors.*",
+   "scene": {
+    "shot": "vReveal"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Like your soup friend. Send this to *yours:*",
+   "scene": {
+    "shot": "vLoop"
+   },
+   "sfx": "soft"
+  }
+ ]
+}
