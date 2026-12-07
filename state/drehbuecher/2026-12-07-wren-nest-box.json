@@ -1,0 +1,94 @@
+{
+ "titel": "Your Empty Nest Box Is A Winter Hotel",
+ "thumbnail": "60 in *one* box",
+ "hook_typ": "behauptung",
+ "hook": "EMPTY BOX =\nWINTER HOTEL",
+ "key": "#ffd84d",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "opener_stil": "makeover-show",
+ "erstes_bild": "Zaunkönig groß in der Mitte flattert mit offenen Flügeln und offenem Schnabel auf der Sitzstange vor dem Einflugloch des verschneiten Nistkastens, Augen weit offen, Schneeflocken, Kamera fährt heran, Stempel CHECK-IN! ab Bild 1",
+ "schauplaetze": [
+  "Verschneiter Garten mit Nistkasten am Pfahl",
+  "Infografik-Studio"
+ ],
+ "einsatz": {
+  "verlust": "Pokal TIDIEST GARDEN der Makeover-Show",
+  "frist": "Jury kommt in 5 Minuten (Uhr 4:59)"
+ },
+ "rate_frage": {
+  "frage": "How many wrens can sleep in one box?",
+  "optionen": [
+   "Over 60",
+   "About 4"
+  ],
+  "richtig": 0,
+  "koeder": 1,
+  "aufloesung_beat": 6
+ },
+ "finte": "Der Zaunkönig ruft 'That's our bedroom!' (klingt nach einem Pärchen) und der Kasten ist winzig, deshalb tippen fast alle B About 4; die Auflösung zeigt EXPECTED About 4 / ACTUALLY Over 60.",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild ist wieder der Zaunkönig groß auf der Sitzstange vor dem Einflugloch wie am Anfang, aber jetzt hängt ein HOTEL-Schild am Pfahl und er winkt entspannt mit dem Flügel, Stempel STAYS UP!",
+ "quelle": "RSPB (Wren: more than 60 once found in one nest box) + BTO (61 wrens in a Norfolk nest box, 1969; wrens can lose up to 10% body weight in a night)",
+ "sceneFile": "2026-12-07-wren-nest-box-szenen.js",
+ "beats": [
+  {
+   "say": "That empty nest box is a winter *hotel.*",
+   "scene": {
+    "shot": "wHook"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Makeover! Rudi rips the *useless* box down.",
+   "scene": {
+    "shot": "wShow"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "\"That's our *bedroom!*\" yells a wren.",
+   "scene": {
+    "shot": "wBed"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Guess: wrens per box? A or B?",
+   "scene": {
+    "shot": "wQuiz"
+   },
+   "sfx": "soft"
+  },
+  {
+   "say": "At dusk, they pile in. One, two, *ten*...",
+   "scene": {
+    "shot": "wDusk"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Why? One night burns a tenth of its *weight.*",
+   "scene": {
+    "shot": "wWeight"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "A! Over sixty, sharing *body heat.*",
+   "scene": {
+    "shot": "wReveal"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Leave yours up. Send this to every tidy gardener:",
+   "scene": {
+    "shot": "wLoop"
+   },
+   "sfx": "soft"
+  }
+ ],
+ "thumb_at": 0.05
+}

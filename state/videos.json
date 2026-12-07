@@ -1680,5 +1680,61 @@
       "Verschneiter Gehweg vor Rudis Haus",
       "Infografik-Studio"
     ]
+  },
+  {
+    "datum": "2026-12-07",
+    "thema": "Zaunkönige schlafen im Winter dicht gedrängt im Nistkasten (über 60 in einem Kasten); Kasten im Winter hängen lassen (RSPB/BTO)",
+    "titel": "Your Empty Nest Box Is A Winter Hotel",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-07T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3401397574039027360",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=6031304018757373370",
+    "quelle": "RSPB Wren (more than 60 in one nest box); BTO Wonderful Wrens (61 in a Norfolk nest box 1969); Discover Wildlife/BTO (up to 10% body weight lost per night)",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en",
+      "youtube": "en"
+    },
+    "tierart": "zaunkoenig",
+    "dauer_s": 22.8,
+    "youtube_titel": "Should You Take Down Bird Boxes In Winter? #shorts",
+    "opener_stil": "makeover-show",
+    "hook_typ": "behauptung",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "erstes_bild": "Zaunkönig groß in der Mitte flattert mit offenen Flügeln und offenem Schnabel auf der Sitzstange vor dem Einflugloch des verschneiten Nistkastens, Augen weit offen, Schneeflocken, Kamera fährt heran, Stempel CHECK-IN! ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 9.5,
+      "hell": 197.5,
+      "kontrast": 48.7,
+      "bewegung": 3.32,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "rate_frage": {
+      "frage": "How many wrens can sleep in one box?",
+      "optionen": [
+        "Over 60",
+        "About 4"
+      ],
+      "richtig": 0,
+      "koeder": 1,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Pokal TIDIEST GARDEN der Makeover-Show",
+      "frist": "Jury kommt in 5 Minuten (Uhr 4:59)"
+    },
+    "finte": "Der Zaunkönig ruft 'That's our bedroom!' (klingt nach einem Pärchen) und der Kasten ist winzig, deshalb tippen fast alle B About 4; die Auflösung zeigt EXPECTED About 4 / ACTUALLY Over 60.",
+    "rehook_beat": 5,
+    "callback": "Letztes Bild ist wieder der Zaunkönig groß auf der Sitzstange vor dem Einflugloch wie am Anfang, aber jetzt hängt ein HOTEL-Schild am Pfahl und er winkt entspannt mit dem Flügel, Stempel STAYS UP!",
+    "schauplaetze": [
+      "Verschneiter Garten mit Nistkasten am Pfahl",
+      "Infografik-Studio"
+    ]
   }
 ]
