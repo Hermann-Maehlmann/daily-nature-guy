@@ -147,6 +147,8 @@ def tabelle(titel, eintraege, extra):
         z = f"| {e['titel'][:40]} | {e['kat']} | {e['views']:.0f} | {e['views'] / med if med else 0:.1f} | {e['likes']:.0f} | {e['comments']:.0f} | {e['shares']:.0f} |"
         if extra:
             d = (e["video"] or {}).get("dauer_en_s") or (e["video"] or {}).get("dauer_s")
+            if isinstance(d, dict):
+                d = d.get("en") or d.get("de")
             z += f" {e['avd']:.0f}" + (f" ({100 * e['avd'] / d:.0f} %)" if d else "") + " |"
         print(z)
     for name, k in (("Kategorie", lambda e: e["kat"]), ("Format", lambda e: e["fmt"]), ("Sendezeit", lambda e: slot(e["zeit"]))):
@@ -212,7 +214,7 @@ def main():
             "tiktok_top": [{"titel": e["titel"], "views": e["views"], "kategorie": e["kat"]} for e in sorted(tk_fertig, key=lambda e: -e["views"])[:5]],
             "tiktok_flop": [{"titel": e["titel"], "views": e["views"], "kategorie": e["kat"]} for e in sorted(tk_fertig, key=lambda e: e["views"])[:3]],
         }
-        stat_pfad.write_text(json.dumps(stat, ensure_ascii=False, indent=1) + "\n")
+        stat_pfad.write_text(json.dumps(stat, ensure_ascii=False, indent=2) + "\n")
         print(f"\n(state/statistik.json aktualisiert)")
 
 

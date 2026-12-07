@@ -183,130 +183,126 @@
     }
   },
   "auswertung": {
-    "stand": "2026-11-22T18:48+00:00",
-    "tiktok_median": 806.0,
-    "youtube_median": 1231.0,
+    "stand": "2026-12-07T09:03+00:00",
+    "tiktok_median": 642.0,
+    "youtube_median": 1013.0,
+    "youtube_weggewischt_median": 38.9,
     "tiktok_kategorien": [
       {
         "kategorie": "haustier",
-        "videos": 19,
-        "median": 856.0
+        "videos": 11,
+        "median": 661.0
       },
       {
         "kategorie": "garten",
-        "videos": 14,
-        "median": 825.0
-      },
-      {
-        "kategorie": "haus-kueche",
         "videos": 3,
-        "median": 815.0
+        "median": 643.0
       },
       {
         "kategorie": "exotisch",
-        "videos": 11,
-        "median": 762.0
+        "videos": 4,
+        "median": 636.5
+      },
+      {
+        "kategorie": "haus-kueche",
+        "videos": 1,
+        "median": 239.0
       }
     ],
     "tiktok_formate": [
       {
-        "format": "mix",
-        "videos": 12,
-        "median": 881.0
-      },
-      {
         "format": "comedy",
-        "videos": 24,
-        "median": 827.0
-      },
-      {
-        "format": "fakt",
-        "videos": 11,
-        "median": 762.0
+        "videos": 19,
+        "median": 642.0
       }
     ],
     "youtube_kategorien": [
       {
+        "kategorie": "haus-kueche",
+        "videos": 3,
+        "median": 1043.0
+      },
+      {
         "kategorie": "haustier",
-        "videos": 6,
-        "median": 1354.0
+        "videos": 27,
+        "median": 1013.0
       },
       {
         "kategorie": "garten",
-        "videos": 9,
-        "median": 1207.0
+        "videos": 11,
+        "median": 947.0
       },
       {
-        "kategorie": "haus-kueche",
-        "videos": 3,
-        "median": 19.0
+        "kategorie": "exotisch",
+        "videos": 2,
+        "median": 841.5
       }
     ],
     "tiktok_top": [
       {
-        "titel": "Why Your Bunny Hates Being Picked Up",
-        "views": 4835.0,
+        "titel": "That Crow Remembers Your Face For Years",
+        "views": 720.0,
+        "kategorie": "exotisch"
+      },
+      {
+        "titel": "Why Yogurt Drops Are Junk Food For Your Rabbit",
+        "views": 706.0,
         "kategorie": "haustier"
       },
       {
-        "titel": "Cut A Worm In Half? Not Two Worms",
-        "views": 4664.0,
-        "kategorie": "garten"
-      },
-      {
-        "titel": "Carrots Are Candy For Rabbits",
-        "views": 4658.0,
+        "titel": "Why Your Hamster Chews The Cage Bars",
+        "views": 686.0,
         "kategorie": "haustier"
       },
       {
-        "titel": "Why Your Hamster Hates Its Ball",
-        "views": 4354.0,
+        "titel": "The Salt, Not The Snow, Hurts Your Dog",
+        "views": 683.0,
         "kategorie": "haustier"
       },
       {
-        "titel": "Why You Should Never Smash Your Pond Ice",
-        "views": 2322.0,
-        "kategorie": "garten"
+        "titel": "Why You Should Never Bathe Your Hamster",
+        "views": 681.0,
+        "kategorie": "haustier"
       }
     ],
     "tiktok_flop": [
       {
-        "titel": "Why Your Bunny Shouldn't Live With A Guinea Pig",
-        "views": 662.0,
+        "titel": "Why Did This Cricket Just Jump Into The Pool?",
+        "views": 205.0,
+        "kategorie": "exotisch"
+      },
+      {
+        "titel": "Your Cat Never Meows At Other Cats",
+        "views": 212.0,
         "kategorie": "haustier"
       },
       {
-        "titel": "Why You Should Never Give A Tired Bee Honey",
-        "views": 671.0,
-        "kategorie": "garten"
-      },
-      {
-        "titel": "Why Your Hamster's Wheel Is Wrecking Its Back",
-        "views": 671.0,
-        "kategorie": "haustier"
+        "titel": "Putting Spiders Outside Often Kills Them",
+        "views": 239.0,
+        "kategorie": "haus-kueche"
       }
     ]
   },
   "lernregeln": [
     {
-      "regel": "Winkel 'Jemand liegt falsch' als 'Why ...?'/'Warum ...?'-Frage: bei Alltagsthemen 'Das machst DU mit deinem Tier/Garten falsch', bei exotischen Themen liegt Rudi auf Safari falsch und bekommt es erklärt. Kategorien nach dem Themen-Mix in AUTOPILOT.md (max. 2 haustier/Tag, mind. 1 exotisch/Tag, Hermann 24.11.2026).",
-      "beleg": "KW47: alle 5 Videos über 2.000 (Kaninchen hochheben 4835, Hamsterball 4354, Teich-Eis 2322, Kaninchen baden 2278, Stall 2022) haben diesen Winkel. Exotisch weiter 0 von 11, Median 762. Exotisch-Sperre am 24.11.2026 von Hermann aufgehoben ('nicht nur immer Haustiere'); die 0 von 11 waren alter 2D-Fakten-Stil, im 3D-Comedy-Format noch ungetestet.",
-      "seit": "2026-11-24"
+      "regel": "Winkel 'Jemand liegt falsch': bei Alltagsthemen macht DU etwas mit deinem Tier/Garten falsch, bei exotischen Themen liegt Rudi falsch und bekommt es erklärt. Hook-Form (Behauptung oder 'Why ...?') nach dem 7-Tage-Test in AUTOPILOT.md. Kategorien nach dem Themen-Mix (max. 2 haustier/Tag, mind. 1 exotisch/Tag, Hermann 24.11.2026).",
+      "beleg": "14 Tage TikTok: haustier 661 (11), garten 643 (3), exotisch 636 (4) fast gleich. Bestes Video KW49 exotisch (Krähe 720). KW47: alle 5 Videos über 2.000 hatten diesen Winkel.",
+      "seit": "2026-12-07"
     },
     {
-      "regel": "Mindestens jede zweite Caption bittet ums Teilen an eine bestimmte Person ('Schick das jemandem, der ...').",
-      "beleg": "Die zwei Videos mit den meisten Shares (Hochheben 25, Baden 16) hatten beide 'Send this to the friend who ...' und liefen ~3-6x Median. Kommentare bleiben selten (meist 0-2).",
-      "seit": "2026-11-16"
+      "regel": "Caption endet mit einer persönlichen Frage, die man aus eigener Erfahrung beantworten kann ('Ever been yelled at by one?', 'Do you wipe paws after walks?'). 'Send this to someone who ...' höchstens jede zweite Caption, nicht Pflicht.",
+      "beleg": "KW49: die 3 Captions mit Share-Bitte 212-281, die 3 besten (Krähe 720, Salz 683, Kompost 643) hatten eine persönliche Frage. Shares 14 Tage nur 0-3 pro Video trotz Bitte. Zeitlich vermischt (Share-Bitten alle 30.11./1.12.), daher noch schwacher Beleg.",
+      "seit": "2026-12-07"
     },
     {
-      "regel": "Länge höchstens 35 s (DE und EN), Rudis Geschichte direkt nach dem Hook, Rate-Frage bei 5-9 s.",
-      "beleg": "YouTube Ø gesehen 12 s von ~34 s (35 %). Alle 6 deutschen TikToks (40-45 s) bei 671-779; englische 3D-Videos mit 32-36 s brachen 5 von 15 Mal aus. Sprache wird ~29.11. neu bewertet (Hinweis, noch keine Regel).",
-      "seit": "2026-11-22"
+      "regel": "Länge 20-25 s (TikTok und YouTube), Rudis Geschichte direkt nach dem Hook, Rate-Frage bei 5-9 s.",
+      "beleg": "YouTube KW49: Katze 24,8 s -> 44 % gesehen, Spinne 25,3 s -> 36 %; Schildkröte 29,9 s -> 27 %, Wellensittich 30 s -> 23 %. Frühere 33-36-s-Shorts meist 17-35 %.",
+      "seit": "2026-12-07"
     },
     {
-      "regel": "YouTube: Titel als Suchfrage, höchstens 3 Shorts pro Tag (10/16/18 Uhr), 21-Uhr-Video nur TikTok.",
-      "beleg": "Shorts nach ~20 Uhr: 9 von 9 bei 10-93 Aufrufen, davor 838-2.550. YouTube-Suche brachte 971 Aufrufe (Vorwoche 69).",
-      "seit": "2026-11-22"
+      "regel": "YouTube: Titel als Suchfrage, höchstens 1 Short pro Tag um 16:00, 21-Uhr-Video nur TikTok.",
+      "beleg": "Shorts ab 20 Uhr: Median 18 Aufrufe (8 Shorts), alle anderen Zeitfenster 1.026-1.173. YouTube-Suche bringt 2.436 Aufrufe in 14 Tagen (Shorts-Feed 48.678).",
+      "seit": "2026-12-01"
     }
   ]
 }
