@@ -1791,5 +1791,59 @@
       "Fledermaushöhle bei Nacht",
       "Infografik-Studio"
     ]
+  },
+  {
+    "datum": "2026-12-08",
+    "thema": "Überhitzte Antihaft-Pfanne (PTFE-Dämpfe) tötet Wellensittiche, auch im Nebenraum",
+    "titel": "Why Your Non-Stick Pan Can Kill Your Budgie",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-08T16:00:00 Europe/Berlin",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3551023473551493445",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-126476940892159356",
+    "quelle": "Merck Veterinary Manual (PTFE gas from overheated nonstick cookware at 280 °C / 536 °F, often sudden death) + VCA Animal Hospitals (birds poisoned even in another room; budgies most sensitive) + PMC3276392 (9 air sacs, highly efficient lungs)",
+    "kategorie": "haus-kueche",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en",
+      "youtube": "en"
+    },
+    "tierart": "wellensittich",
+    "dauer_s": 25.4,
+    "youtube_titel": "Are Non-Stick Pans Dangerous For Birds? #shorts",
+    "opener_stil": "livestream",
+    "hook_typ": "why",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "erstes_bild": "Wellensittich Kiwi groß in der Mitte im offenen Käfig auf der Küchenanrichte, flattert hektisch mit offenem Schnabel und weit aufgerissenen Augen, lila flimmernde Dunstschwaden ziehen von der glühenden Pfanne um ihn herum, Kamera fährt heran, Stempel COUGH! ab Bild 1",
+    "erste_sekunde": {
+      "cover_sprung": 6.1,
+      "hell": 188.1,
+      "kontrast": 48.3,
+      "bewegung": 2.86,
+      "still_bilder": 0,
+      "ton_start_s": 0.0
+    },
+    "rate_frage": {
+      "frage": "Kiwi flees to the next room. Is he safe?",
+      "optionen": [
+        "Safe next door",
+        "Still in danger"
+      ],
+      "richtig": 1,
+      "koeder": 0,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Rudis Livestream 'Speed Pancakes' mit Zuschauerzähler",
+      "frist": "Countdown 60 Sekunden bis zum ersten Pfannkuchen"
+    },
+    "finte": "Rudi sagt 'Relax, no smoke!' und der Grundriss zeigt den Dunst nur in der Küche, deshalb tippen fast alle A Safe next door; Auflösung EXPECTED Safe next door / ACTUALLY Still in danger, Dunst zieht unter der Tür durch.",
+    "rehook_beat": 5,
+    "callback": "Letztes Bild ist wieder Kiwi groß im Käfig auf der Anrichte wie am Anfang, aber Herd aus, Fenster offen, kein Dunst, Kiwi plustert sich zufrieden mit Herzchen, Stempel AIR OK!",
+    "schauplaetze": [
+      "Küche mit Herd, Pfanne und Käfig auf der Anrichte",
+      "Infografik-Studio"
+    ]
   }
 ]
