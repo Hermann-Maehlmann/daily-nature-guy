@@ -1845,5 +1845,59 @@
       "Küche mit Herd, Pfanne und Käfig auf der Anrichte",
       "Infografik-Studio"
     ]
+  },
+  {
+    "datum": "2026-12-08",
+    "thema": "Flamingo-Küken sind grau, Pink kommt aus der Nahrung (Carotinoide aus Krebschen/Algen), Eltern verblassen durch Kropfmilch",
+    "titel": "Flamingos Are NOT Born Pink",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-08T21:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-1555501365301983019",
+    "plannerUrl_youtube": null,
+    "quelle": "Smithsonian's National Zoo (2021 + 2026), IUCN 2026, San Diego Zoo",
+    "kategorie": "exotisch",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en"
+    },
+    "tierart": "flamingo",
+    "dauer_s": 24.3,
+    "youtube_titel": null,
+    "opener_stil": "teleshopping",
+    "hook_typ": "behauptung",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "erstes_bild": "Ein graues, flauschiges Flamingo-Küken auf seinem Schlammnest groß im Bild, daneben beugt sich der knallpinke Elternvogel mit gebogenem Schnabel herunter, das Küken schlägt aufgeregt mit den Stummelflügeln und piept, Kamera rast heran, Stempel GREY?! ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 2.8,
+      "hell": 189.1,
+      "kontrast": 39.9,
+      "bewegung": 1.31,
+      "still_bilder": 0,
+      "ton_start_s": 0.0
+    },
+    "rate_frage": {
+      "frage": "Where does the pink come from?",
+      "optionen": [
+        "Pink genes",
+        "Their food"
+      ],
+      "richtig": 1,
+      "koeder": 0,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Rudis Teleshopping-Ware: 500 unverkaufte pinke Küken-Pullover",
+      "frist": "Angebot endet in 60 Sekunden (Countdown 0:59 im Bild)"
+    },
+    "finte": "Rudi zeigt auf den pinken Elternvogel und ruft 'PINK DNA!', deshalb tippen fast alle A Pink genes; Auflösung EXPECTED Pink genes / ACTUALLY Their food.",
+    "rehook_beat": 5,
+    "callback": "Letztes Bild wieder Küken groß auf dem Nest mit herabgebeugtem Elternvogel, aber Elternvogel fast weiß, Küken im pinken Pullover, Karotte auf dem Nest, Stempel SOLD: 1",
+    "schauplaetze": [
+      "Salzsee mit Schlammnest",
+      "Infografik-Studio"
+    ]
   }
 ]

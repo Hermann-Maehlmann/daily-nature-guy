@@ -1,0 +1,93 @@
+{
+ "titel": "Flamingos Are NOT Born Pink",
+ "thumbnail": "Born *grey*",
+ "hook_typ": "behauptung",
+ "hook": "NOT BORN\nPINK!",
+ "key": "#ff6fa3",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "opener_stil": "teleshopping",
+ "erstes_bild": "Ein graues, flauschiges Flamingo-Küken auf seinem Schlammnest groß im Bild, daneben beugt sich der knallpinke Elternvogel mit gebogenem Schnabel herunter, das Küken schlägt aufgeregt mit den Stummelflügeln und piept, Kamera rast heran, Stempel GREY?! ab Bild 1",
+ "schauplaetze": [
+  "Salzsee mit Schlammnest",
+  "Infografik-Studio"
+ ],
+ "einsatz": {
+  "verlust": "Rudis Teleshopping-Ware: 500 unverkaufte pinke Küken-Pullover",
+  "frist": "Angebot endet in 60 Sekunden (Countdown 0:59 im Bild)"
+ },
+ "rate_frage": {
+  "frage": "Where does the pink come from?",
+  "optionen": [
+   "Pink genes",
+   "Their food"
+  ],
+  "richtig": 1,
+  "koeder": 0,
+  "aufloesung_beat": 6
+ },
+ "finte": "Rudi zeigt auf den pinken Elternvogel und ruft 'PINK DNA!' (Sprechblase), Eltern pink also Baby später auch, deshalb tippen fast alle A Pink genes; Auflösung mit EXPECTED Pink genes / ACTUALLY Their food.",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild ist wieder Küken groß auf dem Schlammnest mit herabgebeugtem Elternvogel wie am Anfang, aber jetzt ist der Elternvogel fast weiß, das Küken trägt zufrieden Rudis pinken Pullover und neben ihm liegt eine Karotte auf dem Nest, Stempel SOLD: 1",
+ "quelle": "Smithsonian's National Zoo (chicks grey, pink from carotenoids in food, pink only at 2-3 years, parents turn mostly white from crop milk); IUCN 2026; San Diego Zoo",
+ "sceneFile": "2026-12-08-flamingo-grey-szenen.js",
+ "beats": [
+  {
+   "say": "Flamingos are NOT born *pink.*",
+   "scene": {
+    "shot": "fHook"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "Teleshopping! Rudi sells pink sweaters for grey *chicks!*",
+   "scene": {
+    "shot": "fShop"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "\"I'm not broken. I'm a *baby!*\"",
+   "scene": {
+    "shot": "fTalk"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Guess: pink genes, or pink *food?*",
+   "scene": {
+    "shot": "fQuiz"
+   },
+   "sfx": "soft"
+  },
+  {
+   "say": "Chicks stay grey for two or three *years.*",
+   "scene": {
+    "shot": "fYears"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So why is mom suddenly turning *white?*",
+   "scene": {
+    "shot": "fFade"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "Food! Shrimp pigment. Mom feeds her pink *away.*",
+   "scene": {
+    "shot": "fReveal"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Carrots turn you orange too. Send this to a *friend:*",
+   "scene": {
+    "shot": "fLoop"
+   },
+   "sfx": "soft"
+  }
+ ]
+}
