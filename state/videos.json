@@ -1899,5 +1899,61 @@
       "Salzsee mit Schlammnest",
       "Infografik-Studio"
     ]
+  },
+  {
+    "datum": "2026-12-09",
+    "thema": "Bartagame braucht nachts völlige Dunkelheit (auch rote Nachtlampen stören, Scheitelauge), Keramikstrahler statt Licht",
+    "titel": "Your Bearded Dragon's Night Lamp Ruins His Sleep",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-09T16:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-6118159294492687627",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7328682873542625285",
+    "quelle": "RSPCA (turn off all lights at night, 12 h on / 12 h off; night not below 20–22 °C, use non-light-emitting ceramic heater) + VCA Animal Hospitals (turn off lights at night) + Hepper vet-reviewed (bearded dragons can see red light, it disturbs sleep) + parietal eye of agamid lizards senses light",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en",
+      "youtube": "en"
+    },
+    "tierart": "bartagame",
+    "dauer_s": 25.4,
+    "youtube_titel": "Should Bearded Dragons Have A Light At Night? #shorts",
+    "opener_stil": "schlaflabor",
+    "hook_typ": "behauptung",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "erstes_bild": "Bartagame Spike groß auf dem Sonnenstein im Terrarium bei Nacht, die Wärmelampe direkt über ihm glüht grell, Spike reißt die müden Augen weit auf und zuckt hoch, Bart gespreizt, grelle Lichtstrahlen, Stempel WIDE AWAKE! ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 0.1,
+      "hell": 150.9,
+      "kontrast": 57.3,
+      "bewegung": 2.61,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "rate_frage": {
+      "frage": "Rudi swaps to a red night bulb. Can Spike see red light?",
+      "optionen": [
+        "Red is invisible",
+        "He sees it"
+      ],
+      "richtig": 1,
+      "koeder": 0,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Pokal BEST BEARDIE bei der Reptilienschau",
+      "frist": "Schau morgen um 9 Uhr, Uhr zeigt 2:00 AM"
+    },
+    "finte": "Rudi schraubt stolz eine rote 'Night Bulb' aus der Zoohandlung ein, auf der Packung steht INVISIBLE TO REPTILES, deshalb tippen fast alle A; Auflösung EXPECTED Red is invisible / ACTUALLY He sees it.",
+    "rehook_beat": 5,
+    "callback": "Letztes Bild wieder Spike groß auf dem Sonnenstein wie am Anfang, aber Lampe aus, nur Mondlicht und ein dunkler Keramikstrahler, Spike liegt entspannt mit schläfrigen Augen, Zzz, Stempel ZZZ...",
+    "schauplaetze": [
+      "Wohnzimmer bei Nacht mit Terrarium auf der Kommode",
+      "Infografik-Studio"
+    ]
   }
 ]

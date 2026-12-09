@@ -1,0 +1,94 @@
+{
+ "titel": "Your Bearded Dragon's Night Lamp Ruins His Sleep",
+ "thumbnail": "Lights *OFF*, buddy",
+ "hook_typ": "behauptung",
+ "hook": "NIGHT LAMP =\nNO SLEEP",
+ "key": "#ffd84d",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "opener_stil": "schlaflabor",
+ "erstes_bild": "Bartagame Spike groß auf dem Sonnenstein im Terrarium bei Nacht, die Wärmelampe direkt über ihm glüht grell, Spike reißt die müden Augen weit auf und zuckt hoch, Bart gespreizt, grelle Lichtstrahlen, Stempel WIDE AWAKE! ab Bild 1",
+ "schauplaetze": [
+  "Wohnzimmer bei Nacht mit Terrarium auf der Kommode",
+  "Infografik-Studio"
+ ],
+ "einsatz": {
+  "verlust": "Pokal BEST BEARDIE bei der Reptilienschau",
+  "frist": "Schau morgen um 9 Uhr, Uhr zeigt 2:00 AM"
+ },
+ "rate_frage": {
+  "frage": "Rudi swaps to a red night bulb. Can Spike see red light?",
+  "optionen": [
+   "Red is invisible",
+   "He sees it"
+  ],
+  "richtig": 1,
+  "koeder": 0,
+  "aufloesung_beat": 6
+ },
+ "finte": "Rudi schraubt stolz eine rote 'Night Bulb' aus der Zoohandlung ein, auf der Packung steht INVISIBLE TO REPTILES, deshalb tippen fast alle A; Auflösung EXPECTED Red is invisible / ACTUALLY He sees it.",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild wieder Spike groß auf dem Sonnenstein wie am Anfang, aber Lampe aus, nur Mondlicht und ein dunkler Keramikstrahler, Spike liegt entspannt mit schläfrigen Augen, Zzz, Stempel ZZZ...",
+ "quelle": "RSPCA (turn off all lights at night, 12 h on / 12 h off; night not below 20–22 °C, use non-light-emitting ceramic heater) + VCA Animal Hospitals (turn off lights at night) + Hepper vet-reviewed (bearded dragons can see red light, it disturbs sleep) + parietal eye of agamid lizards senses light",
+ "sceneFile": "2026-12-09-beardie-night-lamp-szenen.js",
+ "beats": [
+  {
+   "say": "Your bearded dragon's night lamp ruins his *sleep.*",
+   "scene": {
+    "shot": "dHook"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "Sleep lab, 2 AM: Rudi cranks it *up.* Show's at nine!",
+   "scene": {
+    "shot": "dLab"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "\"I can't *sleep!*\" \"Fine, red bulb!\"",
+   "scene": {
+    "shot": "dTalk"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Guess: can Spike see red light? A or B?",
+   "scene": {
+    "shot": "dQuiz"
+   },
+   "sfx": "soft"
+  },
+  {
+   "say": "Beardies need *twelve* hours of real darkness.",
+   "scene": {
+    "shot": "dDark"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Eyes shut? His *third eye* still senses light!",
+   "scene": {
+    "shot": "dEye"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "B! All lights off. Cold room? A *ceramic* heater.",
+   "scene": {
+    "shot": "dReveal"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Send this to every beardie owner:",
+   "scene": {
+    "shot": "dLoop"
+   },
+   "sfx": "soft"
+  }
+ ],
+ "thumb_at": 0.0
+}
