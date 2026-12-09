@@ -1,0 +1,93 @@
+{
+ "titel": "Why Does This Elephant Answer To Her Name?",
+ "thumbnail": "Real *names*!",
+ "hook_typ": "why",
+ "hook": "WHY DOES SHE\nANSWER?",
+ "key": "#ffb347",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "opener_stil": "durchsage",
+ "erstes_bild": "Ein Elefantenkopf riesig im Bild, die großen Ohren klappen auf, sie dreht den Kopf ruckartig zur Kamera, Rüssel hoch, Schallwellen-Ringe treffen sie, Staub fliegt, Stempel HER NAME?! ab Bild 1",
+ "schauplaetze": [
+  "Savanne am Wasserloch",
+  "Infografik-Studio"
+ ],
+ "einsatz": {
+  "verlust": "Rudis Tierarzt-Truck fährt ohne die Elefantenkuh los (Impfung verpasst)",
+  "frist": "Truck fährt in 5 Minuten (Uhr 5:00 läuft im Bild)"
+ },
+ "rate_frage": {
+  "frage": "How do elephants call one elephant?",
+  "optionen": [
+   "Copy her trumpet",
+   "A real name"
+  ],
+  "richtig": 1,
+  "koeder": 0,
+  "aufloesung_beat": 6
+ },
+ "finte": "Rudi trötet ins Megafon und macht den Laut der Elefantenkuh nach (Sprechblase 'COPY HER!' mit Delfin-Hinweis), so tippen fast alle A Copy her trumpet; Auflösung EXPECTED Copy her trumpet / ACTUALLY A real name.",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild wieder Elefantenkopf groß mit aufgeklappten Ohren wie am Anfang, aber jetzt klebt ein Namensschild 'HELLO MY NAME IS' mit Wellen-Kritzel auf ihrer Stirn und sie lächelt, Stempel ANSWERED",
+ "quelle": "Pardo et al. 2024, Nature Ecology & Evolution (469 rumbles, Kenya, Samburu/Amboseli; playback: stronger response to own name; names not imitations); Colorado State University",
+ "sceneFile": "2026-12-09-elephant-names-szenen.js",
+ "beats": [
+  {
+   "say": "Why does this elephant answer to her *name?*",
+   "scene": {
+    "shot": "eHook"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "Attention! Rudi needs ONE elephant. Truck leaves in *five!*",
+   "scene": {
+    "shot": "eCall"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "\"Hey, elephant!\" The whole herd: \"Which *one?*\"",
+   "scene": {
+    "shot": "eHerd"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Guess: copy her trumpet, or a real *name?*",
+   "scene": {
+    "shot": "eQuiz"
+   },
+   "sfx": "soft"
+  },
+  {
+   "say": "Scientists recorded 469 elephant rumbles in *Kenya.*",
+   "scene": {
+    "shot": "eData"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Then they played them back. Who *answered?*",
+   "scene": {
+    "shot": "ePlay"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "Her, fastest! Elephants invent names. No *copying.*",
+   "scene": {
+    "shot": "eReveal"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "You turn at your name too. Send this to whoever *asks:*",
+   "scene": {
+    "shot": "eLoop"
+   },
+   "sfx": "soft"
+  }
+ ]
+}

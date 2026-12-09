@@ -1955,5 +1955,63 @@
       "Wohnzimmer bei Nacht mit Terrarium auf der Kommode",
       "Infografik-Studio"
     ]
+  },
+  {
+    "datum": "2026-12-09",
+    "thema": "Elefanten rufen sich mit eigenen Namen (Rumbles), keine Nachahmung",
+    "titel": "Why Does This Elephant Answer To Her Name?",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-09 21:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-5256534552997378637",
+    "plannerUrl_youtube": null,
+    "quelle": "Pardo et al. 2024, Nature Ecology & Evolution (469 rumbles, Kenya, Samburu/Amboseli; playback: stronger response to own name; names not imitations); Colorado State University",
+    "kategorie": "exotisch",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en"
+    },
+    "tierart": "elefant",
+    "dauer_s": 25.1,
+    "youtube_titel": null,
+    "opener_stil": "durchsage",
+    "hook_typ": "why",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "erstes_bild": "Ein Elefantenkopf riesig im Bild, die großen Ohren klappen auf, sie dreht den Kopf ruckartig zur Kamera, Rüssel hoch, Schallwellen-Ringe treffen sie, Staub fliegt, Stempel HER NAME?! ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 9.8,
+      "hell": 179.4,
+      "kontrast": 44.9,
+      "bewegung": 1.72,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "rate_frage": {
+      "frage": "How do elephants call one elephant?",
+      "optionen": [
+        "Copy her trumpet",
+        "A real name"
+      ],
+      "richtig": 1,
+      "koeder": 0,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Rudis Tierarzt-Truck fährt ohne die Elefantenkuh los (Impfung verpasst)",
+      "frist": "Truck fährt in 5 Minuten (Uhr 5:00 läuft im Bild)"
+    },
+    "finte": "Rudi trötet ins Megafon und macht den Laut der Elefantenkuh nach (Sprechblase 'COPY HER!' mit Delfin-Hinweis), so tippen fast alle A Copy her trumpet; Auflösung EXPECTED Copy her trumpet / ACTUALLY A real name.",
+    "rehook_beat": 5,
+    "callback": "Letztes Bild wieder Elefantenkopf groß mit aufgeklappten Ohren wie am Anfang, aber jetzt klebt ein Namensschild 'HELLO MY NAME IS' mit Wellen-Kritzel auf ihrer Stirn und sie lächelt, Stempel ANSWERED",
+    "schauplaetze": [
+      "Savanne am Wasserloch",
+      "Infografik-Studio"
+    ],
+    "metricool_uuid": "-5256534552997378637",
+    "caption": "Why does this elephant answer to her name? 🐘 Who never answers to theirs? 👇 (Source: Nature Ecology & Evolution) #elephants #naturefacts",
+    "firstCommentText": "Copy her trumpet or a real name: what was your guess? 🐘👇"
   }
 ]
