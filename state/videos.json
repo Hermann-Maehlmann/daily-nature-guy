@@ -2013,5 +2013,62 @@
     "metricool_uuid": "-5256534552997378637",
     "caption": "Why does this elephant answer to her name? 🐘 Who never answers to theirs? 👇 (Source: Nature Ecology & Evolution) #elephants #naturefacts",
     "firstCommentText": "Copy her trumpet or a real name: what was your guess? 🐘👇"
+  },
+  {
+    "datum": "2026-12-10",
+    "thema": "Hühner legen im Winter keine Eier wegen zu wenig Licht, nicht wegen Kälte",
+    "titel": "Why Your Hens Stop Laying In Winter",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-10T16:00:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7012639002085574471",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4223544428660933681",
+    "quelle": "Cornell Cooperative Extension (14-16 h Licht) + Virginia Tech Extension 2902-1097 (Zusatzlicht morgens per Zeitschaltuhr)",
+    "kategorie": "garten",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en",
+      "youtube": "en"
+    },
+    "tierart": "huhn",
+    "dauer_s": 23.6,
+    "youtube_titel": "Why Do Chickens Stop Laying Eggs In Winter? #shorts",
+    "opener_stil": "backshow",
+    "hook_typ": "why",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "erstes_bild": "Henne Hilda groß über der Strohnestkiste vor dem roten Stall, Schnee, flattert empört mit ausgebreiteten Flügeln, Schnabel offen, Stempel 0 EGGS",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 0.1,
+      "hell": 164.2,
+      "kontrast": 52.0,
+      "bewegung": 4.7,
+      "still_bilder": 0,
+      "ton_start_s": 0.0
+    },
+    "rate_frage": {
+      "frage": "What stops her eggs: cold or light?",
+      "optionen": [
+        "The cold",
+        "Too little light"
+      ],
+      "richtig": 1,
+      "koeder": 0,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Weihnachts-Backwettbewerb (Kuchen braucht 12 Eier)",
+      "frist": "Freitag, Eierkarton 0/12"
+    },
+    "finte": "Schnee, Rudis Decken und 'Toasty' lenken auf Kälte; EXPECTED The cold / ACTUALLY Too little light",
+    "rehook_beat": 5,
+    "callback": "Henne wieder im Nest wie am Anfang, Decken weg, Lampe mit Zeitschaltuhr an, Ei rollt hervor, Stempel EGG!",
+    "schauplaetze": [
+      "Garten mit Hühnerstall und Nestkiste im Schnee",
+      "Infografik-Studio"
+    ],
+    "uuid_tiktok": "7012639002085574471",
+    "uuid_youtube": "4223544428660933681"
   }
 ]

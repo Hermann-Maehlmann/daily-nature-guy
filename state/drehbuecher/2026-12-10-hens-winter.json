@@ -1,0 +1,94 @@
+{
+ "titel": "Why Your Hens Stop Laying In Winter",
+ "thumbnail": "ZERO *eggs*?!",
+ "hook_typ": "why",
+ "hook": "WHY NO EGGS\nIN WINTER?",
+ "key": "#ffd84d",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "opener_stil": "backshow",
+ "erstes_bild": "Henne Hilda groß im Strohnest vor dem roten Hühnerstall, Schnee fällt, sie springt empört hoch und flattert wild mit beiden Flügeln, Schnabel offen, darunter das Nest ohne ein einziges Ei, Stempel 0 EGGS ab Bild 1",
+ "schauplaetze": [
+  "Garten mit Hühnerstall und Nestkiste im Schnee",
+  "Infografik-Studio"
+ ],
+ "einsatz": {
+  "verlust": "Weihnachts-Backwettbewerb (Kuchen braucht 12 Eier)",
+  "frist": "Freitag, Eierkarton zeigt 0/12"
+ },
+ "rate_frage": {
+  "frage": "What stops her eggs: cold or light?",
+  "optionen": [
+   "The cold",
+   "Too little light"
+  ],
+  "richtig": 1,
+  "koeder": 0,
+  "aufloesung_beat": 6
+ },
+ "finte": "Schnee, Rudis Decken und Hildas Satz 'Toasty' lenken alle auf die Kälte, also tippen fast alle A; Auflösung EXPECTED The cold / ACTUALLY Too little light, und Rudis Decken haben den Stall sogar noch dunkler gemacht.",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild wieder Hilda groß im Nest wie am Anfang, aber Decken weg, warmes Morgenlicht einer Lampe mit Zeitschaltuhr, sie sitzt zufrieden und darunter rollt ein Ei hervor, Stempel EGG!",
+ "quelle": "Cornell Cooperative Extension (Tips for producing eggs in winter months: hens need 14-16 h light, laying drops with short days) + Virginia Tech Extension 2902-1097 (lighting for small flocks, add light in the morning on a timer, gradually) + avian deep-brain photoreceptors in the hypothalamus sense light through the skull",
+ "sceneFile": "2026-12-10-hens-winter-szenen.js",
+ "beats": [
+  {
+   "say": "Why do your hens stop laying in *winter?*",
+   "scene": {
+    "shot": "hHook"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "Bake-off Friday! Rudi wraps her coop in *blankets.*",
+   "scene": {
+    "shot": "hBake"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "\"Warm now?\" \"Toasty. And *dark.*\"",
+   "scene": {
+    "shot": "hTalk"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Quick guess: cold or light? A or B?",
+   "scene": {
+    "shot": "hQuiz"
+   },
+   "sfx": "soft"
+  },
+  {
+   "say": "Truth is, hens handle cold just *fine.*",
+   "scene": {
+    "shot": "hCold"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So what's missing? Her brain senses light through her *skull!*",
+   "scene": {
+    "shot": "hSkull"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "B! She needs fourteen hours. Add morning light on a *timer.*",
+   "scene": {
+    "shot": "hReveal"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Send this to whoever still asks:",
+   "scene": {
+    "shot": "hLoop"
+   },
+   "sfx": "soft"
+  }
+ ],
+ "thumb_at": 0.0
+}
