@@ -2070,5 +2070,59 @@
     ],
     "uuid_tiktok": "7012639002085574471",
     "uuid_youtube": "4223544428660933681"
+  },
+  {
+    "datum": "2026-12-10",
+    "thema": "Pfeilgiftfrösche im Zoo sind ungiftig, das Gift stammt aus wilder Nahrung (Ameisen, Milben)",
+    "titel": "Zoo Poison Frogs Have Zero Poison",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-10T21:00:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-4364210210947183665",
+    "plannerUrl_youtube": null,
+    "quelle": "Smithsonian's National Zoo (poison frogs) + J Exp Biol 2025 (dietary alkaloids)",
+    "kategorie": "exotisch",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en"
+    },
+    "tierart": "pfeilgiftfrosch",
+    "dauer_s": 25.4,
+    "youtube_titel": null,
+    "opener_stil": "notruf",
+    "hook_typ": "behauptung",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "erstes_bild": "Blauer Pfeilgiftfrosch groß auf Rudis Sandwich im Zoo, springt hoch, Kehlsack bläht sich, Maul offen, Stempel 0% POISON ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 2.4,
+      "hell": 166.9,
+      "kontrast": 57.9,
+      "bewegung": 2.79,
+      "still_bilder": 0,
+      "ton_start_s": 0.0
+    },
+    "rate_frage": {
+      "frage": "Where does its poison come from: its skin or its food?",
+      "optionen": [
+        "Its own skin",
+        "Its food"
+      ],
+      "richtig": 1,
+      "koeder": 0,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Rudis Mittagessen (Sandwich)",
+      "frist": "Pause endet um 12:00, Uhr zeigt 11:58"
+    },
+    "finte": "Name, Warnfarben, Rudis Panik mit Ofenhandschuhen lenken auf giftige Haut; Auflösung EXPECTED Its own skin / ACTUALLY Its food",
+    "rehook_beat": 5,
+    "callback": "Frosch wieder ruhig auf dem Sandwich, Rudi entspannt daneben, LUNCH BUDDY + Warnschild WILD ONES: NO TOUCH",
+    "schauplaetze": [
+      "Zoo-Picknicktisch vor dem Regenwaldhaus",
+      "Infografik-Studio"
+    ]
   }
 ]

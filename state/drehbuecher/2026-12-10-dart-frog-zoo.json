@@ -1,0 +1,45 @@
+{
+ "titel": "Zoo Poison Frogs Have Zero Poison",
+ "thumbnail": "Poison? *ZERO*",
+ "hook_typ": "behauptung",
+ "hook": "THIS FROG HAS\nZERO POISON",
+ "key": "#3aa0ff",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "opener_stil": "notruf",
+ "erstes_bild": "Blauer Pfeilgiftfrosch groß auf Rudis Sandwich im Zoo, springt hoch, Kehlsack bläht sich, Maul offen, Stempel 0% POISON ab Bild 1",
+ "schauplaetze": [
+  "Zoo-Picknicktisch vor dem Regenwaldhaus",
+  "Infografik-Studio"
+ ],
+ "einsatz": {
+  "verlust": "Rudis Mittagessen (Sandwich)",
+  "frist": "Pause endet um 12:00, Uhr zeigt 11:58"
+ },
+ "rate_frage": {
+  "frage": "Where does its poison come from: its skin or its food?",
+  "optionen": [
+   "Its own skin",
+   "Its food"
+  ],
+  "richtig": 1,
+  "koeder": 0,
+  "aufloesung_beat": 6
+ },
+ "finte": "Name 'Pfeilgiftfrosch', Warnfarben, Rudis Panik mit Ofenhandschuhen und Schutzbrille lenken alle auf giftige Haut, also tippen fast alle A; Auflösung EXPECTED Its own skin / ACTUALLY Its food.",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild wieder Frosch groß auf dem Sandwich wie am Anfang, aber ruhig, Rudi sitzt daneben und isst entspannt mit, Stempel LUNCH BUDDY",
+ "quelle": "Smithsonian's National Zoo (poison frogs get toxins from wild diet of ants, mites; captive frogs fed crickets/fruit flies are not toxic) + Journal of Experimental Biology 2025 (dietary alkaloid sequestration)",
+ "sceneFile": "2026-12-10-dart-frog-zoo-szenen.js",
+ "beats": [
+  {"say": "This zoo poison frog has zero *poison.*", "scene": {"shot": "pHook"}, "sfx": "boom"},
+  {"say": "Rudi panics: \"Deadly frog on my lunch!\" Break ends at *noon!*", "scene": {"shot": "pPanic"}, "sfx": "whoosh"},
+  {"say": "Gloves. Goggles. Frog: \"Relax, I'm from the *zoo.*\"", "scene": {"shot": "pGear"}, "sfx": "squish"},
+  {"say": "Guess: where's its poison from? Skin or food?", "scene": {"shot": "pQuiz"}, "sfx": "soft"},
+  {"say": "Truth: it can't make poison *itself.*", "scene": {"shot": "pFact"}, "sfx": "whoosh"},
+  {"say": "So where's it from? Wild ones eat toxic ants and *mites!*", "scene": {"shot": "pAnts"}, "sfx": "boom"},
+  {"say": "B, its food! Zoo fruit flies keep it *harmless.*", "scene": {"shot": "pReveal"}, "sfx": "squish"},
+  {"say": "You'd panic too. Wild ones? Never touch. Send this:", "scene": {"shot": "pLoop"}, "sfx": "soft"}
+ ]
+}
