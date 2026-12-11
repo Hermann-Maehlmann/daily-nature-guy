@@ -1,0 +1,93 @@
+{
+ "titel": "Your Poinsettia Won't Kill Your Cat",
+ "thumbnail": "The *real* killer?",
+ "hook_typ": "behauptung",
+ "hook": "POINSETTIA?\nNOT DEADLY!",
+ "key": "#ffd84d",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "opener_stil": "partyplaner",
+ "erstes_bild": "Graue Tigerkatze Luna groß im Bild, beißt mit offenem Maul in ein rotes Weihnachtsstern-Blatt, Kamera rast heran, roter CHOMP!-Stempel ab Bild 1",
+ "schauplaetze": [
+  "wohnzimmer mit Weihnachtsdeko",
+  "Infografik-Studio"
+ ],
+ "einsatz": {
+  "verlust": "Rudis Weihnachtsparty für die Familie",
+  "frist": "Party um 18 Uhr, Uhr zeigt 5:42 PM"
+ },
+ "rate_frage": {
+  "frage": "How much lily hurts a cat?",
+  "optionen": [
+   "A  A whole flower",
+   "B  Just pollen"
+  ],
+  "richtig": 1,
+  "koeder": 0,
+  "aufloesung_beat": 6
+ },
+ "finte": "Rudi tauscht den 'giftigen' Weihnachtsstern stolz gegen 'sichere' weiße Lilien, SAFE PICK!-Stempel, Luna findet die Lilien 'lovely' - alle denken, nur wer eine ganze Blüte frisst, ist in Gefahr (A); Auflösung EXPECTED A whole flower / ACTUALLY Just pollen.",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild wieder Luna groß am Weihnachtsstern wie am Anfang, aber sie schnuppert nur gelangweilt daran statt hineinzubeißen, Stempel PHEW!",
+ "quelle": "ASPCA (Poinsettia 'generally over-rated in toxicity', nur Maul-/Magenreizung) + UC Davis Veterinary Medicine (Lilium/Hemerocallis: akutes Nierenversagen, schon Pollen beim Putzen oder Vasenwasser reicht, sofort zum Tierarzt)",
+ "sceneFile": "2026-12-11-cat-lily-szenen.js",
+ "beats": [
+  {
+   "say": "Your poinsettia won't kill your *cat.*",
+   "scene": {
+    "shot": "pHook"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "Party at six! Rudi swaps it for *lilies.*",
+   "scene": {
+    "shot": "pSwap"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "\"Safer?\" Luna sniffs: \"*Lovely.*\"",
+   "scene": {
+    "shot": "pSniff"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Guess: how much lily hurts a cat? A or *B?*",
+   "scene": {
+    "shot": "pQuiz"
+   },
+   "sfx": "soft"
+  },
+  {
+   "say": "Poinsettia? Just a tummy *ache.*",
+   "scene": {
+    "shot": "pTummy"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So why panic? Lilies can wreck her kidneys in *days.*",
+   "scene": {
+    "shot": "pKidney"
+   },
+   "sfx": "boom"
+  },
+  {
+   "say": "B! Even licked-off pollen. Got lilies at home? Out they *go.*",
+   "scene": {
+    "shot": "pReveal"
+   },
+   "sfx": "squish"
+  },
+  {
+   "say": "Send this to every cat owner who believes:",
+   "scene": {
+    "shot": "pLoop"
+   },
+   "sfx": "soft"
+  }
+ ]
+}

@@ -2124,5 +2124,62 @@
       "Zoo-Picknicktisch vor dem Regenwaldhaus",
       "Infografik-Studio"
     ]
+  },
+  {
+    "datum": "2026-12-11",
+    "thema": "Weihnachtsstern ist für Katzen kaum giftig (nur Magenreizung), Lilien dagegen schon durch Pollen lebensgefährlich (Nierenversagen)",
+    "titel": "Your Poinsettia Won't Kill Your Cat",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-11T16:00:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2114117512673969339",
+    "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=159774153134787601",
+    "quelle": "ASPCA (Poinsettia 'generally over-rated in toxicity', nur Maul-/Magenreizung) + UC Davis Veterinary Medicine (Lilium/Hemerocallis: akutes Nierenversagen, schon Pollen beim Putzen oder Vasenwasser reicht, sofort zum Tierarzt)",
+    "kategorie": "haustier",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en",
+      "youtube": "en"
+    },
+    "tierart": "katze",
+    "dauer_s": 22.2,
+    "youtube_titel": "Are Poinsettias Poisonous To Cats? #shorts",
+    "opener_stil": "partyplaner",
+    "hook_typ": "behauptung",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "erstes_bild": "Graue Tigerkatze Luna groß im Bild, beißt mit offenem Maul in ein rotes Weihnachtsstern-Blatt, Kamera rast heran, roter CHOMP!-Stempel ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 3.9,
+      "hell": 189.3,
+      "kontrast": 41.6,
+      "bewegung": 2.0,
+      "still_bilder": 1,
+      "ton_start_s": 0.0
+    },
+    "rate_frage": {
+      "frage": "How much lily hurts a cat?",
+      "optionen": [
+        "A  A whole flower",
+        "B  Just pollen"
+      ],
+      "richtig": 1,
+      "koeder": 0,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Rudis Weihnachtsparty für die Familie",
+      "frist": "Party um 18 Uhr, Uhr zeigt 5:42 PM"
+    },
+    "finte": "Rudi tauscht den 'giftigen' Weihnachtsstern stolz gegen 'sichere' weiße Lilien, SAFE PICK!-Stempel, Luna findet die Lilien 'lovely' - alle denken, nur wer eine ganze Blüte frisst, ist in Gefahr (A); Auflösung EXPECTED A whole flower / ACTUALLY Just pollen.",
+    "rehook_beat": 5,
+    "callback": "Letztes Bild wieder Luna groß am Weihnachtsstern wie am Anfang, aber sie schnuppert nur gelangweilt daran statt hineinzubeißen, Stempel PHEW!",
+    "schauplaetze": [
+      "wohnzimmer mit Weihnachtsdeko",
+      "Infografik-Studio"
+    ],
+    "uuid_tiktok": "2114117512673969339",
+    "uuid_youtube": "159774153134787601"
   }
 ]
