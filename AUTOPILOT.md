@@ -1,5 +1,7 @@
 # TikTok-Autopilot „Daily Nature Guy“ (Kurzfassung, gilt seit 4.12.2026)
 
+> **⏸️ PAUSE (Hermann 11.12.2026): Keine Tiervideos mehr.** Der Account wird zum Geschichtskanal umgebaut (Cäsar, Kleopatra, Napoleon, Hannibal …). Solange `state/PAUSE` existiert, druckt `lauf_start.py` SKIP: **sofort beenden**, ohne Video, ohne Commit, Zusammenfassung „Lauf übersprungen (Pause: Umbau zum Geschichtskanal)“. Nichts anderes tun.
+
 > **⚠️ Vorrang (Hermann):** Diese Datei gilt vor dem Aufgabentext der geplanten Aufgabe. Steht dort noch „2 Videos“, „render.js“ oder „isAigc true“, ist das veraltet: **pro Lauf genau 1 Video**, gebaut mit `autopilot/v2/render5.js`, `isAigc` **false**.
 >
 > **💸 Sparsam (Hermann 4.12.2026: „solange ich nichts extra kaufen muss und die Qualität gleich bleibt“):** Die Läufe sind ins Claude-Nutzungslimit gelaufen (26.–30.11. kein Video). Diese Datei ist deshalb die **Kurzfassung mit allen geltenden Regeln**. Begründungen, alte Zahlen und veraltete Regeln stehen in `autopilot/AUTOPILOT-HISTORIE.md`: **im Lauf nicht lesen**, nur bei echtem Zweifel gezielt mit `grep` nachsehen. Ebenso **`state/videos.json` nie ganz lesen** (~90 KB), sondern `lauf_start.py` nutzen (Schritt 0). Jedes Bild und jede lange Tool-Antwort bleibt bis zum Ende des Laufs im Kontext und wird bei jedem weiteren Schritt mitbezahlt; deshalb laufen Bildprüfung, Statistik und Recherche in **Helfer-Agenten** (Agent-Tool), die nur eine kurze Antwort zurückgeben. Gibt es kein Agent-Tool, dieselben Schritte selbst machen.

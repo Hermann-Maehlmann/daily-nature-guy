@@ -24,6 +24,7 @@ from zoneinfo import ZoneInfo
 BERLIN = ZoneInfo("Europe/Berlin")
 LOG = Path(__file__).resolve().parents[2] / "state" / "videos.json"
 FENSTER = [((12, 0), (13, 59), "16:00"), ((17, 0), (19, 59), "21:00")]
+PAUSE = Path(__file__).resolve().parents[2] / "state" / "PAUSE"  # existiert = jeder Lauf endet sofort
 SELTEN = {"kaninchen", "hase", "hamster"}
 
 
@@ -138,4 +139,7 @@ if __name__ == "__main__":
     jetzt = datetime.now(BERLIN)
     if a[:1] == ["--jetzt"]:
         jetzt = datetime.fromisoformat(a[1]).replace(tzinfo=BERLIN)
+    if PAUSE.exists():
+        print("LAUF-FENSTER: SKIP (PAUSE: " + PAUSE.read_text(encoding="utf-8").strip() + ")")
+        sys.exit(3)
     sys.exit(uebersicht(jetzt))
