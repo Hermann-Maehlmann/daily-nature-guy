@@ -2181,5 +2181,60 @@
     ],
     "uuid_tiktok": "2114117512673969339",
     "uuid_youtube": "159774153134787601"
+  },
+  {
+    "datum": "2026-12-11",
+    "thema": "Faultier steigt einmal pro Woche zum Kacken ab: Motten legen Eier in den Kot und düngen Algen im Fell, die das Faultier frisst",
+    "titel": "Why Do Sloths Risk Death Just To Poop?",
+    "status": "oeffentlich",
+    "geplant_fuer": "2026-12-11T21:00:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3200855172842435828",
+    "plannerUrl_youtube": null,
+    "quelle": "Pauli et al. 2014, Proc. Royal Society B (Royal Society: sloths-moths mutualism) + University of Wisconsin-Madison News (Faultier steigt ca. 1x pro Woche ab, gefährlichster Teil, Motten legen Eier in den Kot, düngen Algen im Fell, die das Faultier frisst)",
+    "kategorie": "exotisch",
+    "format": "comedy",
+    "look": "3d",
+    "sprachen": {
+      "tiktok": "en"
+    },
+    "tierart": "faultier",
+    "dauer_s": 23.3,
+    "youtube_titel": null,
+    "opener_stil": "sportkommentar",
+    "hook_typ": "why",
+    "stimme": "liam",
+    "viral_bausteine": true,
+    "erstes_bild": "Dreifinger-Faultier groß im Bild am Baumstamm, dreht den Kopf mit weit aufgerissenen Augen zur Kamera, Kamera rast heran, roter Stempel RISKY! ab Bild 1",
+    "erste_sekunde": {
+      "cover": true,
+      "cover_sprung": 6.4,
+      "hell": 92.5,
+      "kontrast": 73.5,
+      "bewegung": 2.44,
+      "still_bilder": 0,
+      "ton_start_s": 0.0,
+      "bestanden": true
+    },
+    "rate_frage": {
+      "frage": "Why does it climb down?",
+      "optionen": [
+        "To farm its fur",
+        "To hide the smell"
+      ],
+      "richtig": 0,
+      "koeder": 1,
+      "aufloesung_beat": 6
+    },
+    "einsatz": {
+      "verlust": "Faultier-Foto für Rudis Tourgruppe",
+      "frist": "Tourbus fährt in 1:59"
+    },
+    "finte": "Rudi hängt ein Töpfchen in den Baum, das Faultier lehnt ab, Stempel STINKY? - alle denken, es geht nach unten, damit der Baum nicht stinkt (B); Auflösung EXPECTED To hide the smell / ACTUALLY To farm its fur.",
+    "rehook_beat": 5,
+    "callback": "Letztes Bild wieder Faultier groß am Stamm wie am Anfang, aber es klettert zufrieden nach oben, Motte sitzt auf seinem Kopf, es kaut, Stempel SNACK TIME",
+    "schauplaetze": [
+      "Regenwald-Baum mit Boden",
+      "Infografik-Studio"
+    ]
   }
 ]

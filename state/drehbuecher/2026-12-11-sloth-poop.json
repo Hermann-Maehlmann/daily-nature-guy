@@ -1,0 +1,30 @@
+{
+ "titel": "Why Do Sloths Risk Death Just To Poop?",
+ "thumbnail": "Worth *dying* for?",
+ "hook_typ": "why",
+ "hook": "WHY RISK DEATH\nTO POOP?",
+ "key": "#ffd84d",
+ "capY": 0.75,
+ "musicVol": 0.2,
+ "fg": false,
+ "opener_stil": "sportkommentar",
+ "erstes_bild": "Dreifinger-Faultier groß im Bild am Baumstamm, dreht den Kopf mit weit aufgerissenen Augen zur Kamera, Kamera rast heran, roter Stempel RISKY! ab Bild 1",
+ "schauplaetze": ["Regenwald-Baum mit Boden", "Infografik-Studio"],
+ "einsatz": {"verlust": "Faultier-Foto für Rudis Tourgruppe", "frist": "Tourbus fährt in 1:59"},
+ "rate_frage": {"frage": "Why does it climb down?", "optionen": ["To farm its fur", "To hide the smell"], "richtig": 0, "koeder": 1, "aufloesung_beat": 6},
+ "finte": "Rudi hängt ein Töpfchen in den Baum, das Faultier lehnt ab, Stempel STINKY? - alle denken, es geht nach unten, damit der Baum nicht stinkt (B); Auflösung EXPECTED To hide the smell / ACTUALLY To farm its fur.",
+ "rehook_beat": 5,
+ "callback": "Letztes Bild wieder Faultier groß am Stamm wie am Anfang, aber es klettert zufrieden nach oben, Motte sitzt auf seinem Kopf, es kaut, Stempel SNACK TIME",
+ "quelle": "Pauli et al. 2014, Proc. Royal Society B (Royal Society: sloths-moths mutualism) + University of Wisconsin-Madison News (Faultier steigt ca. 1x pro Woche ab, gefährlichster Teil, Motten legen Eier in den Kot, düngen Algen im Fell, die das Faultier frisst)",
+ "sceneFile": "2026-12-11-sloth-poop-szenen.js",
+ "beats": [
+  {"say": "Why does a sloth risk *death* just to poop?", "scene": {"shot": "sHook"}, "sfx": "boom"},
+  {"say": "Play-by-play: Rudi hangs a *potty* up the tree!", "scene": {"shot": "sPotty"}, "sfx": "whoosh"},
+  {"say": "\"Saves the trip!\" The sloth: \"*Nope.*\"", "scene": {"shot": "sNope"}, "sfx": "squish"},
+  {"say": "Quick guess: why go down? A or *B?*", "scene": {"shot": "sQuiz"}, "sfx": "soft"},
+  {"say": "Once a week. And jaguars *wait* below.", "scene": {"shot": "sWeek"}, "sfx": "whoosh"},
+  {"say": "So why risk it? Moths lay eggs in its *poop.*", "scene": {"shot": "sMoths"}, "sfx": "boom"},
+  {"say": "A! Scientists think moths feed algae in its fur. *Snack!*", "scene": {"shot": "sReveal"}, "sfx": "squish"},
+  {"say": "Just like your compost. Send this to whoever asks:", "scene": {"shot": "sLoop"}, "sfx": "soft"}
+ ]
+}
