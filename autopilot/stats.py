@@ -56,12 +56,22 @@ def slot(dt):
     return "morgens (<12)" if h < 12 else "mittags (12-17)" if h < 17 else "abends (17-20)" if h < 20 else "spaet (>=20)"
 
 
+def _zeit(s):
+    """geplant_fuer: ISO mit Offset, ohne Offset oder mit ' Europe/Berlin' -> UTC."""
+    from zoneinfo import ZoneInfo
+    s = s.replace(" Europe/Berlin", "").strip()
+    dt = datetime.fromisoformat(s)
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=ZoneInfo("Europe/Berlin"))
+    return dt.astimezone(timezone.utc)
+
+
 def zuordnen_tiktok(rows, videos):
     geplant = []
     for v in videos:
         if v.get("status") != "oeffentlich" or not v.get("geplant_fuer"):
             continue
-        geplant.append((datetime.fromisoformat(v["geplant_fuer"]).astimezone(timezone.utc), v))
+        geplant.append((_zeit(v["geplant_fuer"]), v))
     out = []
     frei = list(geplant)
     for r in sorted(rows, key=lambda r: r[0]):

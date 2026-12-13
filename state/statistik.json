@@ -183,89 +183,94 @@
     }
   },
   "auswertung": {
-    "stand": "2026-12-07T09:03+00:00",
-    "tiktok_median": 642.0,
-    "youtube_median": 1013.0,
+    "stand": "2026-12-13T18:48+00:00",
+    "tiktok_median": 665.0,
+    "youtube_median": 1026.0,
     "youtube_weggewischt_median": 38.9,
     "tiktok_kategorien": [
       {
-        "kategorie": "haustier",
-        "videos": 11,
-        "median": 661.0
+        "kategorie": "exotisch",
+        "videos": 7,
+        "median": 682.0
       },
       {
         "kategorie": "garten",
         "videos": 3,
-        "median": 643.0
-      },
-      {
-        "kategorie": "exotisch",
-        "videos": 4,
-        "median": 636.5
+        "median": 644.0
       },
       {
         "kategorie": "haus-kueche",
-        "videos": 1,
-        "median": 239.0
+        "videos": 2,
+        "median": 459.5
+      },
+      {
+        "kategorie": "haustier",
+        "videos": 5,
+        "median": 284.0
       }
     ],
     "tiktok_formate": [
       {
         "format": "comedy",
-        "videos": 19,
-        "median": 642.0
+        "videos": 17,
+        "median": 665.0
       }
     ],
     "youtube_kategorien": [
       {
         "kategorie": "haus-kueche",
-        "videos": 3,
-        "median": 1043.0
+        "videos": 2,
+        "median": 1073.0
       },
       {
         "kategorie": "haustier",
-        "videos": 27,
-        "median": 1013.0
+        "videos": 13,
+        "median": 1033.0
       },
       {
         "kategorie": "garten",
-        "videos": 11,
-        "median": 947.0
+        "videos": 7,
+        "median": 944.0
       },
       {
         "kategorie": "exotisch",
         "videos": 2,
-        "median": 841.5
+        "median": 843.0
       }
     ],
     "tiktok_top": [
       {
         "titel": "That Crow Remembers Your Face For Years",
-        "views": 720.0,
+        "views": 722.0,
         "kategorie": "exotisch"
       },
       {
-        "titel": "Why Yogurt Drops Are Junk Food For Your Rabbit",
-        "views": 706.0,
-        "kategorie": "haustier"
+        "titel": "Flamingos Are NOT Born Pink",
+        "views": 702.0,
+        "kategorie": "exotisch"
       },
       {
-        "titel": "Why Your Hamster Chews The Cage Bars",
-        "views": 686.0,
-        "kategorie": "haustier"
+        "titel": "Why Do Sloths Risk Death Just To Poop?",
+        "views": 688.0,
+        "kategorie": "exotisch"
       },
       {
         "titel": "The Salt, Not The Snow, Hurts Your Dog",
-        "views": 683.0,
+        "views": 684.0,
         "kategorie": "haustier"
       },
       {
-        "titel": "Why You Should Never Bathe Your Hamster",
-        "views": 681.0,
-        "kategorie": "haustier"
+        "titel": "Zoo Poison Frogs Have Zero Poison",
+        "views": 682.0,
+        "kategorie": "exotisch"
       }
     ],
     "tiktok_flop": [
+      {
+        "titel": "Your Bearded Dragon's Night Lamp Ruins His Sleep",
+        "views": 66.0,
+        "kategorie": "haustier"
+      },
       {
         "titel": "Why Did This Cricket Just Jump Into The Pool?",
         "views": 205.0,
@@ -275,33 +280,28 @@
         "titel": "Your Cat Never Meows At Other Cats",
         "views": 212.0,
         "kategorie": "haustier"
-      },
-      {
-        "titel": "Putting Spiders Outside Often Kills Them",
-        "views": 239.0,
-        "kategorie": "haus-kueche"
       }
     ]
   },
   "lernregeln": [
     {
-      "regel": "Winkel 'Jemand liegt falsch': bei Alltagsthemen macht DU etwas mit deinem Tier/Garten falsch, bei exotischen Themen liegt Rudi falsch und bekommt es erklärt. Hook-Form (Behauptung oder 'Why ...?') nach dem 7-Tage-Test in AUTOPILOT.md. Kategorien nach dem Themen-Mix (max. 2 haustier/Tag, mind. 1 exotisch/Tag, Hermann 24.11.2026).",
-      "beleg": "14 Tage TikTok: haustier 661 (11), garten 643 (3), exotisch 636 (4) fast gleich. Bestes Video KW49 exotisch (Krähe 720). KW47: alle 5 Videos über 2.000 hatten diesen Winkel.",
+      "regel": "TikTok-Deckel ~670 gilt für das ganze Tier-Format, nicht für einzelne Themen: Kategorie, Hook-Form und Caption haben KW50 nichts verschoben. Kein weiteres Feintuning an Tier-Videos; der Kanal wird zu Geschichte umgebaut (Hermann 11.12.2026). Die ersten Geschichtsvideos einzeln auswerten, Muster erst ab 3 Videos.",
+      "beleg": "KW50 TikTok: 9 von 10 Videos zwischen 624 und 702 (Median 669), exotisch 682 vs. garten 644 vs. haustier 625. Seit 20.11. 0 Ausreißer.",
+      "seit": "2026-12-13"
+    },
+    {
+      "regel": "Caption endet mit einer persönlichen Frage, die man aus eigener Erfahrung beantworten kann. 'Send this to someone who ...' höchstens jede zweite Caption.",
+      "beleg": "KW49/50: alle Captions mit persönlicher Frage 624-722; die 3 Share-Bitten 212-284 (aber alle 30.11./1.12.). Likes steigen (Weihnachtsstern 25, Krähe 22), Aufrufe nicht. Hinweis, kein harter Beleg.",
       "seit": "2026-12-07"
     },
     {
-      "regel": "Caption endet mit einer persönlichen Frage, die man aus eigener Erfahrung beantworten kann ('Ever been yelled at by one?', 'Do you wipe paws after walks?'). 'Send this to someone who ...' höchstens jede zweite Caption, nicht Pflicht.",
-      "beleg": "KW49: die 3 Captions mit Share-Bitte 212-281, die 3 besten (Krähe 720, Salz 683, Kompost 643) hatten eine persönliche Frage. Shares 14 Tage nur 0-3 pro Video trotz Bitte. Zeitlich vermischt (Share-Bitten alle 30.11./1.12.), daher noch schwacher Beleg.",
-      "seit": "2026-12-07"
-    },
-    {
-      "regel": "Länge 20-25 s (TikTok und YouTube), Rudis Geschichte direkt nach dem Hook, Rate-Frage bei 5-9 s.",
-      "beleg": "YouTube KW49: Katze 24,8 s -> 44 % gesehen, Spinne 25,3 s -> 36 %; Schildkröte 29,9 s -> 27 %, Wellensittich 30 s -> 23 %. Frühere 33-36-s-Shorts meist 17-35 %.",
-      "seit": "2026-12-07"
+      "regel": "Tier-Shorts 20-25 s. Für Geschichtsvideos (60-100 s) gilt das nicht; dort YouTube-Ø-Sehdauer in Sekunden mit den Tier-Shorts (~10 s) vergleichen.",
+      "beleg": "YouTube KW49/50: Nistkasten 22 s -> 57 %, Katze 25 s -> 44 %, Streusalz 43 %; 30-s-Shorts 23-27 %.",
+      "seit": "2026-12-13"
     },
     {
       "regel": "YouTube: Titel als Suchfrage, höchstens 1 Short pro Tag um 16:00, 21-Uhr-Video nur TikTok.",
-      "beleg": "Shorts ab 20 Uhr: Median 18 Aufrufe (8 Shorts), alle anderen Zeitfenster 1.026-1.173. YouTube-Suche bringt 2.436 Aufrufe in 14 Tagen (Shorts-Feed 48.678).",
+      "beleg": "YouTube-Suche 2.815 Aufrufe in 3 Wochen (Shorts-Feed 55.864). Shorts ab 20 Uhr: Bienenhotel 19 Aufrufe, alle anderen 542-1.637.",
       "seit": "2026-12-01"
     }
   ]
