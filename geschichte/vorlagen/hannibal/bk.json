@@ -1,0 +1,188 @@
+{
+ "titel": "Hannibal (Buch, mit Ende)",
+ "format": "geschichte (TEST v2 detail)",
+ "thumbnail": "37 elephants vs *the Alps*",
+ "hook": "",
+ "voice": "oliver",
+ "speed": 1.0,
+ "key": "#ffd84d",
+ "capY": 0.72,
+ "musicVol": 0.18,
+ "fg": false,
+ "quelle": "Polybius, Histories 3; Livy, Ab Urbe Condita 21-22",
+ "sceneFile": "bk-szenen.js",
+ "beats": [
+  {
+   "say": "In 218 BC, one man marched thirty-seven *elephants* straight into the Alps.",
+   "scene": {
+    "shot": "bk0"
+   },
+   "sfx": "boom",
+   "chunk": 2,
+   "wav": "b0.wav",
+   "gap": 0.02
+  },
+  {
+   "say": "His name was *Hannibal.* Rome ruled the sea, so he took the long way.",
+   "scene": {
+    "shot": "bk1"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "wav": "b1.wav",
+   "gap": 0.02
+  },
+  {
+   "say": "Elephants won't step onto boats. So his men covered huge rafts in dirt, to look like *ground.*",
+   "scene": {
+    "shot": "bk2"
+   },
+   "chunk": 2,
+   "wav": "b2.wav",
+   "gap": 0.02,
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Some panicked, jumped in, and crossed with their trunks up, like *snorkels.*",
+   "scene": {
+    "shot": "bk3"
+   },
+   "sfx": "squish",
+   "chunk": 2,
+   "wav": "b3.wav",
+   "gap": 0.02
+  },
+  {
+   "say": "Then came the Alps. Late autumn. *Snow* already on the passes.",
+   "scene": {
+    "shot": "bk4"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "wav": "b4.wav",
+   "gap": 0.02
+  },
+  {
+   "say": "Mountain tribes rolled *boulders* down onto the column.",
+   "scene": {
+    "shot": "bk5"
+   },
+   "sfx": "boom",
+   "chunk": 2,
+   "wav": "b5.wav",
+   "gap": 0.02
+  },
+  {
+   "say": "Then a landslide blocked the only *path.*",
+   "scene": {
+    "shot": "bk6"
+   },
+   "chunk": 2,
+   "wav": "b6.wav",
+   "gap": 0.02,
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The story goes, he burned fires against the rock, poured sour wine on it, and it *cracked.*",
+   "scene": {
+    "shot": "bk7"
+   },
+   "sfx": "boom",
+   "chunk": 2,
+   "wav": "b7.wav",
+   "gap": 0.02
+  },
+  {
+   "say": "Fifteen days later, he came down into Italy. Almost *half* his army was gone.",
+   "scene": {
+    "shot": "bk8"
+   },
+   "chunk": 2,
+   "wav": "b8.wav",
+   "gap": 0.02,
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Within months, nearly every elephant was dead. Only *one* survived.",
+   "scene": {
+    "shot": "bk9"
+   },
+   "chunk": 2,
+   "wav": "b9.wav",
+   "gap": 0.02,
+   "sfx": "whoosh"
+  },
+  {
+   "say": "But Rome was terrified. In under two years, Hannibal crushed *three* Roman armies.",
+   "scene": {
+    "shot": "bk10"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "wav": "b10.wav",
+   "gap": 0.02
+  },
+  {
+   "say": "At Cannae, around fifty thousand Romans fell in a single *afternoon.*",
+   "scene": {
+    "shot": "bk11"
+   },
+   "sfx": "boom",
+   "chunk": 2,
+   "wav": "b11.wav",
+   "gap": 0.02
+  },
+  {
+   "say": "And yet, he never took *Rome* itself.",
+   "scene": {
+    "shot": "bk12"
+   },
+   "chunk": 2,
+   "wav": "b12.wav",
+   "gap": 0.02,
+   "sfx": "whoosh"
+  },
+  {
+   "say": "For fifteen years he fought on in Italy, until Rome invaded *Africa.*",
+   "scene": {
+    "shot": "bk13"
+   },
+   "chunk": 2,
+   "gap": 0.02,
+   "sfx": "whoosh",
+   "wav": "b13.wav"
+  },
+  {
+   "say": "Called home, he lost to *Scipio* at Zama, in 202 BC. Carthage surrendered.",
+   "scene": {
+    "shot": "bk14"
+   },
+   "chunk": 2,
+   "gap": 0.02,
+   "sfx": "boom",
+   "wav": "b14.wav"
+  },
+  {
+   "say": "Years later, hunted by Rome, he took *poison* rather than be captured.",
+   "scene": {
+    "shot": "bk15"
+   },
+   "chunk": 2,
+   "gap": 0.02,
+   "sfx": "soft",
+   "wav": "b15.wav"
+  },
+  {
+   "say": "And it all began, because",
+   "scene": {
+    "shot": "bk16"
+   },
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "b16.wav",
+   "sfx": "whoosh",
+   "min": 3.4
+  }
+ ],
+ "music": false
+}
