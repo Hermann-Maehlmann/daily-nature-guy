@@ -1,0 +1,100 @@
+{
+ "titel": "How Alexander took an island with no navy (Tyre, 332 BC)",
+ "quelle": "Arrian, Anabasis 2.15-24; Diodorus 17.40-46; Curtius 4.2-4",
+ "atempo": 1.08,
+ "region_bbox": [
+  22,
+  28,
+  40,
+  40
+ ],
+ "beats": [
+  {
+   "say": "An island city. Alexander had *no ships.* Seven months later, it was *his.* How?",
+   "sprich": "An island city. Alexander had no ships. Seven months later, it was his. How?",
+   "boom": [
+    0,
+    12
+   ]
+  },
+  {
+   "say": "332 BC. Alexander the Great marches south along the coast, toward *Egypt.*",
+   "sprich": "Three thirty-two BC. Alexander the Great marches south along the coast, toward Egypt."
+  },
+  {
+   "say": "City after city opens its gates. Except one. *Tyre.*"
+  },
+  {
+   "say": "Tyre sits on an island, about *800 meters* off the coast.",
+   "sprich": "Tyre sits on an island, about eight hundred meters off the coast."
+  },
+  {
+   "say": "According to Arrian, the walls facing the land rise *46 meters* high.",
+   "sprich": "According to Arrian, the walls facing the land rise forty-six meters high."
+  },
+  {
+   "say": "And Tyre has a navy. *Alexander doesn't.*"
+  },
+  {
+   "say": "So he decides to build a *road* through the sea."
+  },
+  {
+   "say": "His men tear down the old city on the mainland, and dump it into the water, *stone by stone.*"
+  },
+  {
+   "say": "Near the island the water gets *deeper*, and arrows rain down from the walls."
+  },
+  {
+   "say": "Alexander builds two siege *towers* at the end of the road."
+  },
+  {
+   "say": "Tyre answers with a *fire ship*, packed with dry wood and pitch. Both towers *burn.*",
+   "boom": [
+    14
+   ]
+  },
+  {
+   "say": "So Alexander changes the plan. He needs a *fleet.*"
+  },
+  {
+   "say": "The Phoenician cities he took send him *80 ships.* The kings of Cyprus send *120* more.",
+   "sprich": "The Phoenician cities he took send him eighty ships. The kings of Cyprus send a hundred and twenty more.",
+   "boom": [
+    6,
+    12
+   ]
+  },
+  {
+   "say": "Now Tyre's own fleet is trapped in its *harbors.*"
+  },
+  {
+   "say": "He mounts battering rams on *ships*, and hits the walls from every side."
+  },
+  {
+   "say": "In the summer of 332 BC, a wall finally *breaks.*",
+   "sprich": "In the summer of three thirty-two BC, a wall finally breaks.",
+   "boom": [
+    9
+   ]
+  },
+  {
+   "say": "Alexander leads the attack himself, while his ships storm *both harbors* at once."
+  },
+  {
+   "say": "After seven months, Tyre falls. *8,000* dead. *30,000* sold into slavery.",
+   "sprich": "After seven months, Tyre falls. Eight thousand dead. Thirty thousand sold into slavery.",
+   "boom": [
+    0
+   ]
+  },
+  {
+   "say": "But the road never went away. Sand piled up against it, *century after century.*"
+  },
+  {
+   "say": "Today, Tyre is no island. It's a *peninsula*, and Alexander's road is buried underneath."
+  },
+  {
+   "say": "And it all began with *one city* that said no."
+  }
+ ]
+}
