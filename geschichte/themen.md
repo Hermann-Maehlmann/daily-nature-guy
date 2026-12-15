@@ -1,24 +1,24 @@
 # Themen-Warteschlange „History Unfolded“
 
-Hermanns Wunsch (11.12.2026): echte, dramatische Geschichten wie Cäsar, Kleopatra, Napoleon, Hannibal. Der Lauf nimmt das **oberste noch nicht gemachte** Thema (`lauf_start.py` zeigt die nächsten 5). Abweichen nur mit gutem Grund (z. B. Jahrestag in den nächsten Tagen, oder Kommentare/Statistik zeigen klar einen Wunsch) und dann in der Zusammenfassung sagen, warum. Neue Ideen unten anhängen. Nur Geschichten mit guter Quellenlage (antike Autoren, seriöse Historiker), keine Legenden als Tatsache.
+Seit 16.12.2026 **Karten-Strategie-Format** (Hermann: „ja so ist gut“): jedes Thema ist ein **Rätsel** „Wie haben sie X geschafft?“ / „Wie konnte X passieren?“ mit klarem Einsatz, 2–4 Zügen und überraschender Nachwirkung. Der Lauf nimmt das **oberste noch nicht gemachte** Thema (`lauf_start.py` zeigt die nächsten 5). Abweichen nur mit gutem Grund (Jahrestag, Kommentare/Statistik zeigen klar einen Wunsch) und dann in der Zusammenfassung sagen, warum. Neue Ideen unten anhängen. Nur Geschichten mit guter Quellenlage; Legenden und umstrittene Zahlen vorsichtig („According to Herodotus…“). Nie das Thema des Vorbilds kopieren (Pompeius gegen die Piraten).
 
-1. **Cleopatra** – vom Teppich zu Caesar bis zur Schlange: Ptolemäerin, Caesar, Antonius, Actium 31 v. Chr., Tod 30 v. Chr. (Plutarch, Antonius; Cassius Dio 42–51)
-2. **Napoleon – Waterloo** – Flucht von Elba, 100 Tage, Waterloo 18.6.1815, St. Helena
-3. **Leonidas – Thermopylae** – 300 Spartaner (plus ~7.000 Griechen), Ephialtes, 480 v. Chr. (Herodot 7)
-4. **Alexander the Great** – Gordischer Knoten, Gaugamela, Indien, Tod mit 32 in Babylon
-5. **Spartacus** – Gladiatorenaufstand 73–71 v. Chr., Vesuv, Crassus, 6.000 Kreuze an der Via Appia (Plutarch, Crassus; Appian)
-6. **Genghis Khan** – vom verstoßenen Jungen Temüjin zum größten Landreich (Geheime Geschichte der Mongolen)
-7. **Joan of Arc** – Bauernmädchen, Orléans 1429, Prozess, Scheiterhaufen 1431, Rehabilitierung 1456
-8. **Attila the Hun** – Geißel Gottes, Katalaunische Felder 451, Rom verschont 452, Tod in der Hochzeitsnacht 453
-9. **The Fall of Constantinople** – 1453, Mehmed II., Schiffe über Land ins Goldene Horn, letzter Kaiser
-10. **Boudica** – Aufstand gegen Rom 60/61 n. Chr., London brennt, Watling Street (Tacitus, Annalen 14)
-11. **Teutoburg Forest** – 9 n. Chr., Arminius, 3 Legionen vernichtet, „Varus, gib mir meine Legionen wieder!“ (Sueton)
-12. **Pompeii** – 24. August/Oktober 79, Plinius der Jüngere als Augenzeuge, Plinius der Ältere stirbt bei der Rettung
-13. **Hastings 1066** – drei Könige in einem Jahr, Stamford Bridge, Pfeil ins Auge (Teppich von Bayeux, vorsichtig)
-14. **Napoleon – Moscow 1812** – 600.000 Mann ziehen los, Moskau brennt, Rückzug im Winter, Beresina
-15. **Franz Ferdinand – Sarajevo 1914** – falsche Abzweigung, Gavrilo Princip, Erster Weltkrieg
-16. **Titanic** – 1912, Eiswarnungen, 37 Sekunden, Rettungsboote, Carpathia
-17. **Lindisfarne 793** – Wikinger überfallen das Kloster, Beginn der Wikingerzeit
-18. **Cortés and Tenochtitlan** – 1519–1521, Moctezuma, Noche Triste, Fall der Stadt (respektvoll, beide Seiten)
-19. **Augustus** – vom 18-jährigen Erben zum ersten Kaiser, Actium, Pax Romana
-20. **Charlemagne** – Krönung Weihnachten 800 in Rom
+1. **Thermopylae** – How did ~7,000 Greeks hold the Persian army for 3 days? Pass, Phokische Mauer, Leonidas, Ephialtes, Bergpfad, 480 v. Chr. (Herodot 7; persische Zahlen umstritten)
+2. **Constantinople 1453** – How did Mehmed II get his ships over a hill? Kette über dem Goldenen Horn, ~70 Schiffe über Land, Theodosianische Mauern, Kerkoporta (Kritobulos, Barbaro)
+3. **Alesia** – How did Caesar besiege a city while being besieged? Zwei Ringe aus Wällen (innen ~15 km, außen ~21 km), Vercingetorix, 52 v. Chr. (Caesar, Bellum Gallicum 7)
+4. **Cannae** – How did a smaller army surround 80,000 Romans? Hannibals Halbmond, Zange, 216 v. Chr. (Polybius 3; Livius 22)
+5. **Syracuse and Archimedes** – How did one man hold off Rome for two years? Kräne/„Klaue“, Katapulte, 214–212 v. Chr. (Polybius 8; Plutarch, Marcellus; Brennspiegel = Legende)
+6. **Teutoburg Forest** – How did 3 Roman legions vanish in 3 days? Arminius, Hinterhalt, Wall bei Kalkriese, 9 n. Chr. (Cassius Dio 56; Sueton)
+7. **Salamis** – How did the Greek fleet beat a much bigger Persian navy? Enge Meerenge, Themistokles' Botschaft, 480 v. Chr. (Herodot 8)
+8. **Masada** – How did Rome reach a fortress on a cliff? Belagerungsrampe, 73/74 n. Chr. (Josephus, Jüdischer Krieg 7; Zahlen vorsichtig)
+9. **Spartacus** – How did 70 gladiators escape a trap on Vesuvius? Leitern aus Weinranken, Aufstand 73–71 v. Chr. (Plutarch, Crassus; Appian)
+10. **Gaugamela** – How did Alexander beat an army twice his size? Schräge Schlachtordnung, Lücke im Zentrum, 331 v. Chr. (Arrian 3)
+11. **Joan of Arc – Orléans** – How did a 17-year-old break a siege in 9 days? 1429, Bastillen, Les Tourelles (Prozessakten)
+12. **Napoleon – Moscow 1812** – How did 600,000 men shrink to a fraction? Marsch, Borodino, Moskau brennt, Beresina (Minard-Karte)
+13. **Napoleon – Waterloo** – How did Napoleon lose in one afternoon? Regen, Hougoumont, Preußen von Osten, 18.6.1815
+14. **Boudica** – How did a small Roman army beat a huge British revolt? London brennt, Watling Street, 60/61 n. Chr. (Tacitus, Annalen 14; Zahlen umstritten)
+15. **Hastings 1066** – How did William win England in one day? Stamford Bridge, Gewaltmarsch, Schildwall (Teppich von Bayeux, vorsichtig)
+16. **Genghis Khan – Khwarazm** – How did the Mongols take an empire of walled cities? 1219–1221, Belagerungsingenieure, Otrar
+17. **Cortés and Tenochtitlan** – How did a few hundred Spaniards topple the Aztec capital? Verbündete (Tlaxcala), Pocken, Brigantinen auf dem See, 1521 (respektvoll, beide Seiten)
+18. **Pompeii** – How did a whole city disappear in one day? 79 n. Chr., Plinius der Jüngere als Augenzeuge
+19. **Titanic** – How did the „unsinkable“ ship sink in 2 hours 40 minutes? Eiswarnungen, Schotten, Rettungsboote, Carpathia
+20. **Franz Ferdinand – Sarajevo 1914** – How did one wrong turn start a world war? Gavrilo Princip
