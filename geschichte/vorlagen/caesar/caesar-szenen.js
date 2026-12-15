@@ -375,6 +375,16 @@ window.HMAP={"land":[[[19.08,57.84],[18.81,57.71],[18.79,57.48],[18.91,57.4],[18
     frameOn([caesar, casca, brutus, cassius], { az: lerp(1.0, .85, k), el: .25, fill: lerp(.95, 1.1, k), dy: .2, t }); shake(t, lt < .5 ? .05 : .025); draw();
     flash(Math.max(0, .45 - (lt % .9) * .9) * (lt > .2 ? 1 : 0), "#b01010"); if (lt < 1.2) nameTag(casca, "CASCA", (lt - .1) / .2); });
 
+  // COLD OPEN (Hermann 15.12.: in Sekunde 1 muss schon etwas passieren, sonst wirkt es wie Werbung)
+  KZ.shot("cIntro", (lt, d, t) => { setWorld("curia"); hideAll2(); const k = sm(clamp(lt / d, 0, 1));
+    const AZ = lerp(.15, -.05, k); place(caesar, .15, -1, AZ - PI / 2); poseMan(caesar, t, { arms: [1.4, 1.6], brow: 1, look: K3.camera.position });
+    const ring = [casca, brutus, cassius, cimber, sen[0], sen[3]], SB = [[.95, .3], [-.95, .3], [.62, .95], [-.62, .95], [.25, 1.35], [-.3, 1.4]];
+    ring.forEach((P, i) => { const [sd, bk] = SB[i]; place(P, .15 + Math.cos(AZ) * sd - Math.sin(AZ) * bk, -1 - Math.sin(AZ) * sd - Math.cos(AZ) * bk, 0); P.root.lookAt(caesar.root.position); P.root.rotation.y -= PI / 2; poseMan(P, t + i, { brow: -1, look: headW(caesar) });
+      if (P.dagger) { P.dagger.visible = true; const hit = clamp((lt - .25 - i * .07) / .18, 0, 1); P.arms[1].rotation.set(.1, 0, lerp(2.95, 1.6, hit) + (hit >= 1 ? Math.max(0, Math.sin(t * 9 + i)) * .9 : 0)); } });
+    const crash = sm(clamp(lt / .5, 0, 1));
+    frameOn([caesar, casca, brutus], { az: AZ, el: lerp(.02, .15, crash), fill: lerp(1.75, 1.4, crash), dy: .35, t }); shake(t, lt > .3 && lt < .8 ? .06 : .02); draw();
+    flash(lt < .35 ? .25 : Math.max(0, .75 - (lt - .35) * 1.4) + Math.max(0, .35 - ((lt - .35) % .8) * .8), "#b01010");
+    stamp("23 STAB WOUNDS", W * .45, H * .2, (lt + .2) / .25, "#5e140e", -.05); });
   // 13 23 Wunden: Caesar wankt, Kamera von oben
   KZ.shot("cWounds", (lt, d, t) => { setWorld("curia"); hideAll2(); const k = sm(lt / d);
     place(caesar, .15, -1, 0); poseMan(caesar, t, { arms: [.5, .8], brow: .9, nod: .2 + k * .2, look: V(0, 4, -1) }); caesar.body.rotation.z = -.15 - k * .1;
@@ -426,20 +436,20 @@ window.HMAP={"land":[[[19.08,57.84],[18.81,57.71],[18.79,57.48],[18.91,57.4],[18
   function bookCam(z, cx, cy) { g.setTransform(1, 0, 0, 1, 0, 0); g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-cx, -cy); }
   let counter = null;
   // ================= Buch-Ablauf (Vorlage Hannibal v3): Buch öffnen -> reinzoomen -> Vollbild -> rauszoomen -> zu = Loop =================
-  const SHOTS = ["cHook", "cCaesar", "cMap", "cDictator", "cKing", "cPlan", "cWarn", "cDream", "cGoing", "cJoke", "cGone", "cSignal", "cStrike", "cWounds", "cYouToo", "cPompey", "cFree", "cOctavian", "cEnd", "cLoop"];
-  const PG = SHOTS.map((s, i) => ({ s, open: i === 0, close: i === SHOTS.length - 1 }));
+  const SHOTS = ["cIntro", "cHook", "cCaesar", "cMap", "cDictator", "cKing", "cPlan", "cWarn", "cDream", "cGoing", "cJoke", "cGone", "cSignal", "cStrike", "cWounds", "cYouToo", "cPompey", "cFree", "cOctavian", "cEnd", "cLoop"];
+  const PG = SHOTS.map((s, i) => ({ s, open: i === 1, close: i === SHOTS.length - 1 }));
   const cnt = (n, lt, t0, dur) => Math.round(sm(clamp((lt - t0) / dur, 0, 1)) * n);
   const EXTRA = {
-    0: (lt) => { stamp("MARCH 15, 44 BC", W * .43, H * .16, (lt - 4.0) / .3, "#5e140e", -.04); if (lt > 4.6) counter(cnt(60, lt, 4.8, 1.4) + (lt > 6.2 ? "+" : ""), ["CONSPIRATORS"], (lt - 4.6) / .3); },
-    2: (lt) => counter("49 BC", ["CROSSING", "THE RUBICON"], (lt - 1.0) / .3),
-    3: (lt) => counter("44 BC", ["FEBRUARY"], (lt - 1.0) / .3),
-    4: (lt) => { if (lt > 3.6) counter("509 BC", ["ROME'S LAST KING", "DRIVEN OUT"], (lt - 3.9) / .3); },
-    5: (lt) => { if (lt > 4.4) counter("48 BC", ["CAESAR PARDONS", "BRUTUS"], (lt - 4.6) / .3); },
-    6: (lt) => counter("15", ["IDES OF MARCH", "= MARCH 15"], (lt - 2.0) / .3),
-    13: (lt) => { counter(String(cnt(23, lt, .1, 1.0)), ["STAB WOUNDS"], (lt) / .2); if (lt > 1.9) counter("1", ["FATAL", "(HIS DOCTOR)"], (lt - 1.9) / .3, null, true, true); },
-    16: (lt) => { if (lt > 3.0) counter("3", ["YEARS LATER:", "MOST KILLERS DEAD"], (lt - 3.2) / .3); },
-    17: (lt) => counter("27 BC", ["FIRST EMPEROR", "AUGUSTUS"], (lt - 1.6) / .3),
-    18: (lt) => counter(String(cnt(482, lt, .6, 1.6)), ["YEARS OF REPUBLIC", "509 – 27 BC"], (lt - .5) / .3) };
+    1: (lt) => { stamp("MARCH 15, 44 BC", W * .43, H * .16, (lt - 4.0) / .3, "#5e140e", -.04); if (lt > 4.6) counter(cnt(60, lt, 4.8, 1.4) + (lt > 6.2 ? "+" : ""), ["CONSPIRATORS"], (lt - 4.6) / .3); },
+    3: (lt) => counter("49 BC", ["CROSSING", "THE RUBICON"], (lt - 1.0) / .3),
+    4: (lt) => counter("44 BC", ["FEBRUARY"], (lt - 1.0) / .3),
+    5: (lt) => { if (lt > 3.6) counter("509 BC", ["ROME'S LAST KING", "DRIVEN OUT"], (lt - 3.9) / .3); },
+    6: (lt) => { if (lt > 4.4) counter("48 BC", ["CAESAR PARDONS", "BRUTUS"], (lt - 4.6) / .3); },
+    7: (lt) => counter("15", ["IDES OF MARCH", "= MARCH 15"], (lt - 2.0) / .3),
+    14: (lt) => { counter(String(cnt(23, lt, .1, 1.0)), ["STAB WOUNDS"], (lt) / .2); if (lt > 1.9) counter("1", ["FATAL", "(HIS DOCTOR)"], (lt - 1.9) / .3, null, true, true); },
+    17: (lt) => { if (lt > 3.0) counter("3", ["YEARS LATER:", "MOST KILLERS DEAD"], (lt - 3.2) / .3); },
+    18: (lt) => counter("27 BC", ["FIRST EMPEROR", "AUGUSTUS"], (lt - 1.6) / .3),
+    19: (lt) => counter(String(cnt(482, lt, .6, 1.6)), ["YEARS OF REPUBLIC", "509 – 27 BC"], (lt - .5) / .3) };
 
   const CW = BK.x1 - BK.x0, CH = BK.y1 - BK.y0 + 28, ZF = W / WIN.w, WC = [WIN.x + WIN.w / 2, WIN.y + WIN.h / 2], BC = [(BK.x0 + BK.x1) / 2 + 60, (BK.y0 + BK.y1) / 2 + 10];
   let cvF = null, cvI = null;
@@ -479,7 +489,7 @@ window.HMAP={"land":[[[19.08,57.84],[18.81,57.71],[18.79,57.48],[18.91,57.4],[18
     const fs = big.length > 5 ? 58 : big.length > 3 ? 74 : 112; serif(big, x, y - 12, fs, col || "#5e140e", a, big.length < 6); small.forEach((s, i) => serif(s, x, y + 62 + i * 32, s.length > 18 ? 19 : 24, "#1a110e", a, false)); };
   function bookFrame3(i, lt, d, t) { off(); const p = PG[i]; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1;
     let s = 1, cov = 0, z0 = 1, book = false;
-    if (p.open) { if (lt < 3.7) { book = true; cov = 1 - sm(clamp((lt - 1.0) / 1.2, 0, 1)); z0 = lerp(.82, 1, sm(clamp(lt / 2.2, 0, 1))); s = sm(clamp((lt - 2.4) / 1.3, 0, 1)); } }
+    if (p.open) { if (lt < 2.1) { book = true; cov = 1 - sm(clamp((lt - .15) / .8, 0, 1)); z0 = lerp(.9, 1, sm(clamp(lt / 1.0, 0, 1))); s = sm(clamp((lt - .95) / 1.1, 0, 1)); } }
     if (p.close) { const zo = sm(clamp(lt / 1.2, 0, 1)), cl = sm(clamp((lt - (d - 1.6)) / 1.2, 0, 1)); if (zo > 0) { book = true; s = 1 - zo; cov = cl; z0 = lerp(1, .82, cl); } }
     if (!book || cov < 1) sceneFull(i, lt, d, t);
     if (book) { if (cov < 1) snap(offA); g.setTransform(1, 0, 0, 1, 0, 0); bookView(s, z0, t, cov); }

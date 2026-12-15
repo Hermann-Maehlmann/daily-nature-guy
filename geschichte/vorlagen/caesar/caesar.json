@@ -1,5 +1,5 @@
 {
- "titel": "Julius Caesar (Buch v3)",
+ "titel": "Julius Caesar (Buch v3 + Cold Open, Vorlage 15.12.)",
  "format": "geschichte",
  "voice": "oliver",
  "speed": 1.0,
@@ -11,203 +11,193 @@
  "sceneFile": "caesar-szenen.js",
  "beats": [
   {
-   "say": "March 15th, 44 BC. More than sixty men walked into the Senate, with *daggers* hidden under their togas.",
+   "say": "*Twenty-three* stab wounds. In the middle of the *Senate.* How did it come to *this?*",
+   "sprich": "Twenty-three stab wounds. In the middle of the Senate. How did it come to this?",
    "scene": {
     "shot": "bk0"
    },
    "sfx": "boom",
    "chunk": 2,
-   "wav": "b0.wav",
+   "gap": 0.02
+  },
+  {
+   "say": "March 15th, 44 BC. More than sixty men walked into the Senate, with *daggers* hidden under their togas.",
+   "scene": {
+    "shot": "bk1"
+   },
+   "sfx": "boom",
+   "chunk": 2,
    "gap": 0.02
   },
   {
    "say": "Their target was *Julius Caesar,* the most powerful man in Rome.",
    "scene": {
-    "shot": "bk1"
+    "shot": "bk2"
    },
    "sfx": "whoosh",
    "chunk": 2,
-   "wav": "b1.wav",
    "gap": 0.02
   },
   {
    "say": "Five years earlier, he had crossed the *Rubicon* with his army, and started a civil war.",
    "scene": {
-    "shot": "bk2"
+    "shot": "bk3"
    },
    "sfx": "whoosh",
    "chunk": 2,
-   "wav": "b2.wav",
    "gap": 0.02
   },
   {
    "say": "He won. And in February 44 BC, he was named dictator for *life.*",
    "scene": {
-    "shot": "bk3"
+    "shot": "bk4"
    },
    "sfx": "boom",
    "chunk": 2,
-   "wav": "b3.wav",
    "gap": 0.02
   },
   {
    "say": "To many senators, that sounded like a *king.* And Rome had sworn never to have a king again.",
    "scene": {
-    "shot": "bk4"
+    "shot": "bk5"
    },
    "sfx": "whoosh",
    "chunk": 2,
-   "wav": "b4.wav",
    "gap": 0.02
   },
   {
    "say": "So they made a plan. Their leaders were Cassius, and *Brutus,* a man Caesar had pardoned, and trusted.",
    "scene": {
-    "shot": "bk5"
+    "shot": "bk6"
    },
    "sfx": "whoosh",
    "chunk": 2,
-   "wav": "b5.wav",
    "gap": 0.02
   },
   {
    "say": "A seer had warned Caesar to beware the *Ides of March.*",
    "scene": {
-    "shot": "bk6"
+    "shot": "bk7"
    },
    "sfx": "whoosh",
    "chunk": 2,
-   "wav": "b6.wav",
    "gap": 0.02
   },
   {
    "say": "The night before, his wife Calpurnia dreamed she held his *bloody* body. She begged him to stay home.",
    "scene": {
-    "shot": "bk7"
+    "shot": "bk8"
    },
    "sfx": "soft",
    "chunk": 2,
-   "wav": "b7.wav",
    "gap": 0.02
   },
   {
    "say": "He almost did. But one of the plotters came to his house, and talked him into *going.*",
    "scene": {
-    "shot": "bk8"
+    "shot": "bk9"
    },
    "sfx": "whoosh",
    "chunk": 2,
-   "wav": "b8.wav",
    "gap": 0.02
   },
   {
    "say": "On the way, he passed the seer and joked: \"The Ides of March have *come.*\"",
    "scene": {
-    "shot": "bk9"
+    "shot": "bk10"
    },
    "sfx": "whoosh",
    "chunk": 2,
-   "wav": "b9.wav",
    "gap": 0.02
   },
   {
    "say": "The seer answered: \"Yes. But they have not *gone.*\"",
    "scene": {
-    "shot": "bk10"
+    "shot": "bk11"
    },
    "sfx": "boom",
    "chunk": 2,
-   "wav": "b10.wav",
    "gap": 0.02
   },
   {
    "say": "Inside, the plotters crowded around him. One grabbed his toga. That was the *signal.*",
    "scene": {
-    "shot": "bk11"
+    "shot": "bk12"
    },
    "sfx": "whoosh",
    "chunk": 2,
-   "wav": "b11.wav",
    "gap": 0.02
   },
   {
    "say": "Casca struck first. Then they *all* did.",
    "scene": {
-    "shot": "bk12"
+    "shot": "bk13"
    },
    "sfx": "boom",
    "chunk": 2,
-   "wav": "b12.wav",
    "gap": 0.02
   },
   {
    "say": "*Twenty-three* wounds. His doctor later said only one of them was deadly.",
    "scene": {
-    "shot": "bk13"
+    "shot": "bk14"
    },
    "sfx": "boom",
    "chunk": 2,
-   "wav": "b13.wav",
    "gap": 0.02
   },
   {
    "say": "Some say, when he saw Brutus, he whispered: \"You too, my *child?*\" Shakespeare made it: \"Et tu, *Brute?*\"",
    "scene": {
-    "shot": "bk14"
+    "shot": "bk15"
    },
    "sfx": "whoosh",
    "chunk": 2,
-   "wav": "b14.wav",
    "gap": 0.02
   },
   {
    "say": "He covered his face with his toga, and fell at the feet of a statue of *Pompey,* the rival he had defeated.",
    "scene": {
-    "shot": "bk15"
+    "shot": "bk16"
    },
    "sfx": "soft",
    "chunk": 2,
-   "wav": "b15.wav",
    "gap": 0.02
   },
   {
    "say": "The killers ran out, shouting that Rome was *free.* Within three years, almost all of them were dead.",
    "scene": {
-    "shot": "bk16"
+    "shot": "bk17"
    },
    "sfx": "whoosh",
    "chunk": 2,
-   "wav": "b16.wav",
    "gap": 0.02
   },
   {
    "say": "And Caesar's adopted son, Octavian, became Rome's first *emperor.*",
    "scene": {
-    "shot": "bk17"
+    "shot": "bk18"
    },
    "sfx": "boom",
    "chunk": 2,
-   "wav": "b17.wav",
    "gap": 0.02
   },
   {
    "say": "They killed one man to save the Republic. Instead, they *ended* it.",
    "scene": {
-    "shot": "bk18"
+    "shot": "bk19"
    },
    "sfx": "soft",
    "chunk": 2,
-   "wav": "b18.wav",
    "gap": 0.02
   },
   {
    "say": "And it all began, on",
    "scene": {
-    "shot": "bk19"
+    "shot": "bk20"
    },
    "sfx": "whoosh",
    "chunk": 2,
-   "wav": "b19.wav",
    "gap": 0.02,
    "min": 3.4
   }
