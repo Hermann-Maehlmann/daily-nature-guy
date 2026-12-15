@@ -133,7 +133,7 @@ const HF = "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/m
     for (const f of fr) if (!ff.stdin.write(Buffer.from(f, "base64"))) await new Promise((r) => ff.stdin.once("drain", r));
   }
   ff.stdin.end(); await done; await browser.close();
-  const vk = Math.max(1500, Math.min(8000, Math.floor(10.4e6 * 8 / (info.total + .5) / 1000) - 170));
+  const vk = Math.max(1500, Math.min(8000, Math.floor((+process.env.ZIEL_MB || 10.4) * 1e6 * 8 / (info.total + .5) / 1000) - 170)); // Geschichte: ZIEL_MB=24
   const enc = ["-c:v", "libx264", "-preset", "slow", "-b:v", vk + "k", "-maxrate", Math.round(vk * 1.6) + "k", "-bufsize", 2 * vk + "k", "-pix_fmt", "yuv420p", "-passlogfile", path.join(tmp, "p")];
   cp.execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", master, ...enc, "-pass", "1", "-an", "-f", "null", "-"]);
   cp.execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", master, ...enc, "-pass", "2", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", outFile]);
