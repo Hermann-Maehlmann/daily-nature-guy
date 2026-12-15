@@ -1,0 +1,239 @@
+{
+ "titel": "Cleopatra: The Last Queen of Egypt",
+ "format": "geschichte",
+ "voice": "oliver",
+ "speed": 1.0,
+ "key": "#ffd84d",
+ "capY": 0.72,
+ "musicVol": 0.18,
+ "fg": false,
+ "quelle": "Plutarch, Caesar 49 & Antony 25-86; Cassius Dio 42, 50-51",
+ "sceneFile": "cleopatra-szenen.js",
+ "music": false,
+ "thumbnail": "cold open",
+ "beats": [
+  {
+   "say": "A *queen.* A basket of figs. And a *snake.* How did it come to *this?*",
+   "scene": {
+    "shot": "bk0"
+   },
+   "sfx": "boom",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b0.wav"
+  },
+  {
+   "say": "Alexandria, 48 BC. *Cleopatra* was twenty-one, and her own brother had driven her off the *throne.*",
+   "scene": {
+    "shot": "bk1"
+   },
+   "sfx": "boom",
+   "chunk": 2,
+   "gap": 0.02,
+   "sprich": "Alexandria, forty-eight B.C. Cleopatra was twenty-one, and her own brother had driven her off the throne.",
+   "wav": "cleopatra-b1.wav"
+  },
+  {
+   "say": "His army held the city, and guarded every *palace* gate.",
+   "scene": {
+    "shot": "bk2"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b2.wav"
+  },
+  {
+   "say": "Then *Julius Caesar* sailed into Alexandria, the most powerful man in Rome.",
+   "scene": {
+    "shot": "bk3"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b3.wav"
+  },
+  {
+   "say": "Cleopatra had to reach him *alive.* So, according to Plutarch, she had herself smuggled in, rolled up inside a *bedsack.*",
+   "scene": {
+    "shot": "bk4"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b4.wav"
+  },
+  {
+   "say": "Her servant *Apollodorus* carried her past the guards, straight to Caesar.",
+   "scene": {
+    "shot": "bk5"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b5.wav"
+  },
+  {
+   "say": "Caesar was *captivated.* He crushed her brother's army, and the boy king drowned in the *Nile.*",
+   "scene": {
+    "shot": "bk6"
+   },
+   "sfx": "boom",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b6.wav"
+  },
+  {
+   "say": "A year later, she gave birth to a son, *Caesarion.*",
+   "scene": {
+    "shot": "bk7"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b7.wav"
+  },
+  {
+   "say": "Then, on the Ides of March, Caesar was *murdered.* Cleopatra had lost her protector.",
+   "scene": {
+    "shot": "bk8"
+   },
+   "sfx": "boom",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b8.wav"
+  },
+  {
+   "say": "Rome's new strongman was *Mark Antony.* He summoned her to *Tarsus.*",
+   "scene": {
+    "shot": "bk9"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b9.wav"
+  },
+  {
+   "say": "She came on a barge with a *golden* stern, purple sails and silver oars, dressed as the goddess *Venus.*",
+   "scene": {
+    "shot": "bk10"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b10.wav"
+  },
+  {
+   "say": "Antony fell for her. Together they ruled the East, and had *three* children.",
+   "scene": {
+    "shot": "bk11"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b11.wav"
+  },
+  {
+   "say": "But Caesar's heir, *Octavian,* turned Rome against her. He declared war, not on Antony, but on *Cleopatra.*",
+   "scene": {
+    "shot": "bk12"
+   },
+   "sfx": "boom",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b12.wav"
+  },
+  {
+   "say": "September 2nd, 31 BC. Near *Actium,* hundreds of warships met at sea.",
+   "scene": {
+    "shot": "bk13"
+   },
+   "sfx": "boom",
+   "chunk": 2,
+   "gap": 0.02,
+   "sprich": "September second, thirty-one B.C. Near Actium, hundreds of warships met at sea.",
+   "wav": "cleopatra-b13.wav"
+  },
+  {
+   "say": "In the middle of the battle, Cleopatra's *sixty* ships broke through and fled. Antony *abandoned* his fleet, and followed her.",
+   "scene": {
+    "shot": "bk14"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b14.wav"
+  },
+  {
+   "say": "A year later, Octavian reached Alexandria. Antony heard she was *dead,* and fell on his own *sword.*",
+   "scene": {
+    "shot": "bk15"
+   },
+   "sfx": "boom",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b15.wav"
+  },
+  {
+   "say": "But she was alive. He was carried to her, and died in her *arms.*",
+   "scene": {
+    "shot": "bk16"
+   },
+   "sfx": "soft",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b16.wav"
+  },
+  {
+   "say": "Octavian wanted her alive, to parade her through Rome in his *triumph.*",
+   "scene": {
+    "shot": "bk17"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b17.wav"
+  },
+  {
+   "say": "Then a basket of *figs* was smuggled in. Some say a *cobra* was hidden inside. No one knows for sure.",
+   "scene": {
+    "shot": "bk18"
+   },
+   "sfx": "whoosh",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b18.wav"
+  },
+  {
+   "say": "Her maid was asked, *\"Was this well done?\"* She said, \"Extremely well, as befits the descendant of so many *kings.*\"",
+   "scene": {
+    "shot": "bk19"
+   },
+   "sfx": "soft",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b19.wav"
+  },
+  {
+   "say": "Cleopatra was thirty-nine. Her son Caesarion was hunted down. Egypt became a *Roman* province.",
+   "scene": {
+    "shot": "bk20"
+   },
+   "sfx": "boom",
+   "chunk": 2,
+   "gap": 0.02,
+   "wav": "cleopatra-b20.wav"
+  },
+  {
+   "say": "After three hundred years, her dynasty was gone. She was the *last* queen of Egypt.",
+   "scene": {
+    "shot": "bk21"
+   },
+   "sfx": "soft",
+   "chunk": 2,
+   "gap": 0.02,
+   "min": 3.4,
+   "wav": "cleopatra-b21.wav"
+  }
+ ]
+}

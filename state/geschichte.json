@@ -1,4 +1,45 @@
 [
- {"datum": "2026-12-12", "thema": "Hannibal", "titel": "Hannibal: 37 elephants vs the Alps", "status": "oeffentlich", "geplant_fuer": "2026-12-13T16:00:00", "dauer_s": 73, "look": "buch-v3", "stimme": "oliver", "quelle": "Polybius, Histories 3; Livy 21-22", "szenen": "geschichte/vorlagen/hannibal/bk-szenen.js"},
- {"datum": "2026-12-13", "thema": "Julius Caesar", "titel": "Julius Caesar: The Ides of March", "status": "oeffentlich", "geplant_fuer": "2026-12-14T18:00:00", "dauer_s": 100, "look": "buch-v3", "stimme": "oliver", "quelle": "Suetonius, Divus Iulius 76-89; Plutarch, Caesar 63-66", "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4385782929770563952", "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5367750661004806202", "szenen": "geschichte/vorlagen/caesar/caesar-szenen.js"}
+ {
+  "datum": "2026-12-12",
+  "thema": "Hannibal",
+  "titel": "Hannibal: 37 elephants vs the Alps",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-13T16:00:00",
+  "dauer_s": 73,
+  "look": "buch-v3",
+  "stimme": "oliver",
+  "quelle": "Polybius, Histories 3; Livy 21-22",
+  "szenen": "geschichte/vorlagen/hannibal/bk-szenen.js"
+ },
+ {
+  "datum": "2026-12-13",
+  "thema": "Julius Caesar",
+  "titel": "Julius Caesar: The Ides of March",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-14T18:00:00",
+  "dauer_s": 100,
+  "look": "buch-v3",
+  "stimme": "oliver",
+  "quelle": "Suetonius, Divus Iulius 76-89; Plutarch, Caesar 63-66",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4385782929770563952",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5367750661004806202",
+  "szenen": "geschichte/vorlagen/caesar/caesar-szenen.js"
+ },
+ {
+  "datum": "2026-12-15",
+  "thema": "Cleopatra",
+  "titel": "Cleopatra: The Last Queen of Egypt",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-15T18:00:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2223860735325851022",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7182276594141345088",
+  "youtube_titel": "How Cleopatra Really Died #shorts",
+  "quelle": "Plutarch, Caesar 49 & Antony 25-86; Cassius Dio 42, 50-51",
+  "dauer_s": 113,
+  "look": "buch-v3",
+  "stimme": "oliver",
+  "musik": "neu (geschichte/musik/cleopatra.mp3)",
+  "credits": 1402,
+  "szenen": "state/geschichte/2026-12-15-cleopatra/cleopatra-szenen.js"
+ }
 ]
