@@ -1,0 +1,101 @@
+{
+ "titel": "How 7,000 Greeks held the Persian army for 3 days (Thermopylae, 480 BC)",
+ "quelle": "Herodotus, Histories 7.175-7.238 and 8.24-25; Britannica 'Battle of Thermopylae'; Kraft et al. 1987 (coastline)",
+ "atempo": 1.08,
+ "region_bbox": [
+  19,
+  35.5,
+  30,
+  41.5
+ ],
+ "beats": [
+  {
+   "say": "A giant Persian army. *7,000* Greeks. Three days later, they still hold the road. *How?*",
+   "sprich": "A giant Persian army. Seven thousand Greeks. Three days later, they still hold the road. How?",
+   "boom": [
+    0,
+    14
+   ]
+  },
+  {
+   "say": "480 BC. King *Xerxes* of Persia crosses into Europe to conquer Greece.",
+   "sprich": "Four eighty BC. King Xerxes of Persia crosses into Europe to conquer Greece."
+  },
+  {
+   "say": "Herodotus claims *2.6 million* soldiers. Historians today say maybe 100,000 to 300,000.",
+   "sprich": "Herodotus claims two point six million soldiers. Historians today say maybe a hundred thousand to three hundred thousand.",
+   "boom": [
+    2
+   ]
+  },
+  {
+   "say": "Either way, the Greeks are outnumbered at least *ten to one.*"
+  },
+  {
+   "say": "King *Leonidas* of Sparta marches north with 300 Spartans and a few thousand allies.",
+   "sprich": "King Leonidas of Sparta marches north with three hundred Spartans and a few thousand allies."
+  },
+  {
+   "say": "First move: pick the battlefield. *Thermopylae*, the Hot Gates."
+  },
+  {
+   "say": "Cliffs on one side, the sea on the other. Herodotus says the road was barely *15 meters* wide.",
+   "sprich": "Cliffs on one side, the sea on the other. Herodotus says the road was barely fifteen meters wide.",
+   "boom": [
+    15
+   ]
+  },
+  {
+   "say": "In here, numbers don't matter. Only the *front row* can fight."
+  },
+  {
+   "say": "Second move: they rebuild an old *wall* right across the pass."
+  },
+  {
+   "say": "Third move: the *phalanx.* Bronze shields, longer spears, and fresh men rotating to the front."
+  },
+  {
+   "say": "Herodotus says the Spartans even *faked* a retreat, then turned and cut down their chasers."
+  },
+  {
+   "say": "Xerxes sends his elite guard, the *Immortals.* They fail too."
+  },
+  {
+   "say": "Herodotus writes that Xerxes leapt from his throne *three times*, afraid for his army.",
+   "boom": [
+    8
+   ]
+  },
+  {
+   "say": "Then a local Greek, *Ephialtes*, shows the Persians a secret mountain path."
+  },
+  {
+   "say": "The Immortals march all night. By dawn, the Greeks are *surrounded.*",
+   "boom": [
+    10
+   ]
+  },
+  {
+   "say": "Leonidas sends most of the army away. He stays with *300 Spartans*, 700 Thespians and 400 Thebans.",
+   "sprich": "Leonidas sends most of the army away. He stays with three hundred Spartans, seven hundred Thespians and four hundred Thebans."
+  },
+  {
+   "say": "Leonidas falls. His men fight on with swords, then with *bare hands.*"
+  },
+  {
+   "say": "The pass is lost. Weeks later, Persia *burns Athens.*",
+   "boom": [
+    7
+   ]
+  },
+  {
+   "say": "But the Greeks bought time. At *Salamis* and Plataea, they crush the invasion."
+  },
+  {
+   "say": "And the pass? River mud pushed the sea back *kilometers.* Today, the Hot Gates are a wide *plain.*"
+  },
+  {
+   "say": "Only a stone remembers them: *Go tell the Spartans*, here we lie."
+  }
+ ]
+}

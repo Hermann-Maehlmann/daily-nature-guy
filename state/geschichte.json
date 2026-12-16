@@ -41,5 +41,22 @@
   "musik": "neu (geschichte/musik/cleopatra.mp3)",
   "credits": 1402,
   "szenen": "state/geschichte/2026-12-15-cleopatra/cleopatra-szenen.js"
+ },
+ {
+  "datum": "2026-12-16",
+  "thema": "Thermopylae",
+  "titel": "How 7,000 Greeks held off Persia for 3 days",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-16T18:00 Europe/Berlin",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4692316853615936679",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7933484569526124376",
+  "youtube_titel": "How 7,000 Greeks Held Off Persia at Thermopylae #shorts",
+  "quelle": "Herodotus 7.175-238, 8.24-25; Britannica; Kraft et al. 1987",
+  "dauer_s": 109.3,
+  "look": "karte-v1",
+  "stimme": "oliver",
+  "musik": "neu (geschichte/musik/thermopylae.mp3)",
+  "credits": 1676,
+  "szenen": "state/geschichte/2026-12-16-thermopylae/"
  }
 ]
