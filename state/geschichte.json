@@ -75,5 +75,23 @@
   "musik": "neu (geschichte/musik/constantinople.mp3)",
   "credits": 1829,
   "szenen": "state/geschichte/2026-12-17-constantinople/"
+ },
+ {
+  "datum": "2026-12-17",
+  "thema": "Alexander – Tyre",
+  "titel": "How Alexander took an island with no navy",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-18T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=8932997070925024484",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-8959407792161011057",
+  "youtube_titel": "How Alexander Took an Island With No Navy #shorts",
+  "quelle": "Arrian, Anabasis 2.15-24; Diodorus 17.40-46; Curtius 4.2-4",
+  "dauer_s": 97,
+  "look": "karte-v1",
+  "stimme": "oliver",
+  "musik": "hannibal.mp3",
+  "credits": 743,
+  "szenen": "geschichte/karten/vorlagen/tyrus/scene.js",
+  "notiz": "Testclip aus Thread, von Hermann freigegeben; Autopilot baut am 18.12. nicht (18:00 belegt)"
  }
 ]
