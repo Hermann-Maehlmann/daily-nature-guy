@@ -58,5 +58,22 @@
   "musik": "neu (geschichte/musik/thermopylae.mp3)",
   "credits": 1676,
   "szenen": "state/geschichte/2026-12-16-thermopylae/"
+ },
+ {
+  "datum": "2026-12-17",
+  "thema": "Constantinople 1453",
+  "titel": "How Mehmed II sailed 70 ships over a hill (Constantinople, 1453)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-17T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-9136107477818717971",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1390842209880657325",
+  "youtube_titel": "How Mehmed II Moved 70 Ships Over a Hill #shorts",
+  "quelle": "Kritobulos 1.42-43; Barbaro; Doukas 38-39; Britannica",
+  "dauer_s": 113.7,
+  "look": "karte-v1",
+  "stimme": "oliver",
+  "musik": "neu (geschichte/musik/constantinople.mp3)",
+  "credits": 1829,
+  "szenen": "state/geschichte/2026-12-17-constantinople/"
  }
 ]

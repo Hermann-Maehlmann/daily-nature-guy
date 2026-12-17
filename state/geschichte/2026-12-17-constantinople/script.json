@@ -1,0 +1,116 @@
+{
+ "titel": "How Mehmed II sailed 70 ships over a hill (Constantinople, 1453)",
+ "quelle": "Kritobulos 1.42-43; Barbaro, Diary 1453; Doukas 38-39; Britannica; istanbultarihi.ist",
+ "atempo": 1.1,
+ "region_bbox": [
+  24.5,
+  38.8,
+  31.5,
+  43.2
+ ],
+ "beats": [
+  {
+   "say": "A giant *chain* blocks the harbor. The Sultan's fleet can't get in. Days later, seventy warships are *inside.* How?",
+   "sprich": "A giant chain blocks the harbor. The Sultan's fleet can't get in. Days later, seventy warships are inside. How?",
+   "boom": [
+    0,
+    14
+   ]
+  },
+  {
+   "say": "1453. Sultan *Mehmed II*, just 21 years old, wants one city: *Constantinople.*",
+   "sprich": "Fourteen fifty-three. Sultan Mehmed the Second, just twenty-one years old, wants one city: Constantinople."
+  },
+  {
+   "say": "The last capital of the *Roman Empire*, behind land walls no army had broken in a thousand years."
+  },
+  {
+   "say": "Mehmed brings maybe *80,000* men. The city has about *7,000* defenders.",
+   "sprich": "Mehmed brings maybe eighty thousand men. The city has about seven thousand defenders.",
+   "boom": [
+    3,
+    9
+   ]
+  },
+  {
+   "say": "His giant cannons pound the land walls. But the city has a softer side: the harbor called the *Golden Horn.*"
+  },
+  {
+   "say": "The problem: a huge *chain* on floating logs, stretched from the city to the walls of *Galata.*"
+  },
+  {
+   "say": "Behind it wait about *26* Christian ships.",
+   "sprich": "Behind it wait about twenty-six Christian ships."
+  },
+  {
+   "say": "On April 20, four Christian supply ships fight right through the Sultan's whole fleet. According to Doukas, Mehmed has his admiral *beaten.*",
+   "sprich": "On April twentieth, four Christian supply ships fight right through the Sultan's whole fleet. According to Doukas, Mehmed has his admiral beaten.",
+   "boom": [
+    9,
+    21
+   ]
+  },
+  {
+   "say": "So Mehmed has an insane idea. If his ships can't sail in, they'll go *over land.*"
+  },
+  {
+   "say": "First move: the *road.* Workers clear a track behind Galata, up a hill about *70 meters* high.",
+   "sprich": "First move: the road. Workers clear a track behind Galata, up a hill about seventy meters high."
+  },
+  {
+   "say": "Second move: *grease.* Wooden rollers smeared with fat, ships on cradles, pulled by oxen and men."
+  },
+  {
+   "say": "Third move: the *night.* According to Kritobulos, crews sat on board with sails raised, rowing through *the air.*"
+  },
+  {
+   "say": "On the morning of April 22, about *70* ships slide into the Golden Horn.",
+   "sprich": "On the morning of April twenty-second, about seventy ships slide into the Golden Horn.",
+   "boom": [
+    8
+   ]
+  },
+  {
+   "say": "The defenders wake up to enemy ships *behind the chain.*",
+   "boom": [
+    7
+   ]
+  },
+  {
+   "say": "Now they must guard kilometers of extra wall, with men they *don't have.*"
+  },
+  {
+   "say": "A night attack to burn the new fleet is betrayed, and *fails.*",
+   "boom": [
+    9
+   ]
+  },
+  {
+   "say": "On May 29, after *53 days*, the final assault breaks through near the Gate of Saint Romanus.",
+   "sprich": "On May twenty-ninth, after fifty-three days, the final assault breaks through near the Gate of Saint Romanus.",
+   "boom": [
+    9
+   ]
+  },
+  {
+   "say": "The last emperor, *Constantine XI*, dies fighting at the walls.",
+   "sprich": "The last emperor, Constantine the Eleventh, dies fighting at the walls."
+  },
+  {
+   "say": "That afternoon, Mehmed rides into the *Hagia Sophia.*"
+  },
+  {
+   "say": "The Roman Empire, almost *1,500 years* old, is *gone.*",
+   "sprich": "The Roman Empire, almost fifteen hundred years old, is gone.",
+   "boom": [
+    8
+   ]
+  },
+  {
+   "say": "And Mehmed takes a new title: *Caesar of Rome.*"
+  },
+  {
+   "say": "All because seventy ships crossed a *hill.*"
+  }
+ ]
+}
