@@ -8,3 +8,11 @@ node "$H/render.js" "$D" video "$D/stumm-v.mp4"
 python3 "$H/ton.py" "$D"
 ffmpeg -y -loglevel error -i "$D/stumm-v.mp4" -i "$D/audio.wav" -c:v copy -c:a aac -b:a 192k -shortest "$D/stumm.mp4"
 bash "$H/../mischen.sh" "$D/stumm.mp4" "$MUS" "$OUT" "$MV"
+# Lange Videos (Sagen bis 175 s) werden sonst > 50 MB: auf ~42 MB verkleinern (abnahme.sh verlangt < 50 MB).
+SZ=$(stat -c %s "$OUT")
+if [ "$SZ" -ge 45000000 ]; then
+  DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT")
+  VB=$(python3 -c "print(int((42e6*8/float('$DUR') - 192e3)/1000))")
+  ffmpeg -y -loglevel error -i "$OUT" -c:v libx264 -preset medium -b:v ${VB}k -maxrate ${VB}k -bufsize $((VB*2))k -pix_fmt yuv420p -c:a copy -movflags +faststart "${OUT%.mp4}-klein.mp4" && mv "${OUT%.mp4}-klein.mp4" "$OUT"
+  echo "Verkleinert auf $(( $(stat -c %s "$OUT")/1000000 )) MB (${VB}k)"
+fi
