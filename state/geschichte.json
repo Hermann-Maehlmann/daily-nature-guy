@@ -93,5 +93,23 @@
   "credits": 743,
   "szenen": "geschichte/karten/vorlagen/tyrus/scene.js",
   "notiz": "Testclip aus Thread, von Hermann freigegeben; Autopilot baut am 18.12. nicht (18:00 belegt)"
+ },
+ {
+  "datum": "2026-12-19",
+  "thema": "Odyssey",
+  "titel": "How did one man need 10 years to sail home? (The Odyssey)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-19T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=665995191886761158",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2276275352947572083",
+  "youtube_titel": "What Really Happened to Odysseus? #shorts",
+  "quelle": "Homer, Odyssey 5-12, 17, 21-23; Britannica (Odysseus, Laestrygones, Geography of the Odyssey)",
+  "dauer_s": 165,
+  "look": "karte-v1",
+  "stimme": "oliver",
+  "musik": "neu (geschichte/musik/odyssey.mp3)",
+  "credits": 2592,
+  "szenen": "state/geschichte/2026-12-19-odyssey/scene.js",
+  "notiz": "Erste Sage (PR #42). Karten-Drift DX/DY in frame() gegen Standbilder bei Einschubkarten (mpdecimate)."
  }
 ]

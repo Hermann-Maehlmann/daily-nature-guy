@@ -1,0 +1,153 @@
+{
+ "titel": "How did one man need 10 years to sail home? (The Odyssey)",
+ "quelle": "Homer, Odyssey 9-12, 5-6, 17, 21-23; Britannica (Odysseus, Laestrygones, Geography of the Odyssey)",
+ "atempo": 1.08,
+ "region_bbox": [
+  6,
+  30,
+  30,
+  44
+ ],
+ "beats": [
+  {
+   "say": "*12 ships* left Troy. Ten years later, *one man* came home. Alone. How?",
+   "sprich": "Twelve ships left Troy. Ten years later, one man came home. Alone. How?",
+   "boom": [
+    0,
+    7
+   ]
+  },
+  {
+   "say": "Homer tells it in the *Odyssey.* After the Trojan War, King Odysseus sails for home: *Ithaca.*"
+  },
+  {
+   "say": "First stop: a raid on the *Cicones.* It costs him *72 men.*",
+   "sprich": "First stop: a raid on the Cicones. It costs him seventy-two men.",
+   "boom": [
+    10
+   ]
+  },
+  {
+   "say": "A storm drives them south for nine days, to the *Lotus-Eaters.*"
+  },
+  {
+   "say": "One taste of the lotus, and his men *forget home.*"
+  },
+  {
+   "say": "Next, an island of *Cyclopes.* The giant *Polyphemus* traps them in his cave, and eats *six men.*",
+   "boom": [
+    15
+   ]
+  },
+  {
+   "say": "He says his name is *Nobody*, gets the giant drunk, and drives a burning stake into his *eye.*",
+   "boom": [
+    17
+   ]
+  },
+  {
+   "say": "\"Nobody is hurting me!\" the giant screams. So nobody comes to *help.*"
+  },
+  {
+   "say": "They escape clinging under his *sheep.* But Odysseus shouts his *real name.*"
+  },
+  {
+   "say": "Polyphemus is the son of *Poseidon.* Now the sea itself wants Odysseus *dead.*"
+  },
+  {
+   "say": "And that was the *easy* part."
+  },
+  {
+   "say": "Aeolus, king of the winds, gives him a *leather bag* with every storm wind inside."
+  },
+  {
+   "say": "Nine days later, they can *see Ithaca.* Odysseus falls asleep."
+  },
+  {
+   "say": "His crew thinks it's *gold.* They open the bag, and the winds blow them *all the way back.*",
+   "boom": [
+    6
+   ]
+  },
+  {
+   "say": "Then the *Laestrygonians.* Giants hurl boulders from the cliffs. *11 of 12* ships sink.",
+   "sprich": "Then the Laestrygonians. Giants hurl boulders from the cliffs. Eleven of twelve ships sink.",
+   "boom": [
+    9
+   ]
+  },
+  {
+   "say": "Only *one ship* is left."
+  },
+  {
+   "say": "On *Circe's* island, the witch turns his men into *pigs.* He wins them back, and stays a *year.*"
+  },
+  {
+   "say": "To find the way home, he sails to the edge of the world, to ask the *dead.*"
+  },
+  {
+   "say": "At the *Sirens*, the men plug their ears with wax. Odysseus is tied to the *mast*, to hear the song."
+  },
+  {
+   "say": "Then a strait: the monster *Scylla* on one side, the whirlpool *Charybdis* on the other. Scylla snatches *six men.*",
+   "boom": [
+    17
+   ]
+  },
+  {
+   "say": "On the island of the Sun god, the starving crew kills his sacred *cattle.*"
+  },
+  {
+   "say": "Zeus answers with *lightning.* The last ship breaks apart. Every man drowns, except *one.*",
+   "boom": [
+    3
+   ]
+  },
+  {
+   "say": "Now Odysseus is *completely alone.*"
+  },
+  {
+   "say": "He washes up on *Calypso's* island. The nymph keeps him for *seven years*, and offers him eternal life. He says *no.*"
+  },
+  {
+   "say": "The gods finally free him. He builds a *raft*, and Poseidon *smashes* it.",
+   "boom": [
+    11
+   ]
+  },
+  {
+   "say": "The Phaeacians find him and sail him home to *Ithaca.*"
+  },
+  {
+   "say": "But his palace is full of *108 suitors*, all trying to marry his wife, *Penelope.*",
+   "sprich": "But his palace is full of one hundred and eight suitors, all trying to marry his wife, Penelope."
+  },
+  {
+   "say": "He arrives disguised as a *beggar.* Only his old dog *Argos* knows him, wags his tail, and dies."
+  },
+  {
+   "say": "Penelope sets a test: string Odysseus's *bow*, and shoot through *12 axes.*",
+   "sprich": "Penelope sets a test: string Odysseus's bow, and shoot through twelve axes."
+  },
+  {
+   "say": "No suitor can string it. The beggar does it *easily*, and the arrow flies through *all twelve.*",
+   "boom": [
+    15
+   ]
+  },
+  {
+   "say": "Then he turns the bow on the *suitors.*",
+   "boom": [
+    0
+   ]
+  },
+  {
+   "say": "One last test: their secret bed, carved from a living *olive tree.* He knows it. After *20 years*, he is home.",
+   "sprich": "One last test: their secret bed, carved from a living olive tree. He knows it. After twenty years, he is home."
+  },
+  {
+   "say": "Twelve ships left. *One man* came back. And 2,700 years later, we still call a long journey an *odyssey.*",
+   "sprich": "Twelve ships left. One man came back. And twenty-seven hundred years later, we still call a long journey an odyssey."
+  }
+ ]
+}
