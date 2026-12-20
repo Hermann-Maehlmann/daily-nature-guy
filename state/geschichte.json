@@ -163,7 +163,8 @@
   "musik": "neu (geschichte/musik/cannae.mp3)",
   "credits": 1570,
   "szenen": "state/geschichte/2026-12-21-cannae/scene.js",
-  "notiz": "Vorproduziert am 20.12. (Thread 'Pre-produce extra history videos'); Autopilot baut am 21.12. nicht (18:00 belegt)."
+  "notiz": "Vorproduziert am 20.12.; TikTok auf Hermanns Wunsch (3 Videos am Sonntag) vorgezogen auf 20.12. 16:00, YouTube bleibt 21.12. 18:00.",
+  "geplant_fuer_tiktok": "2026-12-20T16:00"
  },
  {
   "datum": "2026-12-20",
@@ -182,5 +183,22 @@
   "credits": 2160,
   "szenen": "state/geschichte/2026-12-22-theseus/scene.js",
   "notiz": "Vorproduziert am 20.12. (Thread 'Pre-produce extra history videos'); Autopilot baut am 22.12. nicht (18:00 belegt)."
+ },
+ {
+  "datum": "2026-12-20",
+  "thema": "Syracuse and Archimedes",
+  "titel": "How did one old man hold off Rome for two years? (Syracuse and Archimedes, 214-212 BC)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-21T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=181028145122592740",
+  "youtube_titel": "",
+  "quelle": "Polybius 8.3-7; Livy 24.33-34, 25.23-31; Plutarch, Marcellus 14-19; Cicero, Tusc. 5.64-66; Brennspiegel = spaete Legende",
+  "dauer_s": 111.2,
+  "look": "karte-v1",
+  "stimme": "oliver",
+  "musik": "neu (geschichte/musik/syracuse.mp3)",
+  "credits": 1728,
+  "szenen": "state/geschichte/2026-12-21-syracuse/scene.js",
+  "notiz": "Vorproduziert am 20.12.; nur TikTok 21.12. 18:00 (YouTube hat an dem Tag Cannae). Noch nicht auf YouTube."
  }
 ]

@@ -1,0 +1,108 @@
+{
+ "titel": "How did one old man hold off Rome for two years? (Syracuse and Archimedes, 214-212 BC)",
+ "quelle": "Polybius 8.3-7 + 8.37; Livy 24.33-34, 25.23-31; Plutarch, Marcellus 14-19; Cicero, Tusculan Disputations 5.64-66; Britannica (Archimedes, Siege of Syracuse); Brennspiegel nur spaete Quellen (Lukian, Galen, Tzetzes) = Legende",
+ "atempo": 1.08,
+ "region_bbox": [
+  8,
+  34,
+  20,
+  43
+ ],
+ "beats": [
+  {
+   "say": "Rome attacked one city with *60* warships. One old man sent them all *back.* How?",
+   "sprich": "Rome attacked one city with sixty warships. One old man sent them all back. How?",
+   "boom": [
+    5,
+    13
+   ]
+  },
+  {
+   "say": "Sicily, *214 BC.* Rome and Carthage are at war, and Syracuse has just switched to Carthage.",
+   "sprich": "Sicily, two fourteen BC. Rome and Carthage are at war, and Syracuse has just switched to Carthage."
+  },
+  {
+   "say": "So Rome sends Marcellus, one of its toughest generals, to crush the city by *land and sea.*"
+  },
+  {
+   "say": "His secret weapon: warships tied together in pairs, carrying giant *ladders* to climb the sea wall.",
+   "boom": [
+    10
+   ]
+  },
+  {
+   "say": "But inside the walls lives a mathematician, about *75* years old. His name: *Archimedes.*",
+   "sprich": "But inside the walls lives a mathematician, about seventy-five years old. His name: Archimedes.",
+   "boom": [
+    8,
+    13
+   ]
+  },
+  {
+   "say": "And he has been building *machines.*"
+  },
+  {
+   "say": "Move one: as the ships row in, his catapults hit them from *far away.*",
+   "boom": [
+    9
+   ]
+  },
+  {
+   "say": "Move two: the ships get too close for catapults. So arrows fly out of small holes in the wall, a *hand's width* wide."
+  },
+  {
+   "say": "Move three: the ladder ships reach the wall. Cranes swing out and drop *huge stones* on them.",
+   "boom": [
+    13
+   ]
+  },
+  {
+   "say": "Move four, the strangest of all: an iron *claw.*",
+   "boom": [
+    8
+   ]
+  },
+  {
+   "say": "It grabs a ship by the bow, lifts it out of the water, *and lets go.*",
+   "boom": [
+    15
+   ]
+  },
+  {
+   "say": "Ships flip, smash on the rocks, or sink *on the spot.*"
+  },
+  {
+   "say": "On land it is the same. According to Plutarch, if a rope appeared over the wall, the Romans *ran.*",
+   "boom": [
+    18
+   ]
+  },
+  {
+   "say": "So Marcellus stops attacking. He just waits. The siege drags on for *two years.*",
+   "sprich": "So Marcellus stops attacking. He just waits. The siege drags on for two years."
+  },
+  {
+   "say": "And the mirrors that set ships on fire? That story only appears centuries later. Probably a *legend.*"
+  },
+  {
+   "say": "In *212 BC,* the city celebrates a festival. The guards drink. At night, Romans climb a weakly guarded *tower.*",
+   "sprich": "In two twelve BC, the city celebrates a festival. The guards drink. At night, Romans climb a weakly guarded tower."
+  },
+  {
+   "say": "Syracuse falls. Marcellus gives an order: bring Archimedes to me *alive.*"
+  },
+  {
+   "say": "But according to Plutarch, a soldier finds him bent over a drawing, and *kills him.*",
+   "boom": [
+    13
+   ]
+  },
+  {
+   "say": "137 years later, the Roman Cicero searches the overgrown graves of Syracuse and finds his *tomb.*",
+   "sprich": "A hundred and thirty-seven years later, the Roman Cicero searches the overgrown graves of Syracuse and finds his tomb."
+  },
+  {
+   "say": "On it: a sphere inside a *cylinder.* His favorite discovery. One old man held off Rome for *two years.*"
+  }
+ ]
+}
