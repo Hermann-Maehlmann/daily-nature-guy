@@ -111,5 +111,22 @@
   "credits": 2592,
   "szenen": "state/geschichte/2026-12-19-odyssey/scene.js",
   "notiz": "Erste Sage (PR #42). Karten-Drift DX/DY in frame() gegen Standbilder bei Einschubkarten (mpdecimate)."
+ },
+ {
+  "datum": "2026-12-20",
+  "thema": "Alesia",
+  "titel": "How Caesar besieged a city while being besieged (Alesia, 52 BC)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-20T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7034660431165604568",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4729208747891379962",
+  "youtube_titel": "How Did Caesar Win the Siege of Alesia? #shorts",
+  "quelle": "Caesar BG 7.68-89; Plutarch, Caesar 27; Cassius Dio 43.19; Britannica",
+  "dauer_s": 113.3,
+  "look": "karte-v1",
+  "stimme": "oliver",
+  "musik": "neu (geschichte/musik/alesia.mp3)",
+  "credits": 1766,
+  "szenen": "state/geschichte/2026-12-20-alesia/"
  }
 ]
