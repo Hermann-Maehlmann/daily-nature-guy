@@ -1,0 +1,101 @@
+{
+ "titel": "How did a smaller army surround 86,000 Romans? (Cannae, 216 BC)",
+ "quelle": "Polybius 3.107-117; Livy 22.44-51; Britannica (Battle of Cannae); World History Encyclopedia",
+ "atempo": 1.08,
+ "region_bbox": [
+  5,
+  35,
+  20,
+  47
+ ],
+ "beats": [
+  {
+   "say": "*86,000* Romans. A much smaller enemy. By sunset, the Romans were *surrounded.* How?",
+   "sprich": "Eighty-six thousand Romans. A much smaller enemy. By sunset, the Romans were surrounded. How?",
+   "boom": [
+    0,
+    11
+   ]
+  },
+  {
+   "say": "216 BC. Hannibal of Carthage has crossed the *Alps* and beaten Rome *twice.*",
+   "sprich": "Two sixteen BC. Hannibal of Carthage has crossed the Alps and beaten Rome twice."
+  },
+  {
+   "say": "Rome sends the biggest army in its history: *eight legions,* plus allies."
+  },
+  {
+   "say": "They find him near a village called *Cannae,* in southern Italy, by the river Aufidus."
+  },
+  {
+   "say": "On paper, it isn't close. Rome: about *80,000* foot soldiers. Hannibal: about *40,000.*",
+   "sprich": "On paper, it isn't close. Rome: about eighty thousand foot soldiers. Hannibal: about forty thousand."
+  },
+  {
+   "say": "The Roman plan is simple. Stack the infantry *deep,* and smash straight through the middle."
+  },
+  {
+   "say": "Hannibal does something strange. He pushes his weakest troops *forward,* in a curve."
+  },
+  {
+   "say": "His best men, African veterans, wait *behind,* on both edges."
+  },
+  {
+   "say": "By the river, his heavy cavalry *crushes* the Roman horsemen.",
+   "boom": [
+    6
+   ]
+  },
+  {
+   "say": "Then, instead of chasing them, it rides *all the way around* the Roman army."
+  },
+  {
+   "say": "In the center, the Romans hit the curve. It bends back, slowly. *On purpose.*"
+  },
+  {
+   "say": "The Romans think they're winning. They pour in, *deeper* and deeper."
+  },
+  {
+   "say": "Now the Africans *turn inward,* from both sides.",
+   "boom": [
+    3
+   ]
+  },
+  {
+   "say": "And the cavalry slams into the Roman *rear.*",
+   "boom": [
+    6
+   ]
+  },
+  {
+   "say": "The trap is closed. The Romans are packed so tight, many *cannot even fight.*"
+  },
+  {
+   "say": "Polybius says about *70,000* Romans died that day. A consul among them.",
+   "sprich": "Polybius says about seventy thousand Romans died that day. A consul among them.",
+   "boom": [
+    3
+   ]
+  },
+  {
+   "say": "Hannibal lost fewer than *6,000.*",
+   "sprich": "Hannibal lost fewer than six thousand."
+  },
+  {
+   "say": "His cavalry chief Maharbal begged him to march on *Rome.* Hannibal waited."
+  },
+  {
+   "say": "You know how to win, Maharbal said, *but not how to use a victory.*"
+  },
+  {
+   "say": "Rome never surrendered. Fourteen years later, Hannibal lost the war at *Zama.*"
+  },
+  {
+   "say": "But his battle lived on. 2,000 years later, generals still call a perfect trap *a Cannae.*",
+   "sprich": "But his battle lived on. Two thousand years later, generals still call a perfect trap a Cannae.",
+   "boom": [
+    15
+   ]
+  }
+ ]
+}
