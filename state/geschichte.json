@@ -128,5 +128,41 @@
   "musik": "neu (geschichte/musik/alesia.mp3)",
   "credits": 1766,
   "szenen": "state/geschichte/2026-12-20-alesia/"
+ },
+ {
+  "datum": "2026-12-20",
+  "thema": "Trojan Horse",
+  "titel": "How did a wooden horse end a 10-year war? (The Trojan Horse)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-20T21:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-4393060318361335814",
+  "plannerUrl_youtube": "",
+  "youtube_titel": "",
+  "quelle": "Homer, Iliad 2, 22; Odyssey 4.271-289, 8.492-520; Virgil, Aeneid 2; Apollodorus, Epitome 5; Britannica (Trojan Horse, Troy)",
+  "dauer_s": 144.1,
+  "look": "karte-v1",
+  "stimme": "oliver",
+  "musik": "neu (geschichte/musik/trojan-horse.mp3)",
+  "credits": 2338,
+  "szenen": "state/geschichte/2026-12-20-trojan-horse/scene.js",
+  "notiz": "Vorproduziert (Thread 'Pre-produce extra history videos'), Sonntag-Extra 21:00 nur TikTok (YouTube max 1 Short/Tag)."
+ },
+ {
+  "datum": "2026-12-20",
+  "thema": "Cannae",
+  "titel": "How did a smaller army surround 86,000 Romans? (Cannae, 216 BC)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-21T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5479654802199037677",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-6880083480502452020",
+  "youtube_titel": "How Did Hannibal Surround 86,000 Romans? #shorts",
+  "quelle": "Polybius 3.107-117; Livy 22.44-51; Britannica (Battle of Cannae)",
+  "dauer_s": 99.5,
+  "look": "karte-v1",
+  "stimme": "oliver",
+  "musik": "neu (geschichte/musik/cannae.mp3)",
+  "credits": 1570,
+  "szenen": "state/geschichte/2026-12-21-cannae/scene.js",
+  "notiz": "Vorproduziert am 20.12. (Thread 'Pre-produce extra history videos'); Autopilot baut am 21.12. nicht (18:00 belegt)."
  }
 ]

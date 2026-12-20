@@ -1,0 +1,145 @@
+{
+ "titel": "How did a wooden horse end a 10-year war? (The Trojan Horse)",
+ "quelle": "Homer, Iliad 2, 22; Odyssey 4.271-289, 8.492-520, 11.523-532; Virgil, Aeneid 2; Apollodorus, Epitome 5.14-23; Britannica (Trojan Horse, Troy)",
+ "atempo": 1.08,
+ "region_bbox": [
+  18,
+  34,
+  30,
+  42
+ ],
+ "beats": [
+  {
+   "say": "For *ten years,* Greece could not break *one city.* Then they left a *gift.* One night later, Troy was *gone.* How?",
+   "boom": [
+    0,
+    13,
+    19
+   ]
+  },
+  {
+   "say": "Homer and Virgil tell it like this. A prince of Troy, *Paris,* takes *Helen,* queen of Sparta."
+  },
+  {
+   "say": "Her husband's brother, King *Agamemnon,* gathers all of Greece. Homer counts *1,186 ships.*",
+   "sprich": "Her husband's brother, King Agamemnon, gathers all of Greece. Homer counts eleven hundred eighty-six ships.",
+   "boom": [
+    12
+   ]
+  },
+  {
+   "say": "They cross the Aegean and land on the beach below *Troy,* in what is now *Turkey.*"
+  },
+  {
+   "say": "But Troy has *walls* no army can climb.",
+   "boom": [
+    3
+   ]
+  },
+  {
+   "say": "Year after year they fight on the plain. Greece's best warrior, *Achilles,* kills Troy's hero, *Hector.*"
+  },
+  {
+   "say": "Then an arrow from Paris kills *Achilles.*",
+   "boom": [
+    6
+   ]
+  },
+  {
+   "say": "*Ten years.* Thousands dead. And the walls still *stand.*"
+  },
+  {
+   "say": "Then *Odysseus,* the cleverest of the Greeks, has an idea."
+  },
+  {
+   "say": "The craftsman *Epeius* builds a giant *wooden horse.*",
+   "boom": [
+    7
+   ]
+  },
+  {
+   "say": "Inside, he hides the best Greek warriors. Some say *thirty,* some say *fifty.*"
+  },
+  {
+   "say": "The rest of the army *burns* its own camp and sails away..."
+  },
+  {
+   "say": "...but only to hide behind the island of *Tenedos.*"
+  },
+  {
+   "say": "At dawn, the Trojans find the beach *empty.* The war is over. Or is it?"
+  },
+  {
+   "say": "One Greek is left behind: *Sinon.* He claims his own army wanted to kill him."
+  },
+  {
+   "say": "The horse, he lies, is a gift to *Athena.* Built so big that Troy could *never* bring it inside."
+  },
+  {
+   "say": "The priest *Laocoön* doesn't buy it. I fear the Greeks, he shouts, *even bearing gifts.*",
+   "sprich": "The priest Lay-ock-o-on doesn't buy it. I fear the Greeks, he shouts, even bearing gifts."
+  },
+  {
+   "say": "He hurls a spear into the horse. Then *two sea serpents* rise from the water and kill him and his sons.",
+   "boom": [
+    10
+   ]
+  },
+  {
+   "say": "To the Trojans, that is a *sign.* The gods want the horse inside."
+  },
+  {
+   "say": "So they *tear open* their own wall to pull it through.",
+   "boom": [
+    3
+   ]
+  },
+  {
+   "say": "Princess *Cassandra* warns them. But she is cursed: *no one* believes her."
+  },
+  {
+   "say": "That night, Helen circles the horse and calls the men inside in their *wives' voices.*"
+  },
+  {
+   "say": "One almost answers. Odysseus *covers his mouth.*"
+  },
+  {
+   "say": "Troy feasts. Then Troy *falls asleep.*"
+  },
+  {
+   "say": "In the dark, a *hatch* opens. The Greeks climb down and *open the gates.*",
+   "boom": [
+    5
+   ]
+  },
+  {
+   "say": "Sinon lights a *fire signal.* The fleet rows back from Tenedos."
+  },
+  {
+   "say": "By morning, Troy is *burning.* King *Priam* is dead. Ten years of war, ended in *one night.*",
+   "boom": [
+    4
+   ]
+  },
+  {
+   "say": "For centuries, people thought Troy was just a story."
+  },
+  {
+   "say": "Then in the *1870s,* Heinrich Schliemann dug into a hill called *Hisarlik* in Turkey.",
+   "sprich": "Then in the eighteen seventies, Heinrich Schliemann dug into a hill called Hisarlik in Turkey."
+  },
+  {
+   "say": "He found a *real city.* One of its layers was *destroyed by fire,* around *1180 BC.*",
+   "sprich": "He found a real city. One of its layers was destroyed by fire, around eleven eighty BC.",
+   "boom": [
+    10
+   ]
+  },
+  {
+   "say": "Was there ever a horse? No one knows. But a hidden enemy inside a gift still has a name: a *Trojan.*",
+   "boom": [
+    20
+   ]
+  }
+ ]
+}
