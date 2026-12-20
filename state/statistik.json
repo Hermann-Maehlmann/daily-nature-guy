@@ -183,67 +183,57 @@
     }
   },
   "auswertung": {
-    "stand": "2026-12-13T18:48+00:00",
-    "tiktok_median": 665.0,
-    "youtube_median": 1026.0,
+    "stand": "2026-12-20T18:50+00:00",
+    "tiktok_median": 669.0,
+    "youtube_median": 1093.0,
     "youtube_weggewischt_median": 38.9,
     "tiktok_kategorien": [
       {
         "kategorie": "exotisch",
-        "videos": 7,
+        "videos": 5,
         "median": 682.0
       },
       {
-        "kategorie": "garten",
-        "videos": 3,
-        "median": 644.0
+        "kategorie": "haus-kueche",
+        "videos": 1,
+        "median": 677.0
       },
       {
-        "kategorie": "haus-kueche",
+        "kategorie": "garten",
         "videos": 2,
-        "median": 459.5
+        "median": 646.0
       },
       {
         "kategorie": "haustier",
-        "videos": 5,
-        "median": 284.0
+        "videos": 2,
+        "median": 345.5
       }
     ],
     "tiktok_formate": [
       {
         "format": "comedy",
-        "videos": 17,
-        "median": 665.0
+        "videos": 10,
+        "median": 669.0
       }
     ],
     "youtube_kategorien": [
       {
-        "kategorie": "haus-kueche",
-        "videos": 2,
-        "median": 1073.0
-      },
-      {
         "kategorie": "haustier",
-        "videos": 13,
-        "median": 1033.0
+        "videos": 6,
+        "median": 1225.0
       },
       {
         "kategorie": "garten",
-        "videos": 7,
-        "median": 944.0
+        "videos": 3,
+        "median": 1093.0
       },
       {
-        "kategorie": "exotisch",
+        "kategorie": "haus-kueche",
         "videos": 2,
-        "median": 843.0
+        "median": 1075.5
       }
     ],
     "tiktok_top": [
-      {
-        "titel": "That Crow Remembers Your Face For Years",
-        "views": 722.0,
-        "kategorie": "exotisch"
-      },
       {
         "titel": "Flamingos Are NOT Born Pink",
         "views": 702.0,
@@ -255,13 +245,18 @@
         "kategorie": "exotisch"
       },
       {
-        "titel": "The Salt, Not The Snow, Hurts Your Dog",
-        "views": 684.0,
-        "kategorie": "haustier"
-      },
-      {
         "titel": "Zoo Poison Frogs Have Zero Poison",
         "views": 682.0,
+        "kategorie": "exotisch"
+      },
+      {
+        "titel": "Why Your Non-Stick Pan Can Kill Your Budgie",
+        "views": 677.0,
+        "kategorie": "haus-kueche"
+      },
+      {
+        "titel": "Why Do Vampire Bats Share Their Blood Dinner?",
+        "views": 670.0,
         "kategorie": "exotisch"
       }
     ],
@@ -272,37 +267,42 @@
         "kategorie": "haustier"
       },
       {
-        "titel": "Why Did This Cricket Just Jump Into The Pool?",
-        "views": 205.0,
-        "kategorie": "exotisch"
+        "titel": "Your Empty Nest Box Is A Winter Hotel",
+        "views": 624.0,
+        "kategorie": "garten"
       },
       {
-        "titel": "Your Cat Never Meows At Other Cats",
-        "views": 212.0,
+        "titel": "Your Poinsettia Won't Kill Your Cat",
+        "views": 625.0,
         "kategorie": "haustier"
       }
     ]
   },
   "lernregeln": [
     {
-      "regel": "TikTok-Deckel ~670 gilt für das ganze Tier-Format, nicht für einzelne Themen: Kategorie, Hook-Form und Caption haben KW50 nichts verschoben. Kein weiteres Feintuning an Tier-Videos; der Kanal wird zu Geschichte umgebaut (Hermann 11.12.2026). Die ersten Geschichtsvideos einzeln auswerten, Muster erst ab 3 Videos.",
-      "beleg": "KW50 TikTok: 9 von 10 Videos zwischen 624 und 702 (Median 669), exotisch 682 vs. garten 644 vs. haustier 625. Seit 20.11. 0 Ausreißer.",
-      "seit": "2026-12-13"
+      "regel": "Geschichte: Kartenformat (Strategie-Rätsel) bleibt Standard, Buch-Look nicht zurückholen.",
+      "beleg": "YouTube Karte: Thermopylae 385 Aufrufe/Ø 47 s, Konstantinopel 166/43 s vs. Buch: Hannibal 44/22 s, Caesar 81/28 s, Cleopatra 55/30 s. TikTok Karte Median 763 (4 Videos) vs. Buch 701 (3).",
+      "seit": "2026-12-20"
     },
     {
-      "regel": "Caption endet mit einer persönlichen Frage, die man aus eigener Erfahrung beantworten kann. 'Send this to someone who ...' höchstens jede zweite Caption.",
-      "beleg": "KW49/50: alle Captions mit persönlicher Frage 624-722; die 3 Share-Bitten 212-284 (aber alle 30.11./1.12.). Likes steigen (Weihnachtsstern 25, Krähe 22), Aufrufe nicht. Hinweis, kein harter Beleg.",
+      "regel": "Rätsel-Hook = unmögliche Ausgangslage mit harter Zahl und einem klaren 'Zero/No' (z. B. 'Zero ships', 'no navy'), Lösung muss auf der Karte sichtbar gebaut werden (Damm, Schiffe über Land). Hinweis, keine feste Regel: erst 1 Ausreißer.",
+      "beleg": "Tyros 'An island fortress. 46-meter walls. Zero ships.' 4.833 TikTok-Aufrufe, 149 Likes, 5 Shares (6,8x Median 706); alle anderen 236-767.",
+      "seit": "2026-12-20"
+    },
+    {
+      "regel": "Länge 100-165 s ist auf TikTok kein Nachteil; Sagen dürfen lang bleiben. YouTube-Ø-Sehdauer in Sekunden beobachten (Ziel > 45 s).",
+      "beleg": "Odyssee 165 s -> 767 TikTok (2. Platz). YouTube Geschichte Ø 22-47 s bei 74-114 s Länge.",
+      "seit": "2026-12-20"
+    },
+    {
+      "regel": "Caption endet mit einer 'Would you ...?'-Entscheidungsfrage an den Zuschauer; Share-Bitte höchstens jede zweite Caption.",
+      "beleg": "Alle Geschichts-Captions mit Entscheidungsfrage; Kommentare trotzdem 0-1. Hinweis, kein harter Beleg.",
       "seit": "2026-12-07"
     },
     {
-      "regel": "Tier-Shorts 20-25 s. Für Geschichtsvideos (60-100 s) gilt das nicht; dort YouTube-Ø-Sehdauer in Sekunden mit den Tier-Shorts (~10 s) vergleichen.",
-      "beleg": "YouTube KW49/50: Nistkasten 22 s -> 57 %, Katze 25 s -> 44 %, Streusalz 43 %; 30-s-Shorts 23-27 %.",
-      "seit": "2026-12-13"
-    },
-    {
-      "regel": "YouTube: Titel als Suchfrage, höchstens 1 Short pro Tag um 16:00, 21-Uhr-Video nur TikTok.",
-      "beleg": "YouTube-Suche 2.815 Aufrufe in 3 Wochen (Shorts-Feed 55.864). Shorts ab 20 Uhr: Bienenhotel 19 Aufrufe, alle anderen 542-1.637.",
-      "seit": "2026-12-01"
+      "regel": "YouTube: Titel als Suchfrage ('How did ...?'), 1 Short pro Tag um 18:00, Extra-Slots (21:00) nur TikTok. YouTube-Geschichte wird 22.12. separat bewertet (Hermann: eine Woche abwarten).",
+      "beleg": "YouTube-Suche 2.340 Aufrufe in 4 Wochen. Geschichts-Shorts 44-385 vs. Tier-Shorts ~1.000-1.600 (Testpool noch Haustier-Publikum).",
+      "seit": "2026-12-20"
     }
   ]
 }
