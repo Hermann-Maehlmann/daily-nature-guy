@@ -164,5 +164,23 @@
   "credits": 1570,
   "szenen": "state/geschichte/2026-12-21-cannae/scene.js",
   "notiz": "Vorproduziert am 20.12. (Thread 'Pre-produce extra history videos'); Autopilot baut am 21.12. nicht (18:00 belegt)."
+ },
+ {
+  "datum": "2026-12-20",
+  "thema": "Theseus and the Minotaur",
+  "titel": "How did one man get out of a maze nobody escaped? (Theseus and the Minotaur)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-22T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7261583910227525078",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2833279315971321991",
+  "youtube_titel": "How Did Theseus Escape the Labyrinth? #shorts",
+  "quelle": "Plutarch, Theseus 15-22; Apollodor Epitome 1; Catull 64; Knossos-Palast + Stierspringer-Fresko als echter Kern",
+  "dauer_s": 133.5,
+  "look": "karte-v1",
+  "stimme": "oliver",
+  "musik": "neu (geschichte/musik/theseus.mp3)",
+  "credits": 2160,
+  "szenen": "state/geschichte/2026-12-22-theseus/scene.js",
+  "notiz": "Vorproduziert am 20.12. (Thread 'Pre-produce extra history videos'); Autopilot baut am 22.12. nicht (18:00 belegt)."
  }
 ]
