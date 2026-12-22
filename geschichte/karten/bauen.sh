@@ -4,7 +4,10 @@
 set -euo pipefail
 D="$1"; MUS="$2"; OUT="$3"; MV="${4:-0.16}"; H="$(cd "$(dirname "$0")" && pwd)"
 export NODE_PATH=$(npm root -g)
-node "$H/render.js" "$D" video "$D/stumm-v.mp4"
+# 4 Teile gleichzeitig rendern, dann ohne Neukodierung zusammensetzen
+PIDS=(); for i in 0 1 2 3; do node "$H/render.js" "$D" video "$D/teil$i.mp4" "$(python3 -c "print(f'{$i/4},{($i+1)/4}')")" & PIDS+=($!); done
+for p in "${PIDS[@]}"; do wait "$p"; done
+printf "file 'teil%s.mp4'\n" 0 1 2 3 > "$D/teile.txt"; ffmpeg -y -loglevel error -f concat -safe 0 -i "$D/teile.txt" -c copy "$D/stumm-v.mp4"
 python3 "$H/ton.py" "$D"
 ffmpeg -y -loglevel error -i "$D/stumm-v.mp4" -i "$D/audio.wav" -c:v copy -c:a aac -b:a 192k -shortest "$D/stumm.mp4"
 bash "$H/../mischen.sh" "$D/stumm.mp4" "$MUS" "$OUT" "$MV"
