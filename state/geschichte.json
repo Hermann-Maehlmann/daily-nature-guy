@@ -200,5 +200,23 @@
   "credits": 1728,
   "szenen": "state/geschichte/2026-12-21-syracuse/scene.js",
   "notiz": "Vorproduziert am 20.12.; nur TikTok 21.12. 18:00 (YouTube hat an dem Tag Cannae). Noch nicht auf YouTube."
+ },
+ {
+  "datum": "2026-12-23",
+  "thema": "Jason and the Argonauts",
+  "titel": "How did 50 heroes steal the Golden Fleece? (Jason and the Argonauts)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-23T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7598192556762707334",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-3093084807467285869",
+  "youtube_titel": "How Did Jason Steal the Golden Fleece? #shorts",
+  "quelle": "Apollonius Rhodius, Argonautica 1-4; Pindar, Pythian 4; Euripides, Medea; Apollodorus 1.9; Strabo 11.2.19",
+  "dauer_s": 153.5,
+  "look": "karte-v1",
+  "look_notiz": "alte Karte, aber grosse Buehnenbilder (740 px) mit neuen Figuren statt kleiner Einschubkarten",
+  "stimme": "oliver",
+  "musik": "caesar.mp3",
+  "credits": 1222,
+  "szenen": "state/geschichte/2026-12-23-jason/"
  }
 ]

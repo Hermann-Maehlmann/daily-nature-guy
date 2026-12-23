@@ -1,0 +1,143 @@
+{
+ "titel": "How did 50 heroes steal the Golden Fleece? (Jason and the Argonauts)",
+ "quelle": "Apollonius Rhodius, Argonautica 1-4; Pindar, Pythian 4; Euripides, Medea; Apollodorus 1.9; Strabo 11.2.19",
+ "atempo": 1.08,
+ "region_bbox": [
+  19,
+  34,
+  46,
+  48
+ ],
+ "beats": [
+  {
+   "say": "Two bulls breathing *fire.* A dragon that *never sleeps.* One man stole the *gold.* How?",
+   "boom": [
+    0,
+    4,
+    9
+   ]
+  },
+  {
+   "say": "In the Greek myth, *Jason* is a prince. His uncle stole his *throne.*"
+  },
+  {
+   "say": "The uncle, King *Pelias*, says: bring me the *Golden Fleece*, and you can have it back."
+  },
+  {
+   "say": "The *problem?* It hangs beyond the Black Sea. For the Greeks, that was the edge of the *world.*",
+   "boom": [
+    1
+   ]
+  },
+  {
+   "say": "So Jason launches a ship, the *Argo*, and calls the greatest heroes in Greece. About *50* answer.",
+   "sprich": "So Jason launches a ship, the *Argo*, and calls the greatest heroes in Greece. About *fifty* answer."
+  },
+  {
+   "say": "Heracles. Orpheus. The twins *Castor* and *Pollux.*",
+   "boom": [
+    0,
+    1
+   ]
+  },
+  {
+   "say": "At Cyzicus, a young king feasts them like *friends.* They sail off, and a storm blows them back in the *dark.*"
+  },
+  {
+   "say": "Nobody recognizes anybody. By sunrise, Jason has killed his own *host.*",
+   "boom": [
+    6
+   ]
+  },
+  {
+   "say": "Then they lose their *strongest* man. Heracles goes searching for a missing friend, and the ship leaves *without him.*"
+  },
+  {
+   "say": "Next, a blind prophet: *Phineus.* Every time he eats, winged *Harpies* steal his food."
+  },
+  {
+   "say": "But two of the Argonauts have *wings.* They chase the Harpies away, and Phineus reveals what comes *next.*"
+  },
+  {
+   "say": "The *Clashing Rocks.* Two cliffs that smash together on anything that *passes.*",
+   "boom": [
+    2
+   ]
+  },
+  {
+   "say": "Send a *dove* first, he says. The rocks slam shut, and catch only its *tail feathers.*",
+   "boom": [
+    8
+   ]
+  },
+  {
+   "say": "Now they row for their *lives.* The rocks close, and shear off the tip of the *stern.*",
+   "boom": [
+    8
+   ]
+  },
+  {
+   "say": "They're through. And the rocks never move *again.*"
+  },
+  {
+   "say": "But that was only the *way there.*"
+  },
+  {
+   "say": "In Colchis, King *Aeetes* sets a test that no one should *survive.*"
+  },
+  {
+   "say": "Yoke two *fire-breathing* bulls. Plough a field. And plant it with *dragon's teeth.*"
+  },
+  {
+   "say": "Then the king's daughter falls in love with Jason. *Medea.* She is a *sorceress.*"
+  },
+  {
+   "say": "Her ointment makes him *fireproof.* For exactly *one day.*"
+  },
+  {
+   "say": "The flames wash right over him. He *ploughs* the field.",
+   "boom": [
+    1
+   ]
+  },
+  {
+   "say": "But the teeth grow into *armed warriors.* Jason throws one boulder in the middle, and they kill *each other.*",
+   "boom": [
+    11
+   ]
+  },
+  {
+   "say": "The king never planned to *pay.* He wants to burn their *ship.*"
+  },
+  {
+   "say": "So that night, Medea leads Jason to the *dragon.* She sings it to *sleep.* He grabs the *fleece.*",
+   "boom": [
+    15
+   ]
+  },
+  {
+   "say": "And they *run*, with a whole fleet behind them."
+  },
+  {
+   "say": "To escape, they lure Medea's own *brother* into an ambush, and *kill* him."
+  },
+  {
+   "say": "They make it home. But there is no happy *ending.*"
+  },
+  {
+   "say": "Years later, Jason leaves Medea for a *princess.* In Euripides' play, she takes revenge, and kills their own *sons.*"
+  },
+  {
+   "say": "And Jason? Crushed, they say, by a rotting beam of his own ship, the *Argo.*",
+   "boom": [
+    2
+   ]
+  },
+  {
+   "say": "But the gold may be *real.* In the mountains of Georgia, people caught river gold with *sheepskins.*"
+  },
+  {
+   "say": "The ancient geographer *Strabo* already wrote it down: that's where the myth of the *Golden Fleece* comes from."
+  }
+ ]
+}
