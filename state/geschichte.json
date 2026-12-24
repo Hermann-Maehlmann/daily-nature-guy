@@ -218,5 +218,23 @@
   "musik": "caesar.mp3",
   "credits": 1222,
   "szenen": "state/geschichte/2026-12-23-jason/"
+ },
+ {
+  "datum": "2026-12-24",
+  "thema": "Teutoburg Forest",
+  "titel": "How did 3 Roman legions vanish in a forest? (Teutoburg Forest, AD 9)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-24T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1650679574372763832",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1968479816680623837",
+  "youtube_titel": "How Did Rome Lose 3 Legions in a Forest? #shorts",
+  "quelle": "Cassius Dio 56.18-22; Velleius 2.117-119; Tacitus, Annals 1.55-62, 2.88; Suetonius, Augustus 23; THGA 29.01.2026 (Legion XIX in Kalkriese)",
+  "dauer_s": 98.1,
+  "look": "karte-v1",
+  "look_notiz": "alte Karte mit grossen Buehnenbildern wie Jason; neu: Roemer, Germanen, Wald, Pferd, Regen",
+  "stimme": "oliver",
+  "musik": "cleopatra.mp3",
+  "credits": 775,
+  "szenen": "state/geschichte/2026-12-24-teutoburg/"
  }
 ]
