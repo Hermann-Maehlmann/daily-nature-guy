@@ -236,5 +236,23 @@
   "musik": "cleopatra.mp3",
   "credits": 775,
   "szenen": "state/geschichte/2026-12-24-teutoburg/"
+ },
+ {
+  "datum": "2026-12-25",
+  "thema": "Perseus and Medusa",
+  "titel": "How do you kill a monster you can't look at? (Perseus and Medusa)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-25T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-8387584197537215439",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-434065140771372777",
+  "youtube_titel": "How Did Perseus Kill Medusa Without Looking? #shorts",
+  "quelle": "Apollodorus, Library 2.4.1-4; Ovid, Metamorphoses 4.604-5.249; Pausanias 2.16.3; Britannica (Algol, 2.87 Tage)",
+  "dauer_s": 149.9,
+  "look": "karte-v1",
+  "look_notiz": "alte Karte, dazu randlose Vollbild-Buehnen (full) statt Kartenrahmen in den dramatischen Szenen",
+  "stimme": "oliver",
+  "musik": "theseus.mp3",
+  "credits": 1197,
+  "szenen": "state/geschichte/2026-12-25-perseus/"
  }
 ]
