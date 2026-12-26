@@ -254,5 +254,23 @@
   "musik": "theseus.mp3",
   "credits": 1197,
   "szenen": "state/geschichte/2026-12-25-perseus/"
+ },
+ {
+  "datum": "2026-12-26",
+  "thema": "Salamis",
+  "titel": "How did a cornered fleet beat an empire in one day? (Salamis, 480 BC)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-26T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4262754925913984480",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2111276853224125916",
+  "youtube_titel": "How Did the Greeks Win the Battle of Salamis? #shorts",
+  "quelle": "Herodotus 8.40-97; Aeschylus, Persians 337-432; Diodorus 11.15-19; Thucydides 1.135-138; Britannica (Salamis, Themistocles)",
+  "dauer_s": 111.8,
+  "look": "karte-v1",
+  "look_notiz": "alte Karte plus randlose Vollbild-Buehnen, grosse Trieren",
+  "stimme": "oliver",
+  "musik": "neu (salamis.mp3)",
+  "credits": 1762,
+  "szenen": "state/geschichte/2026-12-26-salamis/"
  }
 ]

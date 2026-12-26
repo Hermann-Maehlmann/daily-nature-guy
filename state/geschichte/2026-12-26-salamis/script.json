@@ -1,0 +1,122 @@
+{
+ "titel": "How did a cornered fleet beat an empire in one day? (Salamis, 480 BC)",
+ "quelle": "Herodotus 8.40-97; Aeschylus, Persians 337-432; Diodorus 11.15-19; Thucydides 1.135-138; Britannica (Salamis, Themistocles)",
+ "atempo": 1.12,
+ "region_bbox": [
+  18,
+  34,
+  32,
+  43
+ ],
+ "beats": [
+  {
+   "say": "370 ships against a *thousand.* *No* city left to go home to. By sunset, they've *won.* How?",
+   "sprich": "Three hundred seventy ships against a *thousand.* *No* city left to go home to. By sunset, they've *won.* How?",
+   "boom": [
+    0,
+    5,
+    16
+   ]
+  },
+  {
+   "say": "*Xerxes*, king of Persia, wants all of Greece. His army has just burned *Athens.*"
+  },
+  {
+   "say": "The *problem?* The last Greek fleet is cornered at one small island: *Salamis.*",
+   "boom": [
+    1
+   ]
+  },
+  {
+   "say": "The thousand comes from *Aeschylus*, a poet who was there. Historians today say 500 to 800. Still far too *many.*",
+   "sprich": "The thousand comes from *Aeschylus*, a poet who was there. Historians today say five hundred to eight hundred. Still far too *many.*"
+  },
+  {
+   "say": "The Greeks want to *run.* But in open water, they'd be *surrounded.*"
+  },
+  {
+   "say": "One Athenian, *Themistocles*, sees a weapon nobody else sees: the *water* itself."
+  },
+  {
+   "say": "First move: the *trap.* Between the island and the shore, the sea shrinks to less than a *mile.*",
+   "boom": [
+    3
+   ]
+  },
+  {
+   "say": "In there, a giant fleet just gets in its own *way.*"
+  },
+  {
+   "say": "But why would Xerxes sail into *that?*"
+  },
+  {
+   "say": "Second move: the *lie.* Themistocles secretly sends his children's *tutor* to the enemy.",
+   "boom": [
+    3
+   ]
+  },
+  {
+   "say": "The message: the Greeks are terrified. They're about to *flee.* Block them, and you *win.*"
+  },
+  {
+   "say": "Xerxes takes the *bait.* All night, his crews row, guarding the exits. Nobody *comes.*",
+   "boom": [
+    3
+   ]
+  },
+  {
+   "say": "Now the Greeks are *locked in*, and have to *fight.* Exactly as *planned.*",
+   "boom": [
+    5
+   ]
+  },
+  {
+   "say": "Third move: the *squeeze.* At dawn, the Persians push in. The Greeks back *away.*",
+   "boom": [
+    3
+   ]
+  },
+  {
+   "say": "Then they *ram.* Bronze smashes into *wood.*",
+   "boom": [
+    2,
+    6
+   ]
+  },
+  {
+   "say": "The front ships turn back. The ones behind push *forward.* They crash into *each other.*",
+   "boom": [
+    11
+   ]
+  },
+  {
+   "say": "Xerxes watches from a *throne* on the hillside. He sees his ally, Queen *Artemisia*, sink a ship."
+  },
+  {
+   "say": "My men have become *women*, he says, and my women, *men.* But she sank one of his *own.*",
+   "boom": [
+    17
+   ]
+  },
+  {
+   "say": "By evening, it's over. About *40* Greek ships are lost. More than *200* Persian.",
+   "sprich": "By evening, it's over. About *forty* Greek ships are lost. More than *two hundred* Persian.",
+   "boom": [
+    5,
+    11
+   ]
+  },
+  {
+   "say": "Xerxes goes *home.* A year later, the army he left is *beaten* too."
+  },
+  {
+   "say": "And Themistocles? Athens throws its hero *out.* He flees, to *Persia.*",
+   "boom": [
+    10
+   ]
+  },
+  {
+   "say": "The son of Xerxes makes him a *governor.* The man who sank Persia's fleet dies serving its *king.*"
+  }
+ ]
+}
