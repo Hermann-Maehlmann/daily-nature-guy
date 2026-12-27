@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Oliver-Take (EIN mp3 fürs ganze Video) -> voice.wav (etwas schneller) + timing.json (Beat- und Wortzeiten).
 Aufruf: python3 geschichte/karten/stimme.py <ordner> <oliver.mp3>
-<ordner>/script.json: {"atempo": 1.08, "beats": [{"say": "Untertitel mit *Schlüsselwort*", "sprich": "optional ausgeschrieben", "boom": [Wortindex,...]}]}
+<ordner>/script.json: {"atempo": 1.08, "beats": [{"say": "Untertitel mit *Schlüsselwort*", "sprich": "Sprechertext mit [Regie-Tags], Zahlen ausgeschrieben", "boom": [Wortindex,...]}]}
 timing.json: je Beat start/end (Schnitt in der Pause), t0/t1 (erstes/letztes Wort), words [[Anzeige-Wort, start, ende], ...].
 Danach prüfen: 'Treffer' soll >= 90 % sein."""
 import json, re, sys, difflib, subprocess
@@ -20,7 +20,7 @@ W = [[w.word.strip(), float(w.start), float(w.end)] for s in segs for w in s.wor
 norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower().replace("’", "'"))
 sp, own = [], []
 for bi, b in enumerate(S):
-    for w in (b.get("sprich") or b["say"]).replace("*", "").split(): sp.append(norm(w)); own.append(bi)
+    for w in re.sub(r"\[[^\]]*\]|…|\.\.\.", " ", (b.get("sprich") or b["say"]).replace("*", "")).split(): sp.append(norm(w)); own.append(bi)
 tm = [None] * len(sp)
 for a, b, n in difflib.SequenceMatcher(None, sp, [norm(w[0]) for w in W], autojunk=False).get_matching_blocks():
     for k in range(n): tm[a + k] = (W[b + k][1], W[b + k][2])
