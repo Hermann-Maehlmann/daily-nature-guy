@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+"""Spannungs-Check fürs Skript, VOR der Stimme (Hermann 27.12.2026 zu Hercules: "so langweilig ... ich hätte sofort geskippt").
+Aufruf: python3 geschichte/spannung_check.py out/<slug>/script.json [--sprechertext]
+Exit 1 = umschreiben. --sprechertext druckt den ganzen Text für ElevenLabs (mit Regie-Tags).
+Der Check findet nur messbare Fehler; ob die Geschichte packt, entscheidet die Lese-Probe in AUTOPILOT.md."""
+import json, re, sys
+from pathlib import Path
+
+spec = json.loads(Path(sys.argv[1]).read_text()); B = spec["beats"]
+if "--sprechertext" in sys.argv:
+    print("\n".join((b.get("sprich") or b["say"]).replace("*", "") for b in B)); sys.exit()
+rein = [b["say"].replace("*", "") for b in B]; n = [len(s.split()) for s in rein]; fehler = []
+def pruefe(ok, text):
+    print("OK  " if ok else "FEHL", text)
+    if not ok: fehler.append(text)
+
+pruefe(n[0] <= 15, f"Hook hat {n[0]} Wörter (höchstens 15)")
+for f in ("faden", "frage", "einsatz", "fehler_beat", "wende_beat", "payoff_beat"):
+    pruefe(f in spec, f'Feld "{f}" ausgefüllt')
+pruefe(len(B) > 1 and not re.search(r"\b(BC|AD|\d{3,4})\b|in the (greek )?myth", rein[1], re.I), "Beat 1 ohne Jahreszahl und ohne Quellen-Satz")
+if "fehler_beat" in spec:
+    vor = sum(n[:spec["fehler_beat"]]); pruefe(vor <= 0.45 * sum(n), f"Fehler/Entscheidung nach {vor} von {sum(n)} Wörtern (höchstens 45 %)")
+if "payoff_beat" in spec: pruefe(spec["payoff_beat"] >= len(B) - 3, "Auflösung liegt in den letzten 3 Beats")
+aufz = [i for i, s in enumerate(rein) if re.search(r"\b(task|trial|labou?r|stop|move|problem) (\d+|one|two|three|four|five|six|seven|eight|nine|ten)\b", s, re.I)]
+pruefe(len(aufz) <= 3, f"Aufzählung in {len(aufz)} Beats (höchstens 3, sonst ist es eine Liste)")
+kette = [i for i, s in enumerate(rein) if re.match(r"(then|next|after that|and then)\b", s, re.I)]
+pruefe(len(kette) <= 4, f'{len(kette)} Beats beginnen mit "Then/Next" (höchstens 4; besser "But" / "So")')
+pruefe(sum(len(b.get("boom", [])) for b in B) <= 4, "höchstens 4 Booms")
+pruefe(sum(len(b.get("stille", [])) for b in B) >= 2, "mindestens 2 Musikpausen (stille)")
+tags = {t.lower() for b in B for t in re.findall(r"\[([^\]]+)\]", b.get("sprich", ""))}
+pruefe(len(tags) >= 6, f"{len(tags)} verschiedene Regie-Tags in sprich (mindestens 6, sonst klingt Oliver eintönig)")
+pruefe(sum(n) <= 370, f"{sum(n)} Wörter (höchstens 370)")
+print("BESTANDEN" if not fehler else f"NICHT BESTANDEN: {len(fehler)} Punkt(e) umschreiben"); sys.exit(1 if fehler else 0)

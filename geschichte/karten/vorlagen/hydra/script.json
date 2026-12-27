@@ -1,0 +1,152 @@
+{
+ "titel": "The monster that killed Hercules after it was dead",
+ "quelle": "Apollodorus, Library 2.5.2, 2.7.6-7; Epitome 5.8; Sophocles, Trachiniae; Diodorus 4.38; Hyginus, Fabulae 30; Britannica (Philoctetes)",
+ "atempo": 1.04,
+ "faden": "Das Gift der Hydra: Hydra -> Pfeile -> Krug -> Gewand -> Troja (leuchtet in jeder Szene grün)",
+ "frage": "Wie kann etwas Totes den stärksten Mann der Welt ermorden?",
+ "einsatz": "Hercules verliert durch eine einzige Entscheidung sein Leben",
+ "fehler_beat": 8,
+ "wende_beat": 20,
+ "payoff_beat": 27,
+ "beats": [
+  {
+   "say": "Hercules killed this monster. Years later, it killed him *back.*",
+   "sprich": "[low, dangerous] Hercules killed this monster. [pause] Years later, it killed him back.",
+   "boom": [
+    9
+   ]
+  },
+  {
+   "say": "How does something *dead* murder the strongest man alive?",
+   "sprich": "[curious] How does something dead murder the strongest man alive?"
+  },
+  {
+   "say": "It lives in a swamp. *Nine* heads. Even its breath is *poison.*",
+   "sprich": "[quiet, tense] It lives in a swamp. Nine heads. Even its breath is poison."
+  },
+  {
+   "say": "He cuts one off. *Two* grow back.",
+   "sprich": "He cuts one off. [short pause] Two grow back.",
+   "whoosh": true
+  },
+  {
+   "say": "So he cuts faster. Which is the *worst* thing he could do.",
+   "sprich": "[faster, breathless] So he cuts faster. Which is the worst thing he could do."
+  },
+  {
+   "say": "Then he gets it. Not the sword. The *fire.* He cuts, and his nephew burns the wound shut before it can grow.",
+   "sprich": "Then he gets it. Not the sword. The FIRE. He cuts, and his nephew burns the wound shut before it can grow."
+  },
+  {
+   "say": "One head left. And that one *can't* die. So he buries it *alive.*",
+   "sprich": "[slowly] One head left. And that one can't die. So he buries it... alive.",
+   "whoosh": true
+  },
+  {
+   "say": "He won. He could just walk *away.*",
+   "sprich": "[relieved] He won. He could just walk away."
+  },
+  {
+   "say": "Instead, he dips his arrows in its *blood.* And that is the mistake that *kills* him. He just won't feel it for *years.*",
+   "sprich": "[quiet, ominous] Instead, he dips his arrows in its blood. [pause] And that is the mistake that kills him. He just won't feel it for years.",
+   "stille": [
+    8
+   ]
+  },
+  {
+   "say": "At first, it makes him *unstoppable.* One scratch from those arrows, and you're *dead.*",
+   "sprich": "[confident] At first, it makes him unstoppable. One scratch from those arrows, and you're dead."
+  },
+  {
+   "say": "He falls in love. He gets *married.*",
+   "sprich": "[warmly] He falls in love. He gets married."
+  },
+  {
+   "say": "Then they reach a river. A *centaur* offers to carry his wife across. And then he *grabs* her.",
+   "sprich": "Then they reach a river. A centaur offers to carry his wife across. [tense] And then he grabs her."
+  },
+  {
+   "say": "Hercules shoots. One arrow. One of *those* arrows.",
+   "sprich": "Hercules shoots. One arrow. [pause] One of THOSE arrows.",
+   "boom": [
+    1
+   ],
+   "stille": [
+    6
+   ]
+  },
+  {
+   "say": "The centaur has seconds to live. And he uses them for *revenge.*",
+   "sprich": "[quiet, sinister] The centaur has seconds to live. And he uses them for revenge."
+  },
+  {
+   "say": "Keep my *blood.* If he ever stops loving you, put it on his *clothes.*",
+   "sprich": "[whispers] Keep my blood. If he ever stops loving you... put it on his clothes."
+  },
+  {
+   "say": "She should have told him. She *hides* it. For *years.*",
+   "sprich": "[serious] She should have told him. She hides it. For years."
+  },
+  {
+   "say": "Then Hercules wins one more war. And he sends home a *younger* woman.",
+   "sprich": "Then Hercules wins one more war. And he sends home... a younger woman."
+  },
+  {
+   "say": "So she opens the *jar.*",
+   "sprich": "[quiet] So she opens the jar."
+  },
+  {
+   "say": "She thinks it's a love *charm.* She rubs it into a white robe, and sends it to him, as a *gift.*",
+   "sprich": "[tender, sad] She thinks it's a love charm. She rubs it into a white robe, and sends it to him, as a gift."
+  },
+  {
+   "say": "He puts it on. He steps up to the altar fire. The robe gets *warm.*",
+   "sprich": "[slowly, tense] He puts it on. He steps up to the altar fire. The robe gets warm."
+  },
+  {
+   "say": "And after all those years, the monster *wakes* up.",
+   "sprich": "[whispers] And after all those years... the monster wakes up.",
+   "boom": [
+    7
+   ],
+   "stille": [
+    7
+   ]
+  },
+  {
+   "say": "He tries to tear it off. His *skin* comes with it.",
+   "sprich": "[intense, fast] He tries to tear it off. His skin comes with it.",
+   "whoosh": true
+  },
+  {
+   "say": "No lion could kill him. No army could. And he is dying from a *shirt.*",
+   "sprich": "[stunned] No lion could kill him. No army could. And he is dying... from a shirt."
+  },
+  {
+   "say": "So he builds his own funeral fire. He lies down on it, and begs his friends to *light* it. Nobody *can.*",
+   "sprich": "[sad, quiet] So he builds his own funeral fire. He lies down on it, and begs his friends to light it. [pause] Nobody can."
+  },
+  {
+   "say": "Finally, one man *does.* And Hercules gives him a present. His bow. And the *arrows.*",
+   "sprich": "Finally, one man does. And Hercules gives him a present. His bow. [pause] And the arrows."
+  },
+  {
+   "say": "The gods lift Hercules up to *heaven.* The arrows stay down *here.*",
+   "sprich": "[awe] The gods lift Hercules up to heaven. [low, dangerous] The arrows stay down here."
+  },
+  {
+   "say": "Years later, that man shoots one at a prince, in a city called *Troy.*",
+   "sprich": "Years later, that man shoots one at a prince, in a city called Troy.",
+   "boom": [
+    13
+   ]
+  },
+  {
+   "say": "The Hydra was *still* killing.",
+   "sprich": "[whispers, slowly] The Hydra... was still killing.",
+   "stille": [
+    3
+   ]
+  }
+ ]
+}
