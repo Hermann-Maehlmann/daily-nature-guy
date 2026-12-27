@@ -1,0 +1,176 @@
+{
+ "titel": "How do you kill a monster you can't look at? (Perseus and Medusa)",
+ "quelle": "Apollodorus, Library 2.4.1-4; Ovid, Metamorphoses 4.604-5.249; Pausanias 2.16.3; Pliny NH 5.69; Britannica (Algol)",
+ "atempo": 1.08,
+ "region_bbox": [
+  -16,
+  24,
+  42,
+  48
+ ],
+ "beats": [
+  {
+   "say": "One look turns you to *stone.* Nobody survives. He took her *head.* How?",
+   "boom": [
+    0,
+    7,
+    10
+   ]
+  },
+  {
+   "say": "In the Greek myth, this is *Perseus.* As a baby, his own grandfather threw him into the *sea.*",
+   "boom": [
+    15
+   ]
+  },
+  {
+   "say": "Because an oracle had warned the old king: your daughter's son will *kill* you.",
+   "boom": [
+    12
+   ]
+  },
+  {
+   "say": "But the chest floats. Mother and son wash up on a tiny *island.*"
+  },
+  {
+   "say": "Years later, the king there wants his *mother.* And Perseus is in the *way.*"
+  },
+  {
+   "say": "So he sends him off to *die.* Bring me the head of *Medusa.*",
+   "boom": [
+    12
+   ]
+  },
+  {
+   "say": "The *problem?* Snakes for hair. Tusks like a *boar.* And whoever sees her face turns to *stone.*",
+   "boom": [
+    1,
+    16
+   ]
+  },
+  {
+   "say": "But two gods pick his side. *Athena* guides him. *Hermes* hands him a blade."
+  },
+  {
+   "say": "First stop: three old sisters, who share one *eye* and one *tooth.*"
+  },
+  {
+   "say": "They pass the eye around. And in that moment, all three are *blind.* He *grabs* it.",
+   "boom": [
+    14
+   ]
+  },
+  {
+   "say": "Want it back? Then *talk.* And they tell him where to find the *nymphs.*"
+  },
+  {
+   "say": "The nymphs give him three things. Winged *sandals.* A magic *bag.* And a cap that makes him *invisible.*",
+   "boom": [
+    7,
+    10,
+    17
+   ]
+  },
+  {
+   "say": "Now he flies to the edge of the *world.* All around him: people and animals, frozen in *stone.*"
+  },
+  {
+   "say": "Three Gorgons lie there, *asleep.* Only one of them can *die.* Medusa.",
+   "boom": [
+    10
+   ]
+  },
+  {
+   "say": "So how do you kill what you can't *look* at? You look at your *shield.*"
+  },
+  {
+   "say": "He turns his face away, finds her reflection in the bronze, and *strikes.*",
+   "boom": [
+    12
+   ]
+  },
+  {
+   "say": "And out of her neck leaps a winged horse. *Pegasus.*",
+   "boom": [
+    9
+   ]
+  },
+  {
+   "say": "Her sisters wake up, and *hunt* him. But they can't catch what they can't *see.*"
+  },
+  {
+   "say": "He made it out. And now he carries the deadliest *weapon* in the world."
+  },
+  {
+   "say": "On the way home, he sees a princess, chained to a *rock.* *Andromeda.*"
+  },
+  {
+   "say": "Her mother had bragged she was more beautiful than the *sea nymphs.* So the sea sent a *monster.*",
+   "boom": [
+    17
+   ]
+  },
+  {
+   "say": "Perseus dives out of the sky, and *kills* it.",
+   "boom": [
+    7
+   ]
+  },
+  {
+   "say": "At the wedding, her jealous ex storms in with an *army.* Perseus opens the *bag.*"
+  },
+  {
+   "say": "Ovid counts two *hundred* men, turned to *stone.*",
+   "sprich": "Ovid counts two *hundred* men, turned to *stone.*",
+   "boom": [
+    7
+   ]
+  },
+  {
+   "say": "Then he goes *home.* His mother is hiding at an altar. From the *king.*"
+  },
+  {
+   "say": "The king calls him a *liar.* So Perseus *shows* him.",
+   "boom": [
+    8
+   ]
+  },
+  {
+   "say": "But remember the *oracle?*",
+   "boom": [
+    3
+   ]
+  },
+  {
+   "say": "His grandfather hears that he's coming, and *runs.* To another city."
+  },
+  {
+   "say": "That city holds games. A young man throws a *discus.* It hits an old man, and *kills* him.",
+   "boom": [
+    16
+   ]
+  },
+  {
+   "say": "The thrower was *Perseus.* The old man was his *grandfather.*",
+   "boom": [
+    3,
+    8
+   ]
+  },
+  {
+   "say": "Ashamed, he leaves his city to another, and founds a new one: *Mycenae.* Its walls are still *standing.*"
+  },
+  {
+   "say": "And Medusa? Look up, at the constellation *Perseus.* In his hand, he holds her *head.*"
+  },
+  {
+   "say": "One star in it is called *Algol*, the demon. About every three days, it *blinks.*",
+   "boom": [
+    13
+   ]
+  },
+  {
+   "say": "Go on. *Look* at her."
+  }
+ ]
+}

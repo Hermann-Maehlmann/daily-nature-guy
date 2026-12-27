@@ -1,0 +1,216 @@
+{
+ "titel": "How did one man finish 12 impossible tasks? (Hercules)",
+ "quelle": "Apollodorus, Library 2.4.12-2.5.12, 2.7.6-7; Diodorus 4.38-39; Britannica (Heracles; Pillars of Heracles); Met Museum (Labors of Herakles)",
+ "atempo": 1.12,
+ "region_bbox": [
+  -16,
+  24,
+  42,
+  48
+ ],
+ "beats": [
+  {
+   "say": "Ten impossible tasks. No help allowed. He finished *twelve.* How?",
+   "boom": [
+    0,
+    3,
+    8
+   ]
+  },
+  {
+   "say": "In the Greek myth, this is *Hercules.* A son of Zeus. The strongest man *alive.*",
+   "boom": [
+    13
+   ]
+  },
+  {
+   "say": "But Hera, the wife of Zeus, *hates* him. She drives him *mad.* And he kills his own *children.*",
+   "boom": [
+    17
+   ]
+  },
+  {
+   "say": "When his mind clears, he asks the *oracle:* how can I make up for this?"
+  },
+  {
+   "say": "Serve a king for twelve years. Do his ten *tasks.* And you will become *immortal.*"
+  },
+  {
+   "say": "The *problem?* That king *fears* him. So he picks tasks that should *kill* him.",
+   "boom": [
+    1,
+    12
+   ]
+  },
+  {
+   "say": "Task one. A lion, with skin no arrow can *pierce.*",
+   "boom": [
+    9
+   ]
+  },
+  {
+   "say": "So he blocks one end of its cave, walks in the other, and *strangles* it.",
+   "boom": [
+    13
+   ]
+  },
+  {
+   "say": "From then on, he wears its skin like *armor.*"
+  },
+  {
+   "say": "Task two. The *Hydra.* Nine heads. Cut off one, and *two* grow back.",
+   "boom": [
+    2,
+    10
+   ]
+  },
+  {
+   "say": "So his nephew burns every neck shut with *fire.* The last head can't die. So he *buries* it.",
+   "boom": [
+    8,
+    16
+   ]
+  },
+  {
+   "say": "Then he dips his arrows in its *poison.* Remember *that.*",
+   "boom": [
+    7
+   ]
+  },
+  {
+   "say": "And the king? He says: your nephew helped. That one doesn't *count.*",
+   "boom": [
+    11
+   ]
+  },
+  {
+   "say": "Next, a deer with golden horns. He chases it for a whole *year.*"
+  },
+  {
+   "say": "Then a giant boar. He carries it home *alive.* And the king hides in a *jar.*",
+   "boom": [
+    14
+   ]
+  },
+  {
+   "say": "Task five. Clean out Greece's filthiest *stables.* In one *day.*"
+  },
+  {
+   "say": "He never touches a shovel. He turns two *rivers* straight *through* them.",
+   "boom": [
+    8
+   ]
+  },
+  {
+   "say": "Brilliant. But he had asked for *payment.* So that one doesn't count *either.*",
+   "boom": [
+    12
+   ]
+  },
+  {
+   "say": "And that was the *easy* half. Now they send him far from *home.*"
+  },
+  {
+   "say": "A swarm of deadly birds. A raging bull from *Crete.* Horses that eat *people.*",
+   "boom": [
+    4,
+    9,
+    13
+   ]
+  },
+  {
+   "say": "The belt of the *Amazon* queen."
+  },
+  {
+   "say": "Then, the edge of the *world.* A giant with three *bodies*, guarding red *cattle.*",
+   "boom": [
+    10
+   ]
+  },
+  {
+   "say": "On the way, he sets up two *pillars.* Today, we call that place *Gibraltar.*",
+   "boom": [
+    7
+   ]
+  },
+  {
+   "say": "That's ten. No, says the king. *Eight.* Two *more.*",
+   "boom": [
+    6,
+    8
+   ]
+  },
+  {
+   "say": "Golden *apples.* Only Atlas can reach them. But he is holding up the *sky.*"
+  },
+  {
+   "say": "So Hercules holds it for him. And Atlas comes back, and says: *you* keep it.",
+   "boom": [
+    12
+   ]
+  },
+  {
+   "say": "Sure, says Hercules. Just hold it, while I find a *cushion.* And he *leaves.*",
+   "boom": [
+    13
+   ]
+  },
+  {
+   "say": "One task left. Go down to the *dead*, and bring back their guard *dog.*",
+   "boom": [
+    7
+   ]
+  },
+  {
+   "say": "Cerberus. Three *heads.* The god of the dead says: take him. But no *weapons.*",
+   "boom": [
+    0,
+    13
+   ]
+  },
+  {
+   "say": "So he grabs it by the necks, and squeezes, until it gives *up.*",
+   "boom": [
+    12
+   ]
+  },
+  {
+   "say": "Twelve tasks. He is *free.*",
+   "boom": [
+    4
+   ]
+  },
+  {
+   "say": "But remember the *poison?* Years later, he shoots a centaur with one of those *arrows.*",
+   "boom": [
+    3,
+    14
+   ]
+  },
+  {
+   "say": "Dying, it whispers to his wife: keep my *blood.* It's a love *charm.*"
+  },
+  {
+   "say": "She believes it. She rubs it into his *robe.* And it burns him *alive.*",
+   "boom": [
+    12
+   ]
+  },
+  {
+   "say": "No monster ever killed him. Task *two* did. The one that didn't *count.*",
+   "boom": [
+    6,
+    11
+   ]
+  },
+  {
+   "say": "He climbs onto his own *pyre.* And the myth says, Zeus lifts him up to the *gods.*"
+  },
+  {
+   "say": "Immortal. Just as *promised.* For ten impossible tasks.",
+   "boom": [
+    0
+   ]
+  }
+ ]
+}

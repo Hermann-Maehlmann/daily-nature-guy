@@ -1,0 +1,112 @@
+{
+ "titel": "How did 3 Roman legions vanish in a forest? (Teutoburg Forest, AD 9)",
+ "quelle": "Cassius Dio 56.18-22; Velleius Paterculus 2.117-119; Tacitus, Annals 1.55-62, 2.88; Suetonius, Augustus 23; Kalkriese: THGA/Luettmann 29.01.2026 (Legion XIX, kein endgueltiger Beweis)",
+ "atempo": 1.1,
+ "region_bbox": [
+  0,
+  45,
+  20,
+  58
+ ],
+ "beats": [
+  {
+   "say": "Three Roman legions enter a *forest.* Four days later, there are *none.* How?",
+   "boom": [
+    0,
+    5,
+    10
+   ]
+  },
+  {
+   "say": "One man wants Rome *out* of Germany. And he dines with the Roman *general.*"
+  },
+  {
+   "say": "*Arminius* is a German prince, but also an *officer* in Rome's own army."
+  },
+  {
+   "say": "The *problem?* Around 15,000 Roman soldiers. In open battle, their wall of shields is almost *unbeatable.*",
+   "boom": [
+    1
+   ],
+   "sprich": "The *problem?* Around fifteen thousand Roman soldiers. In open battle, their wall of shields is almost *unbeatable.*"
+  },
+  {
+   "say": "So he needs them in the *wrong place.*"
+  },
+  {
+   "say": "First move: the *lie.* News arrives of a *revolt*, far away.",
+   "boom": [
+    3
+   ]
+  },
+  {
+   "say": "Another German chief warns: it's a *trap*, put him in *chains!*"
+  },
+  {
+   "say": "But the general, *Varus*, trusts his friend, and *marches.*"
+  },
+  {
+   "say": "Second move: the *forest.* With no real road, they cut down trees to get through. The column stretches for *miles.*",
+   "boom": [
+    3
+   ]
+  },
+  {
+   "say": "Arminius rides off to bring *help*, he says. He comes back with an *army.*",
+   "boom": [
+    13
+   ]
+  },
+  {
+   "say": "Spears fly from *every side.* Between the trees, the Romans can't form their *wall.*",
+   "boom": [
+    0
+   ]
+  },
+  {
+   "say": "They burn their own *wagons* and push on. The attacks don't *stop.*"
+  },
+  {
+   "say": "Third move: *no escape.* Every day, more tribes join the hunt for *plunder.*",
+   "boom": [
+    2
+   ]
+  },
+  {
+   "say": "On day four, says Cassius Dio, a *storm* hits. Soaked shields. *Useless* bows.",
+   "boom": [
+    8
+   ]
+  },
+  {
+   "say": "Varus falls on his own *sword.* Three legions are *gone.*",
+   "boom": [
+    5,
+    8
+   ]
+  },
+  {
+   "say": "In Rome, Emperor *Augustus* bangs his head on a door: Varus, give me back my *legions!*"
+  },
+  {
+   "say": "Six years later, a Roman army finds *bones* in heaps, and skulls nailed to *trees.*"
+  },
+  {
+   "say": "Rome never *catches* Arminius. His own *relatives* kill him."
+  },
+  {
+   "say": "And the legion numbers 17, 18 and 19 are *never* used again.",
+   "boom": [
+    9
+   ],
+   "sprich": "And the legion numbers seventeen, eighteen and nineteen are *never* used again."
+  },
+  {
+   "say": "But in 2026, scientists matched metal from a German field to the *19th* legion.",
+   "sprich": "But in twenty twenty-six, scientists matched metal from a German field to the *nineteenth* legion."
+  },
+  {
+   "say": "It is not final proof. But the forest may be giving them *back.*"
+  }
+ ]
+}

@@ -183,125 +183,130 @@
     }
   },
   "auswertung": {
-    "stand": "2026-12-20T18:50+00:00",
-    "tiktok_median": 669.0,
-    "youtube_median": 1093.0,
+    "stand": "2026-12-27T18:53+00:00",
+    "tiktok_median": 736.5,
+    "youtube_median": 1039.0,
     "youtube_weggewischt_median": 38.9,
     "tiktok_kategorien": [
       {
-        "kategorie": "exotisch",
+        "kategorie": "sage",
         "videos": 5,
-        "median": 682.0
+        "median": 777.0
       },
       {
-        "kategorie": "haus-kueche",
-        "videos": 1,
-        "median": 677.0
-      },
-      {
-        "kategorie": "garten",
-        "videos": 2,
-        "median": 646.0
-      },
-      {
-        "kategorie": "haustier",
-        "videos": 2,
-        "median": 345.5
+        "kategorie": "raetsel",
+        "videos": 11,
+        "median": 708.0
       }
     ],
     "tiktok_formate": [
       {
-        "format": "comedy",
-        "videos": 10,
-        "median": 669.0
+        "format": "karte-v1",
+        "videos": 13,
+        "median": 769.0
+      },
+      {
+        "format": "buch-v3",
+        "videos": 3,
+        "median": 703.0
       }
     ],
     "youtube_kategorien": [
       {
-        "kategorie": "haustier",
-        "videos": 6,
-        "median": 1225.0
+        "kategorie": "sage",
+        "videos": 2,
+        "median": 1543.5
       },
       {
-        "kategorie": "garten",
-        "videos": 3,
-        "median": 1093.0
+        "kategorie": "haustier",
+        "videos": 2,
+        "median": 1358.0
       },
       {
         "kategorie": "haus-kueche",
+        "videos": 1,
+        "median": 1087.0
+      },
+      {
+        "kategorie": "garten",
         "videos": 2,
-        "median": 1075.5
+        "median": 1066.0
+      },
+      {
+        "kategorie": "raetsel",
+        "videos": 8,
+        "median": 267.5
       }
     ],
     "tiktok_top": [
       {
-        "titel": "Flamingos Are NOT Born Pink",
-        "views": 702.0,
-        "kategorie": "exotisch"
+        "titel": "How Alexander took an island with no navy",
+        "views": 4933.0,
+        "kategorie": "raetsel"
       },
       {
-        "titel": "Why Do Sloths Risk Death Just To Poop?",
-        "views": 688.0,
-        "kategorie": "exotisch"
+        "titel": "How Caesar besieged a city while being besieged (Alesia, 52 BC)",
+        "views": 1197.0,
+        "kategorie": "raetsel"
       },
       {
-        "titel": "Zoo Poison Frogs Have Zero Poison",
-        "views": 682.0,
-        "kategorie": "exotisch"
+        "titel": "How did a wooden horse end a 10-year war? (The Trojan Horse)",
+        "views": 798.0,
+        "kategorie": "sage"
       },
       {
-        "titel": "Why Your Non-Stick Pan Can Kill Your Budgie",
-        "views": 677.0,
-        "kategorie": "haus-kueche"
+        "titel": "How did 50 heroes steal the Golden Fleece? (Jason and the Argonauts)",
+        "views": 790.0,
+        "kategorie": "sage"
       },
       {
-        "titel": "Why Do Vampire Bats Share Their Blood Dinner?",
-        "views": 670.0,
-        "kategorie": "exotisch"
+        "titel": "How did one man need 10 years to sail home? (The Odyssey)",
+        "views": 777.0,
+        "kategorie": "sage"
       }
     ],
     "tiktok_flop": [
       {
-        "titel": "Your Bearded Dragon's Night Lamp Ruins His Sleep",
-        "views": 66.0,
-        "kategorie": "haustier"
+        "titel": "How 7,000 Greeks held off Persia for 3 days",
+        "views": 239.0,
+        "kategorie": "raetsel"
       },
       {
-        "titel": "Your Empty Nest Box Is A Winter Hotel",
-        "views": 624.0,
-        "kategorie": "garten"
+        "titel": "Cleopatra: The Last Queen of Egypt",
+        "views": 240.0,
+        "kategorie": "raetsel"
       },
       {
-        "titel": "Your Poinsettia Won't Kill Your Cat",
-        "views": 625.0,
-        "kategorie": "haustier"
+        "titel": "How did one old man hold off Rome for two years? (Syracuse and Archimedes, 214-212 BC)",
+        "views": 688.0,
+        "kategorie": "raetsel"
       }
     ]
   },
   "lernregeln": [
     {
-      "regel": "Geschichte: Kartenformat (Strategie-Rätsel) bleibt Standard, Buch-Look nicht zurückholen.",
-      "beleg": "YouTube Karte: Thermopylae 385 Aufrufe/Ø 47 s, Konstantinopel 166/43 s vs. Buch: Hannibal 44/22 s, Caesar 81/28 s, Cleopatra 55/30 s. TikTok Karte Median 763 (4 Videos) vs. Buch 701 (3).",
+      "regel": "Rätsel als Falle erzählen: Hook = Eingeschlossene/Unterlegene mit zwei harten Zahlen gegeneinander oder 'Zero/No', Ausweg sichtbar auf der Karte. Einkesselung/Belagerung an Land vor Seeschlachten. Beleg stützt sich auf Like-Quote, nicht auf Aufrufe.",
+      "beleg": "Like-Quote: Teutoburg 3,0 %, Cannae 2,7 %, Alesia 2,3 % (1.197 Aufrufe), Tyros 3,1 % (4.933) vs. Salamis 1,1 %, Konstantinopel 1,4 %, Syrakus 1,5 %.",
+      "seit": "2026-12-27"
+    },
+    {
+      "regel": "Geschichte: Kartenformat bleibt Standard, Buch-Look nicht zurückholen.",
+      "beleg": "YouTube Karte Median 1.017 (7 Shorts, Ø 43-70 s) vs. Buch 57 (3, Ø 22-30 s); TikTok Karte 769 (13) vs. Buch 703 (3).",
       "seit": "2026-12-20"
     },
     {
-      "regel": "Rätsel-Hook = unmögliche Ausgangslage mit harter Zahl und einem klaren 'Zero/No' (z. B. 'Zero ships', 'no navy'), Lösung muss auf der Karte sichtbar gebaut werden (Damm, Schiffe über Land). Hinweis, keine feste Regel: erst 1 Ausreißer.",
-      "beleg": "Tyros 'An island fortress. 46-meter walls. Zero ships.' 4.833 TikTok-Aufrufe, 149 Likes, 5 Shares (6,8x Median 706); alle anderen 236-767.",
-      "seit": "2026-12-20"
+      "regel": "Länge: Sagen dürfen 120-165 s lang sein, aber höchstens ~430 Wörter und erste Prüfung/Station spätestens bei Sekunde 20. Rätsel weiter 85-100 s (höchstens ~270 Wörter).",
+      "beleg": "Odyssee 165 s = bester Geschichts-Short (2.030, Ø 70 s); TikTok Sagen Median 777 (5) vs. Rätsel seit 20.12. 733 (5). Hercules: 477 Wörter, erste Aufgabe erst bei Sek. 32.",
+      "seit": "2026-12-27"
     },
     {
-      "regel": "Länge 100-165 s ist auf TikTok kein Nachteil; Sagen dürfen lang bleiben. YouTube-Ø-Sehdauer in Sekunden beobachten (Ziel > 45 s).",
-      "beleg": "Odyssee 165 s -> 767 TikTok (2. Platz). YouTube Geschichte Ø 22-47 s bei 74-114 s Länge.",
-      "seit": "2026-12-20"
+      "regel": "Caption (TEST bis 3.1.2027): Schluss mit zwei klaren Lagern statt 'Would you ...?', z. B. 'Team Caesar or Team Vercingetorix?'. Keine Share-Bitte.",
+      "beleg": "'Would you ...?'-Fragen brachten 1 Kommentar bei 9 TikToks (20.-26.12.). Alternative noch unbelegt, am 3.1. vergleichen.",
+      "seit": "2026-12-27"
     },
     {
-      "regel": "Caption endet mit einer 'Would you ...?'-Entscheidungsfrage an den Zuschauer; Share-Bitte höchstens jede zweite Caption.",
-      "beleg": "Alle Geschichts-Captions mit Entscheidungsfrage; Kommentare trotzdem 0-1. Hinweis, kein harter Beleg.",
-      "seit": "2026-12-07"
-    },
-    {
-      "regel": "YouTube: Titel als Suchfrage ('How did ...?'), 1 Short pro Tag um 18:00, Extra-Slots (21:00) nur TikTok. YouTube-Geschichte wird 22.12. separat bewertet (Hermann: eine Woche abwarten).",
-      "beleg": "YouTube-Suche 2.340 Aufrufe in 4 Wochen. Geschichts-Shorts 44-385 vs. Tier-Shorts ~1.000-1.600 (Testpool noch Haustier-Publikum).",
+      "regel": "YouTube: Titel als Suchfrage ('How did ...?'), 1 Short pro Tag, Extra-Slots nur TikTok. Keine Kurzfassungen nötig.",
+      "beleg": "Shorts vom 18.-22.12.: 1.368, 2.030, 1.017, 254, 1.057 (Median 1.057) vs. 13.-17.12. Median 84.",
       "seit": "2026-12-20"
     }
   ]
