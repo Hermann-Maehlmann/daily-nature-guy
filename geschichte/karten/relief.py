@@ -2,11 +2,11 @@
 """Echtes Relief (Land-Schummerung + Meerestiefe) als Kartentextur im Pergament-Look.
   python3 geschichte/karten/relief.py <ordner> lon_min lat_min lon_max lat_max [px_pro_grad=200]
 -> <ordner>/relief.jpg + relief.json {bbox}. Projektion linear in Laenge/Breite (wie pj()).
-Hoehendaten: AWS Terrain Tiles (Terrarium), frei nutzbar."""
-import sys, json, math, io, urllib.request
+Hoehendaten: AWS Terrain Tiles (Terrarium), frei nutzbar. Senken unter 0 m (Jordantal) bleiben Land: Natural Earth sagt, was Meer/See ist."""
+import sys, json, math, io, os, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
-from PIL import Image, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter
 d, x0, y0, x1, y1 = sys.argv[1], *map(float, sys.argv[2:6]); ppd = int(sys.argv[6]) if len(sys.argv) > 6 else 200
 z = min(9, max(4, round(math.log2(ppd * 360 / 256)))); n = 2 ** z
 tx = lambda lon: (lon + 180) / 360 * n
@@ -28,11 +28,28 @@ ix = np.clip(cx.astype(int), 0, E.shape[1] - 2); iy = np.clip(cy.astype(int), 0,
 G = E[np.ix_(iy, ix)] * (1 - fx) * (1 - fy) + E[np.ix_(iy, ix + 1)] * fx * (1 - fy) + E[np.ix_(iy + 1, ix)] * (1 - fx) * fy + E[np.ix_(iy + 1, ix + 1)] * fx * fy; del E
 gy, gx = np.gradient(G); k = ppd / 111000 * 9; gx *= k; gy *= k
 sh = ((-gx * -.6 - gy * -.6 * 1 + .55) / np.sqrt(gx * gx + gy * gy + 1)) / .55   # Licht von oben links, eben = 1
+def maske(datei, ok=lambda e: True):   # Natural-Earth-Polygone im Ausschnitt -> bool-Raster
+    c = f"/tmp/{datei}.geojson"
+    if not os.path.exists(c): urllib.request.urlretrieve(f"https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/{datei}.geojson", c)
+    im = Image.new("1", (wpx, hpx)); dr = ImageDraw.Draw(im); px = lambda r: [((a[0] - x0) / (x1 - x0) * wpx, (y1 - a[1]) / (y1 - y0) * hpx) for a in r]
+    for f in json.load(open(c))["features"]:
+        g = f["geometry"]
+        if not g or not ok(f["properties"]): continue
+        for poly in ([g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]):
+            xs, ys = [a[0] for a in poly[0]], [a[1] for a in poly[0]]
+            if max(xs) < x0 or min(xs) > x1 or max(ys) < y0 or min(ys) > y1: continue
+            dr.polygon(px(poly[0]), fill=1)
+            for loch in poly[1:]: dr.polygon(px(loch), fill=0)
+    return np.asarray(im)
+see = maske("ne_10m_lakes", lambda e: e.get("featurecla") in ("Lake", "Alkaline Lake") and (e.get("scalerank") or 0) <= 6)   # keine Stauseen (zu modern)
+see = see | maske("ne_50m_geography_marine_polys", lambda e: "caspian" in str(e.get("name")).lower())
+festland = ((G > 0) | maske("ne_10m_land")) & ~see
+tiefe = np.where(see, 80, np.maximum(-G, 0))
 def grad(v, st):
     xs = [s[0] for s in st]; return np.stack([np.interp(v, xs, [int(s[1][i:i + 2], 16) for s in st]) for i in (1, 3, 5)], -1).astype(np.float32)
 land = grad(G, [(0, "#e3d3a4"), (150, "#dcc993"), (500, "#cfb27a"), (1100, "#b98f5c"), (1800, "#a0774f"), (2400, "#efe6d2")])
-sea = grad(-G, [(0, "#9cc4c4"), (60, "#7fb0b6"), (250, "#5f97a4"), (900, "#477f91"), (2200, "#33677c"), (4500, "#27536a")])
+sea = grad(tiefe, [(0, "#9cc4c4"), (60, "#7fb0b6"), (250, "#5f97a4"), (900, "#477f91"), (2200, "#33677c"), (4500, "#27536a")])
 sea_i = Image.fromarray(np.clip(sea * np.clip(.75 + .25 * sh, .85, 1.12)[..., None], 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(ppd / 45))
-out = np.where((G > 0)[..., None], land * np.clip(sh, .42, 1.4)[..., None], np.asarray(sea_i).astype(np.float32))
+out = np.where(festland[..., None], land * np.clip(sh, .42, 1.4)[..., None], np.asarray(sea_i).astype(np.float32))
 Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).save(f"{d}/relief.jpg", quality=88)
 json.dump({"bbox": [x0, y0, x1, y1]}, open(f"{d}/relief.json", "w")); print("relief", wpx, hpx, "zoom", z)
