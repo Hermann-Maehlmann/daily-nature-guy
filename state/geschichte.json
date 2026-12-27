@@ -272,5 +272,23 @@
   "musik": "neu (salamis.mp3)",
   "credits": 1762,
   "szenen": "state/geschichte/2026-12-26-salamis/"
+ },
+ {
+  "datum": "2026-12-27",
+  "thema": "Hercules – 12 Labours",
+  "titel": "How did one man finish 12 impossible tasks? (Hercules)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-27T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=2359312799740283987",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7146283641360004364",
+  "youtube_titel": "How Did Hercules Finish the 12 Labours? #shorts",
+  "quelle": "Apollodorus, Library 2.4.12-2.5.12, 2.7.6-7; Diodorus 4.38-39; Britannica; Met Museum",
+  "dauer_s": 160.3,
+  "look": "karte-v1",
+  "look_notiz": "alte Karte, meist randlose Bühnen mit großen Figuren, Aufgaben-Leiste 1-12 (hud)",
+  "stimme": "oliver",
+  "musik": "neu (hercules.mp3)",
+  "credits": 2560,
+  "szenen": "state/geschichte/2026-12-27-hercules/"
  }
 ]
