@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Oliver-Take (EIN mp3 fürs ganze Video) -> voice.wav (etwas schneller) + timing.json (Beat- und Wortzeiten).
 Aufruf: python3 geschichte/karten/stimme.py <ordner> <oliver.mp3>
-<ordner>/script.json: {"atempo": 1.08, "beats": [{"say": "Untertitel mit *Schlüsselwort*", "sprich": "Sprechertext mit [Regie-Tags], Zahlen ausgeschrieben", "boom": [Wortindex,...]}]}
+<ordner>/script.json: {"atempo": 1.1, "pause_max": 0.22, "beats": [{"say": "Untertitel mit *Schlüsselwort*", "sprich": "Sprechertext mit [Regie-Tags], Zahlen ausgeschrieben", "boom": [Wortindex,...]}]}
 timing.json: je Beat start/end (Schnitt in der Pause), t0/t1 (erstes/letztes Wort), words [[Anzeige-Wort, start, ende], ...].
 Danach prüfen: 'Treffer' soll >= 90 % sein."""
 import json, re, sys, difflib, subprocess
@@ -9,7 +9,22 @@ from pathlib import Path
 import numpy as np
 d = Path(sys.argv[1]); mp3 = sys.argv[2]
 spec = json.loads((d / "script.json").read_text()); S = spec["beats"]
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", f"atempo={spec.get('atempo', 1.08)}", "-ar", "48000", "-ac", "1", str(d / "voice.wav")], check=True)
+# Pausen kürzen (Hermann 27.12.2026: "etwas hektischer"): jede Lücke > pause_max Sekunden wird auf pause_max gekürzt, dann atempo
+raw = np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", mp3, "-ac", "1", "-ar", "48000", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
+PM = int(spec.get("pause_max", .22) * 100); h = 480; n = len(raw) // h
+leise = np.sqrt((raw[:n * h].reshape(-1, h) ** 2).mean(1)) < .012
+teile, i, a0 = [], 0, 0
+while i < n:
+    j = i
+    while j < n and leise[j]: j += 1
+    if j - i > PM: teile.append(raw[a0 * h:(i + PM // 2) * h]); a0 = j - (PM - PM // 2)
+    i = max(j, i + 1)
+teile.append(raw[a0 * h:]); F = 240; kurz = teile[0].copy()
+for q in teile[1:]:  # 5 ms Überblendung, damit nichts knackst
+    if min(len(q), len(kurz)) < F: continue
+    r = np.linspace(0, 1, F, dtype=np.float32); kurz = np.concatenate([kurz[:-F], kurz[-F:] * (1 - r) + q[:F] * r, q[F:]])
+print("Pausen gekürzt: %.1f -> %.1f s" % (len(raw) / 48000, len(kurz) / 48000))
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", "48000", "-ac", "1", "-i", "-", "-af", f"atempo={spec.get('atempo', 1.1)}", "-ar", "48000", "-ac", "1", str(d / "voice.wav")], input=kurz.tobytes(), check=True)
 pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(d / "voice.wav"), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
 try:
     from faster_whisper import WhisperModel
@@ -51,3 +66,16 @@ for i, b in enumerate(beats): b["end"] = beats[i + 1]["start"] if i + 1 < len(be
 (d / "timing.json").write_text(json.dumps(beats, indent=0))
 for i, b in enumerate(beats): print(i, "%.2f-%.2f" % (b["start"], b["end"]), " ".join(w[0] for w in b["words"])[:70])
 print("Dauer %.1f s" % beats[-1]["end"])
+# Energie-Check: Hydra-Clip v1 (3,2 Wörter/s, Tonhöhe 104 Hz) war Hermann "sehr ruhig", v2 (3,8 Wörter/s) ist die Messlatte
+def hoehe(x):
+    f = []
+    for i in range(0, len(x) - 1280, 320):
+        w = x[i:i + 1280]
+        if np.sqrt((w ** 2).mean()) < .02: continue
+        w = w - w.mean(); r = np.fft.irfft(np.abs(np.fft.rfft(w, 4096)) ** 2); k = int(np.argmax(r[40:230])) + 40
+        if r[k] > .5 * r[0]: f.append(16000 / k)
+    return float(np.median(f)) if f else 0.0
+x = np.frombuffer(pcm, np.float32); tempo = len(sp) / beats[-1]["t1"]; H = [hoehe(x[int(b["t0"] * 16000):int(b["t1"] * 16000)]) for b in beats]; alle = hoehe(x)
+fehl = [m for ok, m in [(tempo >= 3.4, f"Tempo {tempo:.1f} Wörter/s (mindestens 3,4)"), (alle >= 145, f"Tonhöhe {alle:.0f} Hz (mindestens 145, sonst klingt Oliver zu ruhig)"),
+    (H[0] >= 180, f"Hook-Tonhöhe {H[0]:.0f} Hz (mindestens 180)"), (max(H) >= 1.5 * min(q for q in H if q), "laute und leise Stellen wechseln sich ab")] if not ok]
+print(f"Energie: {tempo:.1f} Wörter/s, Tonhöhe {alle:.0f} Hz, Hook {H[0]:.0f} Hz ->", "OK" if not fehl else "ZU RUHIG: " + "; ".join(fehl)); sys.exit(1 if fehl else 0)
