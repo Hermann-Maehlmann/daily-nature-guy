@@ -9,7 +9,7 @@ out/tk.json = Antwort von getAnalyticsDataByMetrics mit den Metriken
 out/yt.json = Antwort mit
   YTVP02, YTVP17, YTVP06, YTVP08, YTVP09, YTVP11, YTVP12  (genau diese Reihenfolge)
 
-Ordnet jede Zeile einem Eintrag aus state/videos.json zu (TikTok ueber die
+Ordnet jede Zeile einem Eintrag aus state/videos.json oder state/geschichte.json zu (TikTok ueber die
 Sendezeit, YouTube ueber den Titel), gruppiert nach Kategorie, Format und
 Uhrzeit und druckt eine Markdown-Auswertung. Dazu die Wegwisch-Quote aus
 state/swipe.json (von Hand aus YouTube/TikTok Studio, Metricool hat sie nicht). Mit --schreiben wird das
@@ -66,12 +66,25 @@ def _zeit(s):
     return dt.astimezone(timezone.utc)
 
 
+def geschichte_laden():
+    """state/geschichte.json (History Unfolded, seit 13.12.2026) in dieselbe Form wie videos.json bringen.
+    Kategorie: "sage" ([Sage] in geschichte/themen.md) oder "raetsel"; Format = Look (buch-v3, karte-v1 ...)."""
+    pfad = ROOT / "state/geschichte.json"
+    if not pfad.exists():
+        return []
+    themen = ROOT / "geschichte/themen.md"
+    zeilen = themen.read_text(encoding="utf-8").splitlines() if themen.exists() else []
+    sagen = [z for z in zeilen if "[Sage]" in z]
+    return [{**v, "kategorie": "sage" if any(f"**{v['thema']}**" in z for z in sagen) else "raetsel",
+             "format": v.get("look", "unbekannt")} for v in json.loads(pfad.read_text())]
+
+
 def zuordnen_tiktok(rows, videos):
     geplant = []
     for v in videos:
         if v.get("status") != "oeffentlich" or not v.get("geplant_fuer"):
             continue
-        geplant.append((_zeit(v["geplant_fuer"]), v))
+        geplant.append((_zeit(v.get("geplant_fuer_tiktok") or v["geplant_fuer"]), v))
     out = []
     frei = list(geplant)
     for r in sorted(rows, key=lambda r: r[0]):
@@ -175,7 +188,7 @@ def main():
     a = ap.parse_args()
 
     jetzt = datetime.fromisoformat(a.jetzt).astimezone(timezone.utc) if a.jetzt else datetime.now(timezone.utc)
-    videos = json.loads((ROOT / "state/videos.json").read_text())
+    videos = json.loads((ROOT / "state/videos.json").read_text()) + geschichte_laden()
     stat_pfad = ROOT / "state/statistik.json"
     stat = json.loads(stat_pfad.read_text()) if stat_pfad.exists() else {}
     karte = stat.get("kategorien_alt", {})
