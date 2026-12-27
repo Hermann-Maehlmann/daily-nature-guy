@@ -1,0 +1,119 @@
+{
+ "titel": "How did one man escape a maze nobody escaped? (Theseus and the Minotaur)",
+ "quelle": "Plutarch, Theseus 15-22; Apollodorus, Epitome 1.7-10; Catullus 64; Ovid, Metamorphoses 8; Britannica (Minotaur, Knossos, Arthur Evans)",
+ "atempo": 1.08,
+ "region_bbox": [
+  18,
+  34,
+  30,
+  42
+ ],
+ "beats": [
+  {
+   "say": "Athens sent *14* young people into a maze. None of them came back. Then one man walked *out.* How?",
+   "sprich": "Athens sent fourteen young people into a maze. None of them came back. Then one man walked out. How?",
+   "boom": [
+    2,
+    17
+   ]
+  },
+  {
+   "say": "In the myth, as Plutarch tells it, King *Minos* of Crete has beaten Athens in war."
+  },
+  {
+   "say": "His price, every nine years: seven young men and seven young women, shipped to *Crete.*"
+  },
+  {
+   "say": "Under his palace at *Knossos* lies the Labyrinth, built by the inventor *Daedalus.*"
+  },
+  {
+   "say": "And inside lives the *Minotaur.* Half man, half bull. Whoever goes in, it eats.",
+   "boom": [
+    4
+   ]
+  },
+  {
+   "say": "The third time the tribute is due, the king's own son volunteers: *Theseus.*"
+  },
+  {
+   "say": "The ship leaves Athens under a *black sail,* for mourning."
+  },
+  {
+   "say": "His father, King *Aegeus,* makes him promise: if you live, come home under a *white* sail."
+  },
+  {
+   "say": "Problem one: the maze. Its corridors twist so cleverly that *nobody* finds the way out."
+  },
+  {
+   "say": "Problem two: somewhere in the dark, the *Minotaur* is waiting."
+  },
+  {
+   "say": "But in Crete, someone falls in love with Theseus: *Ariadne,* the daughter of King Minos."
+  },
+  {
+   "say": "She gives him something simple. A *ball of thread.*"
+  },
+  {
+   "say": "Tie one end at the door. Unroll it as you go. Then *follow it back.*"
+  },
+  {
+   "say": "Theseus walks into the dark, the thread unwinding behind him."
+  },
+  {
+   "say": "Deep inside, at the heart of the maze, he finds the *beast.*",
+   "boom": [
+    10
+   ]
+  },
+  {
+   "say": "With his bare hands, some say with a sword, he *kills the Minotaur.*",
+   "boom": [
+    11
+   ]
+  },
+  {
+   "say": "Then he follows the thread, turn by turn, back to the *light.*"
+  },
+  {
+   "say": "That night they flee: Theseus, Ariadne, and the *other Athenians.*"
+  },
+  {
+   "say": "And that is where the story turns *cruel.*"
+  },
+  {
+   "say": "On the island of *Naxos,* Theseus sails off and leaves Ariadne behind, asleep on the beach."
+  },
+  {
+   "say": "In the myth, the god *Dionysus* finds her, and makes her his wife."
+  },
+  {
+   "say": "Theseus sails on toward Athens. But he forgets one thing. The *sail.*"
+  },
+  {
+   "say": "On a cliff, old Aegeus watches the sea. He sees a *black sail* coming."
+  },
+  {
+   "say": "Believing his son is dead, he throws himself into the sea.",
+   "boom": [
+    6
+   ]
+  },
+  {
+   "say": "And that, the Greeks said, is why it is called the *Aegean Sea.*"
+  },
+  {
+   "say": "Was there ever a Minotaur? No. But in *1900,* Arthur Evans began digging at Knossos.",
+   "sprich": "Was there ever a Minotaur? No. But in nineteen hundred, Arthur Evans began digging at Knossos."
+  },
+  {
+   "say": "He found a palace so big and tangled, with *over 1,000 rooms,* that it looks like a maze.",
+   "sprich": "He found a palace so big and tangled, with over a thousand rooms, that it looks like a maze."
+  },
+  {
+   "say": "And on its walls: young people, *leaping over bulls.* Maybe the myth remembers something *real.*",
+   "boom": [
+    7
+   ]
+  }
+ ]
+}

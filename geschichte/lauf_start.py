@@ -24,10 +24,19 @@ PAUSE = ROOT / "state" / "PAUSE"
 THEMEN = ROOT / "geschichte" / "themen.md"
 FENSTER = ((13, 0), (14, 59))
 SLOT = "18:00"
+LOOK_TEST_AB, LOOK_TEST_ANZAHL = "2026-12-28", 3  # Hermann 27.12.2026: "Noch 3 Videos testen"
 
 
 def log():
     return json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else []
+
+
+def look_zeile(L):
+    """Look für den heutigen Lauf: v2, bis 3 öffentliche Test-Videos im Logbuch stehen, danach wieder karte-v1."""
+    n = sum(e.get("look") == "look-v2" and e.get("status") == "oeffentlich" and str(e.get("datum", "")) >= LOOK_TEST_AB for e in L)
+    if n < LOOK_TEST_ANZAHL:
+        return f"LOOK: v2 (Test {n + 1} von {LOOK_TEST_ANZAHL}) -> AUTOPILOT.md Abschnitt LOOK v2, im Logbuch look = look-v2"
+    return "LOOK: karte-v1 (Test von Look v2 abgeschlossen, Hermanns Entscheidung abwarten)"
 
 
 def main(argv):
@@ -54,6 +63,7 @@ def main(argv):
         print("SKIP: für heute steht schon ein Video im Logbuch. Sofort beenden, kein Commit."); return 3
 
     print(f"LAUF: Ziel heute {heute} {SLOT} Berlin (TikTok + YouTube Short). Zuerst --sperren, committen, pushen.")
+    print(look_zeile(L))
     print("\nBisherige Geschichten (nie wiederholen):")
     for e in L:
         print(f"  {str(e.get('geplant_fuer',''))[:16]}  {e.get('status','?'):11} {e.get('thema','')} | {e.get('titel','')}")
