@@ -1,0 +1,151 @@
+{
+ "titel": "How did Rome conquer a fortress where nobody fought back? (Masada, AD 73)",
+ "quelle": "Josephus, Jewish War 7.252-406 (penelope.uchicago.edu); Stiebel et al., Journal of Roman Archaeology 2024; UNESCO 1040; Magness, Masada (Princeton 2019); Britannica",
+ "atempo": 1.1,
+ "pause_max": 0.22,
+ "irrsinn": "8.000 Römer stürmen eine Festung und niemand ist mehr da",
+ "faden": "Wasser (leuchtet türkis): Becken -> Zisternen -> Kanal unter dem Boden -> rettet die einzigen Zeugen",
+ "frage": "Wo sind fast 1.000 Menschen hin, und wer versteckt sich unter dem Boden?",
+ "einsatz": "Fast 1.000 Menschen, darunter Kinder: Tod oder Sklaverei",
+ "fehler_beat": 12,
+ "wende_beat": 15,
+ "erklaerung_beat": 18,
+ "payoff_beat": 25,
+ "beats": [
+  {
+   "say": "8,000 Romans storm a fortress. *Nobody* fights back!",
+   "sprich": "[shocked, urgent] Eight thousand Romans storm a fortress. NOBODY fights back!",
+   "boom": [
+    5
+   ]
+  },
+  {
+   "say": "No arrows. No screams. Just *fire,* and total *silence!*",
+   "sprich": "[breathless, disbelieving] No arrows. No screams. Just FIRE, and total silence!"
+  },
+  {
+   "say": "The storerooms are still *full!*",
+   "sprich": "[panicked, fast] The storerooms are still FULL!"
+  },
+  {
+   "say": "Last night, almost a *thousand* people lived here!",
+   "sprich": "[urgent] Last night, almost a THOUSAND people lived here!"
+  },
+  {
+   "say": "So where did they go? And who is hiding under the *floor?*",
+   "sprich": "[excited, curious] So where did they GO? [tense, nervous] And who is hiding under the FLOOR?"
+  },
+  {
+   "say": "Go back. A desert cliff, higher than the *Eiffel Tower!* And on top? A *swimming pool!*",
+   "sprich": "[excited, fast] Go back. A desert cliff, higher than the EIFFEL TOWER! And on top? A swimming pool!",
+   "whoosh": true
+  },
+  {
+   "say": "King Herod carved giant *water tanks* up here. One good rain, and a thousand people can drink for *years!*",
+   "sprich": "[excited, fast] King Herod carved giant WATER TANKS up here. One good rain, and a thousand people can drink for YEARS!"
+  },
+  {
+   "say": "So the last rebels against Rome hide here. With their *children.*",
+   "sprich": "[fast, tense] So the last rebels against Rome hide here. With their CHILDREN."
+  },
+  {
+   "say": "Rome can't wait them out. So it walls in the whole *mountain!*",
+   "sprich": "[intense] Rome can't wait them out. So it walls in the WHOLE mountain!"
+  },
+  {
+   "say": "Then it builds a *ramp,* straight up to the *wall!*",
+   "sprich": "[building, faster] Then it builds a RAMP, straight up to the wall!"
+  },
+  {
+   "say": "An *iron* tower! A giant ram! The wall *breaks!*",
+   "sprich": "[shouting] An iron tower! A giant ram! The wall BREAKS!",
+   "boom": [
+    8
+   ]
+  },
+  {
+   "say": "But behind it? A *second* wall! Wood and earth. Every hit only makes it *stronger!*",
+   "sprich": "[disbelieving, fast] But behind it? A SECOND wall! Wood and earth. Every hit only makes it STRONGER!"
+  },
+  {
+   "say": "It's brilliant! And it's the mistake that *kills* them. Because wood *burns!*",
+   "sprich": "[excited] It's brilliant! [alarmed] And it's the mistake that KILLS them. Because wood BURNS!",
+   "stille": [
+    10
+   ]
+  },
+  {
+   "say": "The Romans throw torches. The wall goes up in *flames!* But then, the *wind* turns!",
+   "sprich": "[frantic, faster] The Romans throw torches. The wall goes up in FLAMES! But then, the WIND turns!",
+   "whoosh": true
+  },
+  {
+   "say": "The fire blows back at *Rome!* Their machines are about to burn! The rebels are *winning!*",
+   "sprich": "[shouting] The fire blows back at ROME! Their machines are about to burn! The rebels are WINNING!"
+  },
+  {
+   "say": "And the wind turns *again.* Their last wall is *gone!*",
+   "sprich": "[alarmed, fast] And the wind turns AGAIN! Their last wall is GONE!"
+  },
+  {
+   "say": "It's evening. Rome posts guards, and waits for *sunrise.*",
+   "sprich": "[tense, building] It's evening. Rome posts guards, and waits for sunrise."
+  },
+  {
+   "say": "Eleazar, the rebel leader, knows what's coming. Death, or *chains!*",
+   "sprich": "[urgent] Eleazar, the rebel leader, knows what's coming. Death, or CHAINS!"
+  },
+  {
+   "say": "So that night, he talks them into something *terrible.* Nobody will be taken *alive.*",
+   "sprich": "[raspy, urgent whisper] So that night, he talks them into something terrible. Nobody will be taken alive.",
+   "stille": [
+    8
+   ]
+  },
+  {
+   "say": "But leave the *food,* he says. Let Rome see we were never *starving!*",
+   "sprich": "[intense] But leave the FOOD, he says. Let Rome see we were never STARVING!"
+  },
+  {
+   "say": "Sunrise! The Romans charge in, ready for *battle!*",
+   "sprich": "[shouting, fast] Sunrise! The Romans charge in, ready for BATTLE!",
+   "boom": [
+    0
+   ]
+  },
+  {
+   "say": "*Nothing.* 960 people, *gone.*",
+   "sprich": "[shocked, low] Nothing. Nine hundred and sixty people, gone.",
+   "stille": [
+    0
+   ]
+  },
+  {
+   "say": "They shout. And something moves, under the *ground!*",
+   "sprich": "[tense, nervous] They shout. [alarmed] And something MOVES, under the ground!"
+  },
+  {
+   "say": "Two women! *Five* children! Hidden in the tunnels that carried the *water!*",
+   "sprich": "[amazed, fast] Two women! FIVE children! Hidden in the tunnels that carried the WATER!"
+  },
+  {
+   "say": "They tell the Romans *everything!* That's how we know this story!",
+   "sprich": "[excited, fast] They tell the Romans EVERYTHING! That's how we know this story!"
+  },
+  {
+   "say": "Or do we? One man wrote it down. A rebel general, who had *switched sides* to *Rome!*",
+   "sprich": "[suspicious, fast] Or DO we? One man wrote it down. A rebel general, who had SWITCHED SIDES to Rome!"
+  },
+  {
+   "say": "Today, the ramp is *still* there! But some historians doubt it ended like *this!*",
+   "sprich": "[intense, fast] Today, the ramp is STILL there! But some historians doubt it ended like this!"
+  },
+  {
+   "say": "And up there, *nobody* was left to *argue!*",
+   "sprich": "[intense, low] And up there, NOBODY was left to argue!",
+   "stille": [
+    3
+   ]
+  }
+ ]
+}

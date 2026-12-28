@@ -292,5 +292,23 @@
   "musik": "neu (hercules.mp3)",
   "credits": 2560,
   "szenen": "state/geschichte/2026-12-27-hercules/"
+ },
+ {
+  "datum": "2026-12-28",
+  "thema": "Masada",
+  "titel": "How did Rome conquer a fortress where nobody fought back? (Masada, AD 73)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-28T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5424255421565914882",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2541827159736236463",
+  "youtube_titel": "How Did Rome Capture Masada? #shorts",
+  "quelle": "Josephus, Jewish War 7.252-406; Journal of Roman Archaeology 2024; UNESCO 1040; Magness (Princeton 2019)",
+  "dauer_s": 91.8,
+  "erzaehlung": "faden-v1",
+  "look": "look-v2",
+  "stimme": "oliver",
+  "musik": "masada.mp3 (neu)",
+  "credits": 1916,
+  "szenen": "state/geschichte/2026-12-28-masada"
  }
 ]
