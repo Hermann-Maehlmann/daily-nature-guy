@@ -1,7 +1,7 @@
 {
  "titel": "The shirt that ate Hercules alive",
  "quelle": "Apollodorus, Library 2.5.2, 2.7.6-7; Epitome 5.8; Sophocles, Trachiniae; Diodorus 4.38; Hyginus, Fabulae 30; Britannica (Philoctetes)",
- "atempo": 1.1,
+ "atempo": 1.14,
  "pause_max": 0.22,
  "irrsinn": "Ein Hemd frisst den stärksten Mann der Welt bei lebendigem Leib",
  "faden": "Das Gift der Hydra: Hemd <- Krug <- Zentaur <- Pfeile <- Hydra (leuchtet in jeder Szene grün)",
@@ -15,23 +15,51 @@
   {
    "say": "A shirt is eating Hercules *alive!*",
    "sprich": "[shocked, urgent] A shirt is eating Hercules ALIVE!",
-   "boom": [
-    5
+   "sfx": [
+    [
+     "biss",
+     "eating",
+     1.1
+    ],
+    [
+     "schreck",
+     "alive",
+     0.8
+    ]
    ]
   },
   {
    "say": "He tries to rip it off. His *skin* comes off with it!",
-   "sprich": "[panicked, fast] He tries to rip it off. His SKIN comes off with it!"
+   "sprich": "[panicked, fast] He tries to rip it off. His SKIN comes off with it!",
+   "sfx": [
+    [
+     "riss",
+     "rip"
+    ]
+   ]
   },
   {
    "say": "No lion could kill him. No army could. And now he's dying from a *shirt?!*",
-   "sprich": "[breathless, disbelieving] No lion could kill him. No army could. And now he's dying from a SHIRT?!"
+   "sprich": "[breathless, disbelieving] No lion could kill him. No army could. And now he's dying from a SHIRT?!",
+   "sfx": [
+    [
+     "bumm",
+     "shirt"
+    ]
+   ]
   },
   {
-   "say": "And the thing inside it? He already *killed* it. *Years* ago!",
-   "sprich": "[intense] And the thing inside it? He already KILLED it. Years ago!",
+   "say": "Because something is *inside* it. Something he *killed. Years* ago!",
+   "sprich": "[intense, hushed] Because something is INSIDE it. Something he KILLED. Years ago!",
    "stille": [
-    7
+    4
+   ],
+   "sfx": [
+    [
+     "herzschlag",
+     "killed",
+     0.7
+    ]
    ]
   },
   {
@@ -41,39 +69,99 @@
   {
    "say": "Go back. A swamp. *Nine* heads. Even its breath is *poison!*",
    "sprich": "[fast, tense] Go back. A swamp. NINE heads. Even its breath is poison!",
-   "whoosh": true
+   "sfx": [
+    [
+     "rueckspulen",
+     "go",
+     0.8
+    ],
+    [
+     "bruellen",
+     "poison",
+     0.6
+    ]
+   ]
   },
   {
    "say": "He cuts one off. *Two* grow back!",
-   "sprich": "[excited] He cuts one off. TWO grow back!"
+   "sprich": "[excited] He cuts one off. TWO grow back!",
+   "sfx": [
+    [
+     "schwert",
+     "cuts"
+    ],
+    [
+     "schleim",
+     "two"
+    ]
+   ]
   },
   {
    "say": "So he cuts faster! Which is the *worst* thing he could do!",
-   "sprich": "[frantic, faster] So he cuts faster! Which is the WORST thing he could do!"
+   "sprich": "[frantic, faster] So he cuts faster! Which is the WORST thing he could do!",
+   "sfx": [
+    [
+     "schwert",
+     "faster"
+    ]
+   ]
   },
   {
    "say": "Then he gets it. The *fire!* He cuts, and his nephew burns the wound shut!",
-   "sprich": "[excited, fast] Then he gets it. The FIRE! He cuts, and his nephew burns the wound shut!"
+   "sprich": "[excited, fast] Then he gets it. The FIRE! He cuts, and his nephew burns the wound shut!",
+   "sfx": [
+    [
+     "feuer",
+     "fire",
+     1.1
+    ]
+   ]
   },
   {
    "say": "One head left. And that one *can't* die. So he buries it *alive!*",
    "sprich": "[tense] One head left. And that one CAN'T die. So he buries it alive!",
-   "whoosh": true
+   "sfx": [
+    [
+     "fels",
+     "buries"
+    ]
+   ]
   },
   {
    "say": "He won! He could just walk *away!*",
    "sprich": "[relieved] He won! He could just walk away!"
   },
   {
-   "say": "Instead, he dips his arrows in its *blood.* And that one mistake *kills* him. He just won't feel it for *years!*",
-   "sprich": "[alarmed] Instead, he dips his arrows in its BLOOD. [intense] And that one mistake kills him. He just won't feel it for years!",
+   "say": "Instead, he dips his arrows in its *blood.* And that mistake? It *kills* him. He just won't feel it for *years!*",
+   "sprich": "[alarmed] Instead, he dips his arrows in its BLOOD. [intense] And that mistake? It KILLS him. He just won't feel it for years!",
    "stille": [
     8
+   ],
+   "sfx": [
+    [
+     "gift",
+     "dips"
+    ],
+    [
+     "riser",
+     "kills"
+    ],
+    [
+     "impact",
+     "kills",
+     0.8
+    ]
    ]
   },
   {
-   "say": "At first, he's *unstoppable!* One scratch from those arrows, and you're *dead!*",
-   "sprich": "[excited, powerful] At first, he's UNSTOPPABLE! One scratch from those arrows, and you're dead!"
+   "say": "At first, he's *unstoppable!* One scratch, and you're *dead!*",
+   "sprich": "[excited, powerful] At first, he's UNSTOPPABLE! One scratch, and you're DEAD!",
+   "sfx": [
+    [
+     "pfeil",
+     "scratch"
+    ]
+   ]
   },
   {
    "say": "He falls in love. Gets *married.*",
@@ -81,13 +169,26 @@
   },
   {
    "say": "Then they reach a river. A *centaur* offers to carry his wife across. And then he *grabs* her!",
-   "sprich": "[tense, building] Then they reach a river. A centaur offers to carry his wife across. [shouting] And then he GRABS her!"
+   "sprich": "[tense, building] Then they reach a river. A centaur offers to carry his wife across. [shouting] And then he GRABS her!",
+   "sfx": [
+    [
+     "schreck",
+     "grabs"
+    ]
+   ]
   },
   {
    "say": "Hercules shoots! One arrow. One of *those* arrows!",
    "sprich": "[urgent] Hercules shoots! One arrow. One of THOSE arrows!",
-   "boom": [
-    1
+   "sfx": [
+    [
+     "pfeil",
+     "arrow"
+    ],
+    [
+     "gift",
+     "those"
+    ]
    ]
   },
   {
@@ -96,41 +197,79 @@
   },
   {
    "say": "Keep my *blood.* If he ever stops loving you, put it on his *clothes.*",
-   "sprich": "[raspy, urgent whisper] Keep my blood. If he ever stops loving you, put it on his clothes."
+   "sprich": "[raspy, urgent whisper] Keep my blood. If he ever stops loving you, put it on his clothes.",
+   "effekt": "geist"
   },
   {
    "say": "Does she tell him? No! She *hides* it. For *years!*",
    "sprich": "[disbelieving, fast] Does she tell him? NO! She hides it. For years!"
   },
   {
-   "say": "Then Hercules wins one more war. And he sends home a *younger* woman!",
-   "sprich": "[gossipy, fast] Then Hercules wins one more war. And he sends home a YOUNGER woman!"
+   "say": "Then Hercules wins a war. And he sends home a *younger* woman!",
+   "sprich": "[gossipy, fast] Then Hercules wins a war. And he sends home a YOUNGER woman!",
+   "sfx": [
+    [
+     "raunen",
+     "younger"
+    ]
+   ]
   },
   {
-   "say": "So she opens the *jar.*",
-   "sprich": "[tense, nervous] So she opens the jar."
+   "say": "So she opens the *jar.* Don't do it!",
+   "sprich": "[tense, nervous] So she opens the jar. [pleading, urgent] DON'T do it!",
+   "sfx": [
+    [
+     "krug",
+     "jar"
+    ]
+   ]
   },
   {
    "say": "She thinks it's a love *charm!* She rubs it into a *shirt,* and sends it to him, as a *gift!*",
    "sprich": "[alarmed, fast] She thinks it's a love charm! She rubs it into a SHIRT, and sends it to him, as a gift!"
   },
   {
-   "say": "He puts it on. He steps up to the altar fire. The shirt gets *warm.*",
-   "sprich": "[tense, building] He puts it on. He steps up to the altar fire. The shirt gets warm..."
+   "say": "Don't put it on. *Don't* put it on! He puts it on. He steps up to the altar fire. The shirt gets *warm.*",
+   "sprich": "[pleading, fast] Don't put it on. DON'T put it on! [horrified] He puts it on. [tense, building] He steps up to the altar fire. The shirt gets warm...",
+   "sfx": [
+    [
+     "herzschlag",
+     "altar"
+    ],
+    [
+     "riser",
+     "warm",
+     0.8
+    ]
+   ]
   },
   {
    "say": "And the monster *wakes* up!",
    "sprich": "[shouting] And the monster WAKES UP!",
-   "boom": [
-    3
-   ],
    "stille": [
     3
+   ],
+   "sfx": [
+    [
+     "impact",
+     "wakes",
+     1.1
+    ],
+    [
+     "bruellen",
+     "up"
+    ]
    ]
   },
   {
    "say": "The Hydra poisoned the *arrow!* The arrow poisoned the *centaur!* And his blood is in the *shirt!*",
-   "sprich": "[excited, very fast] The Hydra poisoned the arrow! The arrow poisoned the centaur! And his blood is in the SHIRT!"
+   "sprich": "[excited, very fast] The Hydra poisoned the arrow! The arrow poisoned the centaur! And his blood is in the SHIRT!",
+   "sfx": [
+    [
+     "biss",
+     "shirt"
+    ]
+   ]
   },
   {
    "say": "It won't come off. So he builds his own funeral fire. He lies down, and begs his friends to *light* it. Nobody *can!*",
@@ -138,17 +277,37 @@
   },
   {
    "say": "Finally, one man *does.* And Hercules gives him a present. His bow. And the *arrows!*",
-   "sprich": "[urgent] Finally, one man does. And Hercules gives him a present. His bow. [alarmed] And the ARROWS!"
+   "sprich": "[urgent] Finally, one man does. And Hercules gives him a present. His bow. [alarmed] And the ARROWS!",
+   "sfx": [
+    [
+     "feuer",
+     "does"
+    ]
+   ]
   },
   {
    "say": "The gods lift Hercules up to *heaven.* The arrows stay down *here!*",
-   "sprich": "[awe] The gods lift Hercules up to heaven. [intense] The arrows stay down HERE!"
+   "sprich": "[awe] The gods lift Hercules up to heaven. [intense] The arrows stay down HERE!",
+   "sfx": [
+    [
+     "chor",
+     "lift"
+    ]
+   ]
   },
   {
    "say": "Years later, that man shoots one at a prince, in a city called *Troy!*",
    "sprich": "[fast, building] Years later, that man shoots one at a prince, in a city called TROY!",
-   "boom": [
-    13
+   "sfx": [
+    [
+     "riser",
+     "troy",
+     0.8
+    ],
+    [
+     "bumm",
+     "troy"
+    ]
    ]
   },
   {
@@ -156,6 +315,13 @@
    "sprich": "[intense, low] The Hydra was STILL killing!",
    "stille": [
     3
+   ],
+   "sfx": [
+    [
+     "bruellen",
+     "still",
+     0.7
+    ]
    ]
   }
  ]

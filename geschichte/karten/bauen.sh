@@ -20,3 +20,5 @@ if [ "$SZ" -ge 45000000 ]; then
   ffmpeg -y -loglevel error -i "$OUT" -c:v libx264 -preset medium -b:v ${VB}k -maxrate ${VB}k -bufsize $((VB*2))k -pix_fmt yuv420p -c:a copy -movflags +faststart "${OUT%.mp4}-klein.mp4" && mv "${OUT%.mp4}-klein.mp4" "$OUT"
   echo "Verkleinert auf $(( $(stat -c %s "$OUT")/1000000 )) MB (${VB}k)"
 fi
+# Versteht man die Stimme trotz Soundeffekten und Musik?
+python3 "$H/../verstehen_check.py" "$OUT" "$D"

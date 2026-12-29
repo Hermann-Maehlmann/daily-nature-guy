@@ -30,6 +30,9 @@ pruefe(len(aufz) <= 3, f"Aufzählung in {len(aufz)} Beats (höchstens 3, sonst i
 kette = [i for i, s in enumerate(rein) if re.match(r"(then|next|after that|and then)\b", s, re.I)]
 pruefe(len(kette) <= 4, f'{len(kette)} Beats beginnen mit "Then/Next" (höchstens 4; besser "But" / "So")')
 pruefe(sum(len(b.get("boom", [])) for b in B) <= 4, "höchstens 4 Booms")
+sfx = [x for b in B for x in b.get("sfx", [])]
+pruefe(len(sfx) >= 12 and len({x[0] for x in sfx}) >= 8, f"{len(sfx)} Soundeffekte, {len({x[0] for x in sfx})} verschiedene (mindestens 12 und 8)")
+pruefe(any(b.get("sfx") for b in B[:1]), "Soundeffekt schon in Beat 0")
 pruefe(sum(len(b.get("stille", [])) for b in B) >= 2, "mindestens 2 Musikpausen (stille)")
 tags = {t.lower() for b in B for t in re.findall(r"\[([^\]]+)\]", b.get("sprich", ""))}
 pruefe(len(tags) >= 6, f"{len(tags)} verschiedene Regie-Tags in sprich (mindestens 6, sonst klingt Oliver eintönig)")
