@@ -10,7 +10,7 @@ def go(n, frames, out, pct=100):
         p = f'{out}/{fr:04d}.jpg'
         if os.path.exists(p): continue
         f(fr / 30); sc.render.filepath = p[:-4] + '.tmp.jpg'; bpy.ops.render.render(write_still=True); os.replace(p[:-4] + '.tmp.jpg', p)
-N = int(END * 30) + 1; wahl = list(S) if len(sys.argv) < 4 or sys.argv[3] == 'alle' else sys.argv[3].split(',')
+N = math.ceil(END * 30 - 1e-6); wahl = list(S) if len(sys.argv) < 4 or sys.argv[3] == 'alle' else sys.argv[3].split(',')
 if sys.argv[2] == 'liste':
     print(','.join(S)); lk = [k for k in range(N) if sum(a <= k / 30 < b for a, b, _ in S.values()) != 1]; print(f'{len(S)} Einstellungen, {N} Bilder;', 'keine Lücken' if not lk else f'FEHLER: {len(lk)} Bilder ohne oder mit doppelter Einstellung, z. B. {[round(k / 30, 2) for k in lk[:8]]} s'); sys.stdout.flush(); os._exit(bool(lk))
 if sys.argv[2] == 'pv':
