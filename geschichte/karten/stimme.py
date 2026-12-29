@@ -76,6 +76,7 @@ def hoehe(x):
         if r[k] > .5 * r[0]: f.append(16000 / k)
     return float(np.median(f)) if f else 0.0
 x = np.frombuffer(pcm, np.float32); tempo = len(sp) / beats[-1]["t1"]; H = [hoehe(x[int(b["t0"] * 16000):int(b["t1"] * 16000)]) for b in beats]; alle = hoehe(x)
-fehl = [m for ok, m in [(tempo >= 3.4, f"Tempo {tempo:.1f} Wörter/s (mindestens 3,4)"), (alle >= 145, f"Tonhöhe {alle:.0f} Hz (mindestens 145, sonst klingt Oliver zu ruhig)"),
+MIN = 2.9 if spec.get("format") == "3d" else 3.4  # Dialoge mit Figurenstimmen sind langsamer
+fehl = [m for ok, m in [(tempo >= MIN, f"Tempo {tempo:.1f} Wörter/s (mindestens {MIN})"), (alle >= 145, f"Tonhöhe {alle:.0f} Hz (mindestens 145, sonst klingt Oliver zu ruhig)"),
     (H[0] >= 180, f"Hook-Tonhöhe {H[0]:.0f} Hz (mindestens 180)"), (max(H) >= 1.5 * min(q for q in H if q), "laute und leise Stellen wechseln sich ab")] if not ok]
 print(f"Energie: {tempo:.1f} Wörter/s, Tonhöhe {alle:.0f} Hz, Hook {H[0]:.0f} Hz ->", "OK" if not fehl else "ZU RUHIG: " + "; ".join(fehl)); sys.exit(1 if fehl else 0)

@@ -328,5 +328,23 @@
   "musik": "neu (Projektordner ki-labor/geschichte-autopilot/musik/gilgamesh.mp3)",
   "credits": 2085,
   "szenen": "state/geschichte/2026-12-29-gilgamesh/"
+ },
+ {
+  "datum": "2026-12-29",
+  "thema": "Hercules – Shirt of the Hydra",
+  "titel": "Hercules, your shirt just bit you",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-29T21:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5991215261711549892",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=702143899934542380",
+  "youtube_titel": "How Did Hercules Die? The Shirt That Bit Back #shorts",
+  "quelle": "Apollodorus, Library 2.5.2, 2.7.5-7; Sophocles, Women of Trachis",
+  "dauer_s": 54.5,
+  "erzaehlung": "du-v1",
+  "look": "3d-spielzeug",
+  "stimme": "oliver",
+  "musik": "ki-labor/geschichte-autopilot/musik/pizzicato.mp3",
+  "credits": 2420,
+  "szenen": "geschichte/3d/vorlagen/hercules/"
  }
 ]

@@ -1,0 +1,289 @@
+{
+ "titel": "Hercules, your shirt just bit you",
+ "quelle": "Apollodorus, Library 2.5.2, 2.7.5-7; Sophocles, Women of Trachis",
+ "format": "3d",
+ "atempo": 1.0,
+ "pause_max": 0.24,
+ "irrsinn": "Das Hemd beißt Hercules und spricht: Es ist die tote Hydra",
+ "erklaerung_beat": 16,
+ "faden": "grünes Hydra-Blut: Pfeil, Krug, Hemd, Sternbild",
+ "frage": "Wie kommt ein totes Monster ins Hemd?",
+ "einsatz": "Hercules verbrennt im eigenen Hemd",
+ "fehler_beat": 4,
+ "wende_beat": 17,
+ "payoff_beat": 24,
+ "tafel": [
+  [
+   "HYDRA",
+   "the largest constellation in the sky",
+   24,
+   "remember"
+  ]
+ ],
+ "beats": [
+  {
+   "say": "You're Hercules. And your shirt just *BIT* you!",
+   "sfx": [
+    [
+     "schreck",
+     "bit",
+     0.9
+    ],
+    [
+     "biss",
+     "bit",
+     1.1
+    ]
+   ],
+   "sprich": "[fast, excited] You're Hercules. And your shirt just BIT you!"
+  },
+  {
+   "say": "You look *down.*",
+   "sprich": "[confused] You look down."
+  },
+  {
+   "say": "Hey, big guy! *Remember* me?",
+   "sprich": "[goofy raspy monster voice, cheerful] Hey, big guy! Remember me?",
+   "farbe": "#8df04a"
+  },
+  {
+   "say": "It's the *HYDRA!* The nine-headed monster you *killed!* Years ago!",
+   "sfx": [
+    [
+     "bruellen",
+     "hydra",
+     0.9
+    ]
+   ],
+   "sprich": "[panicked, fast] It's the HYDRA! The nine-headed monster you killed! YEARS ago!"
+  },
+  {
+   "say": "You dipped your arrows in my *blood,* mate.",
+   "sfx": [
+    [
+     "gift",
+     "dipped"
+    ]
+   ],
+   "sprich": "[goofy raspy monster voice, smug] You dipped your arrows in my blood, mate.",
+   "farbe": "#8df04a"
+  },
+  {
+   "say": "Oh *NO.*",
+   "sfx": [
+    [
+     "bumm",
+     "no"
+    ]
+   ],
+   "stille": [
+    1
+   ],
+   "sprich": "[horrified] Oh NO."
+  },
+  {
+   "say": "Relax! It gets *WORSE!*",
+   "sprich": "[goofy raspy monster voice, delighted] Relax! It gets WORSE!",
+   "farbe": "#8df04a"
+  },
+  {
+   "say": "Go back! A river. You, and your brand new *wife.*",
+   "sfx": [
+    [
+     "rueckspulen",
+     "go",
+     0.8
+    ]
+   ],
+   "sprich": "[fast, storytelling] Go back! A river. You, and your brand new wife."
+  },
+  {
+   "say": "Hop on, lady! I'm basically a *FERRY!*",
+   "sfx": [
+    [
+     "whoosh",
+     "hop",
+     0.7
+    ]
+   ],
+   "sprich": "[silly deep drunk voice, charming] Hop on, lady! I'm basically a FERRY!",
+   "farbe": "#ffa04d"
+  },
+  {
+   "say": "He is *NOT* a ferry! He's *STEALING* her!",
+   "sfx": [
+    [
+     "schreck",
+     "stealing",
+     0.9
+    ]
+   ],
+   "sprich": "[alarmed, fast] He is NOT a ferry! He's STEALING her!"
+  },
+  {
+   "say": "So you *shoot* him! With one of *THOSE* arrows.",
+   "sfx": [
+    [
+     "pfeil",
+     "those"
+    ]
+   ],
+   "sprich": "[urgent] So you shoot him! With one of THOSE arrows."
+  },
+  {
+   "say": "Keep my blood. It's a *love potion.*",
+   "sfx": [
+    [
+     "herzschlag",
+     "keep",
+     0.6
+    ]
+   ],
+   "sprich": "[dying, dramatic whisper] Keep my blood. It's a love potion.",
+   "farbe": "#ffa04d"
+  },
+  {
+   "say": "It is *NOT* a love potion.",
+   "sprich": "[flat, disbelieving] It is NOT a love potion."
+  },
+  {
+   "say": "It's *ME!*",
+   "sfx": [
+    [
+     "schleim",
+     "me"
+    ]
+   ],
+   "sprich": "[goofy raspy monster voice, shouting happily] It's ME!",
+   "farbe": "#8df04a"
+  },
+  {
+   "say": "She hides it for *YEARS.* Then you bring home a *YOUNGER* woman.",
+   "sfx": [
+    [
+     "fels",
+     "hides",
+     0.6
+    ],
+    [
+     "raunen",
+     "younger"
+    ]
+   ],
+   "sprich": "[fast, gossipy] She hides it for YEARS. Then you bring home a YOUNGER woman."
+  },
+  {
+   "say": "Ooh. *Bad* move, mate.",
+   "sprich": "[goofy raspy monster voice, sucking air through teeth] Ooh. Bad move, mate.",
+   "farbe": "#8df04a"
+  },
+  {
+   "say": "Guess what she rubbed into your *SHIRT!*",
+   "sfx": [
+    [
+     "schleim",
+     "rubbed"
+    ]
+   ],
+   "sprich": "[goofy raspy monster voice, delighted] Guess what she rubbed into your SHIRT!",
+   "farbe": "#8df04a"
+  },
+  {
+   "say": "You step up to the fire. The shirt gets *WARM.*",
+   "sfx": [
+    [
+     "feuer",
+     "fire"
+    ],
+    [
+     "riser",
+     "warm",
+     0.8
+    ]
+   ],
+   "sprich": "[tense, building] You step up to the fire. The shirt gets WARM."
+  },
+  {
+   "say": "Good *MORNING!*",
+   "sfx": [
+    [
+     "bruellen",
+     "good",
+     0.5
+    ]
+   ],
+   "sprich": "[goofy raspy monster voice, yawning] Good MORNING!",
+   "farbe": "#8df04a"
+  },
+  {
+   "say": "You pull. It pulls *BACK!*",
+   "sfx": [
+    [
+     "whoosh",
+     "pulls"
+    ],
+    [
+     "impact",
+     "back",
+     0.9
+    ]
+   ],
+   "stille": [
+    3
+   ],
+   "sprich": "[breathless, fast] You pull. It pulls BACK!"
+  },
+  {
+   "say": "It won't come off! So you build your own *FUNERAL* fire!",
+   "sfx": [
+    [
+     "riss",
+     "come",
+     0.8
+    ],
+    [
+     "feuer",
+     "funeral",
+     1.1
+    ]
+   ],
+   "sprich": "[desperate, fast] It won't come off! So you build your own FUNERAL fire!"
+  },
+  {
+   "say": "That's my *BOY!*",
+   "sfx": [
+    [
+     "impact",
+     "that's"
+    ]
+   ],
+   "sprich": "[booming god voice, proud] That's my BOY!",
+   "farbe": "#7fd4ff"
+  },
+  {
+   "say": "Zeus pulls you up to *heaven!* No shirt. No monster. You're finally *SAFE!*",
+   "sfx": [
+    [
+     "chor",
+     "zeus"
+    ]
+   ],
+   "sprich": "[relieved, excited] Zeus pulls you up to heaven! No shirt. No monster. You're finally SAFE!"
+  },
+  {
+   "say": "You look *up.*",
+   "sprich": "[nervous] You look up."
+  },
+  {
+   "say": "Hey, big guy! *Remember* me?",
+   "sfx": [
+    [
+     "bumm",
+     "hey"
+    ]
+   ],
+   "sprich": "[goofy raspy monster voice, cheerful, singing] Hey, big guy! Remember me?",
+   "farbe": "#8df04a"
+  }
+ ]
+}
