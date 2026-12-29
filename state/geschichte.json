@@ -310,5 +310,23 @@
   "musik": "masada.mp3 (neu)",
   "credits": 1916,
   "szenen": "state/geschichte/2026-12-28-masada"
+ },
+ {
+  "datum": "2026-12-29",
+  "thema": "Gilgamesh",
+  "titel": "Why did the strongest king alive fear getting old? (Epic of Gilgamesh)",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-29T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3392655728414772940",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=4496823049198782465",
+  "youtube_titel": "How Did Gilgamesh Lose Eternal Youth? #shorts",
+  "quelle": "Epic of Gilgamesh, Standard Babylonian version, Tablets I, VI, VII, X, XI (A. George); eBL; British Museum",
+  "dauer_s": 97.0,
+  "erzaehlung": "faden-v1",
+  "look": "look-v2",
+  "stimme": "oliver",
+  "musik": "neu (Projektordner ki-labor/geschichte-autopilot/musik/gilgamesh.mp3)",
+  "credits": 2085,
+  "szenen": "state/geschichte/2026-12-29-gilgamesh/"
  }
 ]

@@ -1,0 +1,316 @@
+{
+ "titel": "A snake stole the cure for old age (Gilgamesh)",
+ "quelle": "Epic of Gilgamesh, Standard Babylonian version, Tablets I, VI, VII, X, XI (transl. A. George); eBL (LMU); British Museum (Ashurbanipal's library)",
+ "atempo": 1.12,
+ "pause_max": 0.22,
+ "irrsinn": "Eine Schlange stiehlt das Mittel gegen das Altern, während der König badet",
+ "faden": "Ton/Lehm (Keilschrift leuchtet violett): Lehmklumpen -> Enkidu -> 'zu Lehm geworden' -> Flut -> Tontafel",
+ "frage": "Warum hat der stärkste König solche Angst vor dem Altern?",
+ "einsatz": "Gilgamesh verliert Freund und Jugend",
+ "fehler_beat": 10,
+ "wende_beat": 22,
+ "erklaerung_beat": 23,
+ "payoff_beat": 28,
+ "beats": [
+  {
+   "say": "A snake is *stealing* the cure for old age!",
+   "sprich": "[shocked, urgent] A snake is STEALING the cure for old age!",
+   "sfx": [
+    [
+     "schleim",
+     "snake",
+     1.0
+    ],
+    [
+     "schreck",
+     "stealing",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "And the king who found it? He's taking a *bath!*",
+   "sprich": "[disbelieving, fast] And the king who found it? He's taking a BATH!",
+   "sfx": [
+    [
+     "bumm",
+     "bath"
+    ]
+   ]
+  },
+  {
+   "say": "He tied *stones* to his feet and sank to the bottom of the sea for this!",
+   "sprich": "[panicked, fast] He tied STONES to his feet and sank to the bottom of the sea for this!"
+  },
+  {
+   "say": "So why is the strongest king alive so *scared* of getting old?",
+   "sprich": "[excited, curious] So why is the strongest king alive so SCARED of getting old?"
+  },
+  {
+   "say": "Go back. One of the oldest stories ever written. King *Gilgamesh.* Nobody can beat him!",
+   "sprich": "[fast, tense] Go back. One of the oldest stories ever written. King GILGAMESH. Nobody can beat him!",
+   "sfx": [
+    [
+     "rueckspulen",
+     "go",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "So the gods take a lump of *clay,* and build someone who *can!*",
+   "sprich": "[excited, building] So the gods take a lump of CLAY, and build someone who CAN!",
+   "sfx": [
+    [
+     "chor",
+     "gods",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "*Enkidu!* They fight. The walls *shake!* And they become best friends!",
+   "sprich": "[shouting] ENKIDU! [excited, fast] They fight. The walls SHAKE! And they become best friends!",
+   "sfx": [
+    [
+     "fels",
+     "shake"
+    ]
+   ]
+  },
+  {
+   "say": "Then a goddess wants to *marry* the king. He says no. And he *insults* her!",
+   "sprich": "[gossipy, fast] Then a goddess wants to MARRY the king. He says no. And he INSULTS her!",
+   "sfx": [
+    [
+     "raunen",
+     "insults"
+    ]
+   ]
+  },
+  {
+   "say": "So she sends a *bull* from heaven! It snorts, and the ground swallows a *hundred* men!",
+   "sprich": "[alarmed, fast] So she sends a BULL from heaven! It snorts, and the ground swallows a HUNDRED men!",
+   "sfx": [
+    [
+     "bruellen",
+     "bull",
+     0.7
+    ],
+    [
+     "fels",
+     "swallows"
+    ]
+   ]
+  },
+  {
+   "say": "They kill it! They could just go *home!*",
+   "sprich": "[relieved] They kill it! They could just go home!",
+   "sfx": [
+    [
+     "schwert",
+     "kill"
+    ]
+   ]
+  },
+  {
+   "say": "Instead, Enkidu grabs its *leg.* Don't throw it. *Don't* throw it! He throws it at the *goddess!*",
+   "sprich": "[tense] Instead, Enkidu grabs its leg. [pleading, urgent] Don't throw it. DON'T throw it! [horrified] He throws it at the GODDESS!",
+   "sfx": [
+    [
+     "whoosh",
+     "throws"
+    ],
+    [
+     "bumm",
+     "goddess"
+    ]
+   ]
+  },
+  {
+   "say": "The gods want *blood.* One of them has to *die!*",
+   "sprich": "[intense] The gods want BLOOD. One of them has to DIE!",
+   "sfx": [
+    [
+     "riser",
+     "die"
+    ],
+    [
+     "impact",
+     "die",
+     0.8
+    ]
+   ],
+   "stille": [
+    9
+   ]
+  },
+  {
+   "say": "No sword. No battle. Enkidu gets *sick.* Twelve days. And he's *gone.*",
+   "sprich": "[breathless, disbelieving] No sword. No battle. Enkidu gets SICK. Twelve days. And he's gone.",
+   "sfx": [
+    [
+     "herzschlag",
+     "twelve",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "The king won't *bury* him! Six days. Seven nights. Screaming at him to wake *up!*",
+   "sprich": "[desperate, fast] The king won't BURY him! Six days. Seven nights. Screaming at him to wake UP!"
+  },
+  {
+   "say": "Until a *maggot* falls out of his friend's *nose!*",
+   "sprich": "[horrified] Until a MAGGOT falls out of his friend's NOSE!",
+   "sfx": [
+    [
+     "schreck",
+     "maggot"
+    ],
+    [
+     "schleim",
+     "nose"
+    ]
+   ],
+   "stille": [
+    2
+   ]
+  },
+  {
+   "say": "My friend has turned to *clay.* Am I *next?*",
+   "sprich": "[raspy, urgent whisper] My friend has turned to clay. Am I next?",
+   "effekt": "geist"
+  },
+  {
+   "say": "So he *runs!* To the end of the world! Across water that *kills* you if you touch it!",
+   "sprich": "[frantic, faster] So he RUNS! To the end of the world! Across water that KILLS you if you touch it!",
+   "sfx": [
+    [
+     "gift",
+     "kills"
+    ]
+   ]
+  },
+  {
+   "say": "To the one man who *never* dies. He survived the great *flood!*",
+   "sprich": "[awe] To the one man who NEVER dies. He survived the great FLOOD!",
+   "sfx": [
+    [
+     "chor",
+     "never",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "And he says: you want to beat *death?* Then stay *awake* for a week.",
+   "sprich": "[sinister, amused] And he says: you want to beat DEATH? Then stay AWAKE for a week."
+  },
+  {
+   "say": "He falls asleep *instantly!* For *seven* days!",
+   "sprich": "[disbelieving, fast] He falls asleep INSTANTLY! For SEVEN days!",
+   "sfx": [
+    [
+     "bumm",
+     "instantly"
+    ]
+   ]
+  },
+  {
+   "say": "One last chance. A *plant* under the sea that makes old men *young!*",
+   "sprich": "[excited, fast] One last chance. A PLANT under the sea that makes old men YOUNG!",
+   "sfx": [
+    [
+     "whoosh",
+     "under"
+    ]
+   ]
+  },
+  {
+   "say": "He gets it! *Eat* it! Just *eat* it! No! He wants to test it on an *old* man first!",
+   "sprich": "[excited, powerful] He gets it! [pleading, urgent] EAT it! Just EAT it! [disbelieving] No! He wants to test it on an OLD man first!"
+  },
+  {
+   "say": "Then he sees a pool. Nice, *cool* water. So he puts the plant *down.*",
+   "sprich": "[tense, nervous] Then he sees a pool. Nice, cool water. So he puts the plant DOWN...",
+   "sfx": [
+    [
+     "herzschlag",
+     "pool"
+    ],
+    [
+     "riser",
+     "down",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "The bull cost him his *friend!* His friend's death sent him across the *world!* And a *bath* cost him everything!",
+   "sprich": "[excited, very fast] The bull cost him his FRIEND! His friend's death sent him across the WORLD! And a BATH cost him everything!",
+   "sfx": [
+    [
+     "impact",
+     "bath"
+    ]
+   ],
+   "stille": [
+    16
+   ]
+  },
+  {
+   "say": "The snake sheds its skin, and slides away *young!*",
+   "sprich": "[intense, fast] The snake sheds its skin, and slides away YOUNG!",
+   "sfx": [
+    [
+     "riss",
+     "sheds",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "Gilgamesh sits down, and *cries.* He goes home with *nothing.*",
+   "sprich": "[desperate] Gilgamesh sits down, and cries. He goes home with NOTHING."
+  },
+  {
+   "say": "But his story gets pressed into *clay.* It's burned. Smashed. Buried for two *thousand* years!",
+   "sprich": "[urgent, building] But his story gets pressed into CLAY. It's burned. SMASHED. Buried for two THOUSAND years!",
+   "sfx": [
+    [
+     "feuer",
+     "burned"
+    ],
+    [
+     "fels",
+     "smashed"
+    ]
+   ]
+  },
+  {
+   "say": "Until a man in London, in *1872,* starts to *read!*",
+   "sprich": "[fast, building] Until a man in London, in eighteen seventy-two, starts to READ!",
+   "sfx": [
+    [
+     "riser",
+     "read",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "The snake got the *plant.* The *clay* made him live forever!",
+   "sprich": "[awe, intense] The snake got the plant. The CLAY made him live FOREVER!",
+   "sfx": [
+    [
+     "chor",
+     "clay"
+    ]
+   ],
+   "stille": [
+    5
+   ]
+  }
+ ]
+}
