@@ -41,5 +41,5 @@ still = [i for i, b in enumerate(B) if re.search(RUHIG, " ".join(re.findall(r"\[
 pruefe(len(still) <= 4, f"{len(still)} ruhige Beats (höchstens 4, Hermann: Stimme muss hektischer sein)")
 laut = sum(bool(re.search(r"\b[A-Z]{2,}\b", re.sub(r"\[[^\]]*\]", "", b.get("sprich", "")))) for b in B)
 pruefe(laut >= .4 * len(B), f"{laut} von {len(B)} Beats mit betontem Wort in GROSSBUCHSTABEN (mindestens 40 %)")
-pruefe(sum(n) <= 370, f"{sum(n)} Wörter (höchstens 370)")
+pruefe(200 <= sum(n) <= 280, f"{sum(n)} Wörter (200 bis 280, Ziel 60-70 Sekunden; Hermann 29.12.2026: 95 s war zu lang)")
 print("BESTANDEN" if not fehler else f"NICHT BESTANDEN: {len(fehler)} Punkt(e) umschreiben"); sys.exit(1 if fehler else 0)

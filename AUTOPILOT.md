@@ -8,7 +8,7 @@ Kanal: TikTok **History Unfolded** (@historyunfoldedstories) + YouTube Short, Me
 
 ## Feste Regeln (Hermann, alle Pflicht)
 
-**SPANNUNG = WICHTIGSTE REGEL (Hermann 27.12.2026 zu Hercules: „Es war so langweilig … Wenn das nicht mein Video wäre, ich hätte sofort geskippt.“).** Gilt für jedes Video und geht bei Widerspruch allen Aufbau-, Banner- und Längenregeln unten und den `lernregeln` vor. Vorlage zum Anschauen: `geschichte/karten/vorlagen/hydra/` (gleiche Sage, neu erzählt; Video `ki-labor/geschichte-test/spannung/hydra-testclip-v3.mp4`).
+**SPANNUNG = WICHTIGSTE REGEL (Hermann 27.12.2026 zu Hercules: „Es war so langweilig … Wenn das nicht mein Video wäre, ich hätte sofort geskippt.“).** Gilt für jedes Video und geht bei Widerspruch allen Aufbau-, Banner- und Längenregeln unten und den `lernregeln` vor. Vorlage zum Anschauen: `geschichte/karten/vorlagen/hydra/` (gleiche Sage, neu erzählt; Video `ki-labor/geschichte-test/spannung/hydra-testclip-v4-kurz.mp4`).
 **Nachtrag Hermann 27.12.2026 (zu v1 des Clips): „Die Stimme muss etwas hektischer, spannender sein … Die Leute müssen gecatcht werden von der Stimme. Es muss irgendwas Verrücktes passieren, das dann erklärt werden soll.“**
 Warum Hercules langweilig war: 12 Aufgaben als Liste, jede in 2 Sätzen gelöst, nichts baute aufeinander auf; der beste Teil (das Gift der Hydra tötet ihn Jahre später) kam erst bei Sekunde 130.
 - **Eine Geschichte, keine Liste.** Ein Mensch, eine Entscheidung, eine Folge. Beats hängen mit „**but**“ und „**so**“ zusammen, nicht mit „then“. Kann man zwei Beats vertauschen, ohne dass es auffällt, fliegt einer raus.
@@ -24,6 +24,7 @@ Warum Hercules langweilig war: 12 Aufgaben als Liste, jede in 2 Sätzen gelöst,
   - Sonst nur Sounds von Dingen, die man im selben Moment **sieht**. Kein Zischen an normalen Schnitten.
   - Spricht eine Figur selbst (Sterbender, Orakel): `"effekt": "geist"` (Hall), höchstens 2 Beats.
   - Fehlt ein Sound: `creative_generate_in_flow` (`sfx`, `eleven_text_to_sound_v3`, ~8 Credits, ein Geräusch je Auftrag, kurz und konkret auf Englisch) → `python3 geschichte/sfx_neu.py <name> <mp3> "<wozu>"`. Keine Meme-Originale aus dem Netz (Rechte unklar). **Die Sound-Dateien nie ins Repo legen:** Es ist öffentlich, und die ElevenLabs-Bedingungen erlauben sie nur eingebaut im Video.
+- **Länge 60–70 s für jedes Video, auch Sagen (Hermann 29.12.2026 zum 95-s-Clip: „etwas zu lang für die Aufmerksamkeitsspanne von manchen Leuten auf Tiktok“).** Das sind 230–270 Wörter, 18–23 Beats (`spannung_check.py` bricht über 280 ab). Geht allen älteren Längen in dieser Datei und in den `lernregeln` vor. Kürzen heißt: Nebenstränge und das zweite Ende streichen (bei Hercules der ganze Troja-Teil), nie Hook, Fehler, Wende oder Erklärung. Der letzte Satz führt zurück ins erste Bild, damit das Video in der Schleife weiterläuft.
 - **Bildtempo:** alle 2–4 Sekunden ein neues Bild, dazwischen enge Momente (Gesicht ganz groß). Mindestens 5 Großaufnahmen (Gesicht, Hand, Gegenstand).
 - **Schluss = zweite Überraschung**, die den Hook in neuem Licht zeigt und ins erste Bild zurückführt.
 - **Lese-Probe vor der Stimme:** Skript ohne Bilder lesen und nach jedem Beat aufschreiben, welche Frage jetzt offen ist. Steht bei zwei Beats hintereinander nichts, umschreiben. Nichts dafür erfinden: Jede Wendung braucht eine Quelle; gibt das Thema keine solche Kette her, das nächste Thema nehmen und das sagen.
@@ -49,17 +50,17 @@ Warum Hercules langweilig war: 12 Aufgaben als Liste, jede in 2 Sätzen gelöst,
 - Dynamische Kamera, abwechslungsreiche Schnitte, flüssig; Figuren/Kleidung/Orte über das ganze Video gleich; kein Ruckeln, Flackern, Verformen, keine Sprünge.
 - Tempo folgt dem Sprecher: ruhiger beim Erklären, schneller bei Wendepunkten.
 - **Geschichte immer bis zum echten Ende** erzählen (Hannibal: bis zum Gift). Starker Schluss passend zum echten Ausgang, aussagekräftiges letztes Bild, kein beliebiger Cliffhanger. Der letzte Satz darf zum Hook zurückführen (Loop), muss aber nicht; wichtiger ist ein starker echter Schluss.
-- Länge: so lang wie die Geschichte braucht, Rätsel **Ziel 85–100 s** (≈ 230–260 Wörter, 16–21 Beats; Tyrus 95 s; über 110 s nur, wenn die Geschichte es braucht), Sagen 90–130 s (siehe unten) (Wörter ÷ 2,6 ≈ Sekunden). Kürzen heißt Vorgeschichte und Doppelungen streichen, nie das echte Ende.
+- Länge: **60–70 s** (siehe „SPANNUNG“; Wörter ÷ 3,9 ≈ Sekunden). Kürzen heißt Vorgeschichte und Doppelungen streichen, nie das echte Ende.
 
 **SAGEN & LEGENDEN (Hermann 19.12.2026: „bekanntere Geschichten wie die Odyssee … die können auch länger dauern, ausführlicher erklärt“):** In `geschichte/themen.md` mit **[Sage]** markiert und abwechselnd mit den Strategie-Rätseln einsortiert. Für sie gilt zusätzlich:
-- **Länge 90–130 s** (≈ 270–370 Wörter, 22–30 Beats). Hercules mit 160 s fand Hermann langweilig: lieber **einen** Strang ganz erzählen als alle Stationen abhaken.
+- **Länge 60–70 s** wie alle Videos. Hercules mit 160 s fand Hermann langweilig: lieber **einen** Strang ganz erzählen als alle Stationen abhaken.
 - **Ein Strang statt aller Stationen:** nie „STOP 1, STOP 2 …“ oder „TASK 1–12“ durchzählen. Die stärkste Ursache-Folge-Kette der Sage suchen und den Rest weglassen oder in einem Satz zusammenfassen. Karte nur, wenn die Reise selbst der Einsatz ist. Ungeheuer groß und bedrohlich zeigen, Verletzungen nur andeuten.
 - **Ehrlich als Sage erzählen:** „Homer tells…“, „In the myth…“; Orte, die nur traditionell zugeordnet werden, auf der Karte mit „?“ oder „traditionally“ (z. B. Lotophagen, Kyklopen-Insel). Wo es einen echten Kern gibt (Troja = Hisarlık, Knossos), am Ende als Wendung zeigen.
 - **Hook** = mitten hinein in die verrückteste Szene der Kette („A shirt is eating Hercules *alive!*“), groß im Bild, ohne Erklärung; dann „Go back.“ und die Kette von vorn.
-- **Wieder-Haken alle ~40 s**, damit die längere Laufzeit hält: kurzer Satz, der das Nächste schlimmer/größer macht („And that was the *easy* part.“, „Only one ship was left.“). Keine Aufforderung zum Liken im Video.
+- **Wieder-Haken etwa bei Sekunde 30:** kurzer Satz, der das Nächste schlimmer/größer macht („And that was the *easy* part.“, „Only one ship was left.“). Keine Aufforderung zum Liken im Video.
 - **Echtes Ende der Sage** (Odyssee: Bogenprobe, Freier, Penelope) + Nachwirkung („2,700 years later, we still call a long journey an *odyssey*.“).
 - Caption-Hashtags: `#mythology` + Sage/Held + `#greekmythology` (oder Herkunft) + `#history` + `#historytok`. YouTube-Titel als Suchfrage („What Really Happened to Odysseus? #shorts“).
-- Credits: Stimme für ~170 s ≈ 2.000–2.500, Musik Länge = Dauer + 5 s.
+- Credits: Stimme für ~65 s ≈ 900 je Aufnahme, Musik Länge = Dauer + 5 s.
 
 
 **Text:** Nach Hook und Frage (Beat 0–4) chronologisch erzählen, gehetzt statt feierlich. Kurze, klare Sätze, ein Schlüsselwort pro Satz in `*Sternchen*` (farbig hervorgehoben). **Zahl-Einblendungen** (`counter`, `header`, `stamp`) nur, wo die Zahl die Lage verändert, nicht in jedem Beat. Wort-für-Wort-Untertitel (Wortzeiten aus whisper) macht die Szene selbst (`captions`).
