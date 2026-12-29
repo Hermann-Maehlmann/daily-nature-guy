@@ -6,7 +6,7 @@ Der Check findet nur messbare Fehler; ob die Geschichte packt, entscheidet die L
 import json, re, sys
 from pathlib import Path
 
-spec = json.loads(Path(sys.argv[1]).read_text()); B = spec["beats"]
+spec = json.loads(Path(sys.argv[1]).read_text()); B = spec["beats"]; D3 = spec.get("format") == "3d"  # 3D-Spielzeug (Hermann 29.12.2026): kürzere Sätze, Figuren reden selbst
 if "--sprechertext" in sys.argv:
     print("\n".join((b.get("sprich") or b["say"]).replace("*", "") for b in B)); sys.exit()
 rein = [b["say"].replace("*", "") for b in B]; n = [len(s.split()) for s in rein]; fehler = []
@@ -41,5 +41,9 @@ still = [i for i, b in enumerate(B) if re.search(RUHIG, " ".join(re.findall(r"\[
 pruefe(len(still) <= 4, f"{len(still)} ruhige Beats (höchstens 4, Hermann: Stimme muss hektischer sein)")
 laut = sum(bool(re.search(r"\b[A-Z]{2,}\b", re.sub(r"\[[^\]]*\]", "", b.get("sprich", "")))) for b in B)
 pruefe(laut >= .4 * len(B), f"{laut} von {len(B)} Beats mit betontem Wort in GROSSBUCHSTABEN (mindestens 40 %)")
-pruefe(200 <= sum(n) <= 280, f"{sum(n)} Wörter (200 bis 280, Ziel 60-70 Sekunden; Hermann 29.12.2026: 95 s war zu lang)")
+if D3:
+    figur = [i for i, b in enumerate(B) if b.get("farbe")]; pruefe(len(figur) >= .25 * len(B), f"{len(figur)} von {len(B)} Beats spricht eine Figur selbst (Feld farbe, mindestens 25 %)")
+    pruefe(sum(bool(re.search(r"\b(you|your|you're)\b", s, re.I)) for s in rein) >= .3 * len(B), 'Erzählung in "you" (mindestens 30 % der Beats)')
+    pruefe(max(n) <= 16, f"längster Beat {max(n)} Wörter (höchstens 16)"); pruefe(150 <= sum(n) <= 215, f"{sum(n)} Wörter (150 bis 215, Ziel 50-65 Sekunden)")
+else: pruefe(200 <= sum(n) <= 280, f"{sum(n)} Wörter (200 bis 280, Ziel 60-70 Sekunden; Hermann 29.12.2026: 95 s war zu lang)")
 print("BESTANDEN" if not fehler else f"NICHT BESTANDEN: {len(fehler)} Punkt(e) umschreiben"); sys.exit(1 if fehler else 0)

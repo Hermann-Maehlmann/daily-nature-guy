@@ -15,7 +15,7 @@ d = Path(sys.argv[1]); b = json.loads((d / "timing.json").read_text()); sr = 480
 SAMMLUNG = Path(os.environ.get("SFX_DIR", "/mnt/project-files/ki-labor/sfx"))
 MAX_BOOM, MAX_GLEICH, MAX_SCHLAG, DICHTE, ABSTAND_DB, LUECKE_DB = 4, 3, 5, 3.0, 10, 1  # DICHTE: im Schnitt höchstens 1 Sound je 3 s; Stimme rund 10 dB über jedem Sound
 def lade(p): return np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(p), "-ac", "1", "-ar", "48000", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
-script = json.loads((d / "script.json").read_text())["beats"]; norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower().replace("’", "'"))
+_sp = json.loads((d / "script.json").read_text()); script = _sp["beats"]; DICHTE = 2.0 if _sp.get("format") == "3d" else DICHTE; norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower().replace("’", "'"))
 n = int((dur + .1) * sr); v = np.zeros(n, np.float32); q = lade(d / "voice.wav"); v[:min(len(q), n)] = q[:n]
 tw = lambda i, w: b[i]["words"][w][1]; rng = np.random.default_rng(1); fx = np.zeros(n, np.float32)
 def add(t, y):

@@ -1,3 +1,7 @@
 autopilot/npm/
 out/
 *.raw
+geschichte/3d/vorlagen/**/pv-*/
+geschichte/3d/vorlagen/**/bogen-*.jpg
+geschichte/3d/vorlagen/**/log/
+__pycache__/

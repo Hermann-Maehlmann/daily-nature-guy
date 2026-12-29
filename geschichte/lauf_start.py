@@ -24,7 +24,6 @@ PAUSE = ROOT / "state" / "PAUSE"
 THEMEN = ROOT / "geschichte" / "themen.md"
 FENSTER = ((13, 0), (14, 59))
 SLOT = "18:00"
-LOOK_TEST_AB, LOOK_TEST_ANZAHL = "2026-12-28", 3  # Hermann 27.12.2026: "Noch 3 Videos testen"
 
 
 def log():
@@ -32,11 +31,8 @@ def log():
 
 
 def look_zeile(L):
-    """Look für den heutigen Lauf: v2, bis 3 öffentliche Test-Videos im Logbuch stehen, danach wieder karte-v1."""
-    n = sum(e.get("look") == "look-v2" and e.get("status") == "oeffentlich" and str(e.get("datum", "")) >= LOOK_TEST_AB for e in L)
-    if n < LOOK_TEST_ANZAHL:
-        return f"LOOK: v2 (Test {n + 1} von {LOOK_TEST_ANZAHL}) -> AUTOPILOT.md Abschnitt LOOK v2, im Logbuch look = look-v2"
-    return "LOOK: karte-v1 (Test von Look v2 abgeschlossen, Hermanns Entscheidung abwarten)"
+    """Hermann 29.12.2026 zum 3D-Hercules: "so jetzt jeden Tag". Beendet den Look-v2-Test (2 von 3 Videos)."""
+    return "LOOK: 3d-spielzeug -> AUTOPILOT.md Abschnitt 3D-SPIELZEUG, im Logbuch look = 3d-spielzeug"
 
 
 def main(argv):
