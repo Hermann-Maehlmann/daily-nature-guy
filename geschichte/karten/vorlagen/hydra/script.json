@@ -7,10 +7,10 @@
  "faden": "Das Gift der Hydra: Hemd <- Krug <- Zentaur <- Pfeile <- Hydra (leuchtet in jeder Szene grün)",
  "frage": "Wie kommt ein totes Monster in ein Hemd?",
  "einsatz": "Hercules verliert durch eine einzige Entscheidung sein Leben",
- "fehler_beat": 11,
- "wende_beat": 23,
- "erklaerung_beat": 24,
- "payoff_beat": 29,
+ "fehler_beat": 9,
+ "wende_beat": 19,
+ "erklaerung_beat": 20,
+ "payoff_beat": 21,
  "beats": [
   {
    "say": "A shirt is eating Hercules *alive!*",
@@ -97,16 +97,6 @@
    ]
   },
   {
-   "say": "So he cuts faster! Which is the *worst* thing he could do!",
-   "sprich": "[frantic, faster] So he cuts faster! Which is the WORST thing he could do!",
-   "sfx": [
-    [
-     "schwert",
-     "faster"
-    ]
-   ]
-  },
-  {
    "say": "Then he gets it. The *fire!* He cuts, and his nephew burns the wound shut!",
    "sprich": "[excited, fast] Then he gets it. The FIRE! He cuts, and his nephew burns the wound shut!",
    "sfx": [
@@ -114,16 +104,6 @@
      "feuer",
      "fire",
      1.1
-    ]
-   ]
-  },
-  {
-   "say": "One head left. And that one *can't* die. So he buries it *alive!*",
-   "sprich": "[tense] One head left. And that one CAN'T die. So he buries it alive!",
-   "sfx": [
-    [
-     "fels",
-     "buries"
     ]
    ]
   },
@@ -154,16 +134,6 @@
    ]
   },
   {
-   "say": "At first, he's *unstoppable!* One scratch, and you're *dead!*",
-   "sprich": "[excited, powerful] At first, he's UNSTOPPABLE! One scratch, and you're DEAD!",
-   "sfx": [
-    [
-     "pfeil",
-     "scratch"
-    ]
-   ]
-  },
-  {
    "say": "He falls in love. Gets *married.*",
    "sprich": "[warmly, quick] He falls in love. Gets married."
   },
@@ -184,10 +154,6 @@
     [
      "pfeil",
      "arrow"
-    ],
-    [
-     "gift",
-     "those"
     ]
    ]
   },
@@ -201,18 +167,8 @@
    "effekt": "geist"
   },
   {
-   "say": "Does she tell him? No! She *hides* it. For *years!*",
-   "sprich": "[disbelieving, fast] Does she tell him? NO! She hides it. For years!"
-  },
-  {
    "say": "Then Hercules wins a war. And he sends home a *younger* woman!",
-   "sprich": "[gossipy, fast] Then Hercules wins a war. And he sends home a YOUNGER woman!",
-   "sfx": [
-    [
-     "raunen",
-     "younger"
-    ]
-   ]
+   "sprich": "[gossipy, fast] Then Hercules wins a war. And he sends home a YOUNGER woman!"
   },
   {
    "say": "So she opens the *jar.* Don't do it!",
@@ -268,45 +224,6 @@
     [
      "biss",
      "shirt"
-    ]
-   ]
-  },
-  {
-   "say": "It won't come off. So he builds his own funeral fire. He lies down, and begs his friends to *light* it. Nobody *can!*",
-   "sprich": "[desperate] It won't come off. So he builds his own funeral fire. He lies down, and begs his friends to light it. Nobody can!"
-  },
-  {
-   "say": "Finally, one man *does.* And Hercules gives him a present. His bow. And the *arrows!*",
-   "sprich": "[urgent] Finally, one man does. And Hercules gives him a present. His bow. [alarmed] And the ARROWS!",
-   "sfx": [
-    [
-     "feuer",
-     "does"
-    ]
-   ]
-  },
-  {
-   "say": "The gods lift Hercules up to *heaven.* The arrows stay down *here!*",
-   "sprich": "[awe] The gods lift Hercules up to heaven. [intense] The arrows stay down HERE!",
-   "sfx": [
-    [
-     "chor",
-     "lift"
-    ]
-   ]
-  },
-  {
-   "say": "Years later, that man shoots one at a prince, in a city called *Troy!*",
-   "sprich": "[fast, building] Years later, that man shoots one at a prince, in a city called TROY!",
-   "sfx": [
-    [
-     "riser",
-     "troy",
-     0.8
-    ],
-    [
-     "bumm",
-     "troy"
     ]
    ]
   },

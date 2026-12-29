@@ -2,7 +2,7 @@
 
 Seit 16.12.2026 **Karten-Strategie-Format** (Hermann: „ja so ist gut“): jedes Thema ist ein **Rätsel** „Wie haben sie X geschafft?“ / „Wie konnte X passieren?“ mit klarem Einsatz, 2–4 Zügen und überraschender Nachwirkung. Der Lauf nimmt das **oberste noch nicht gemachte** Thema (`lauf_start.py` zeigt die nächsten 5). Abweichen nur mit gutem Grund (Jahrestag, Kommentare/Statistik zeigen klar einen Wunsch) und dann in der Zusammenfassung sagen, warum. Neue Ideen unten anhängen. Nur Geschichten mit guter Quellenlage; Legenden und umstrittene Zahlen vorsichtig („According to Herodotus…“). Nie das Thema des Vorbilds kopieren (Pompeius gegen die Piraten).
 
-**Seit 19.12.2026 auch SAGEN & LEGENDEN** (Hermann: „bekanntere Geschichten wie die Odyssee … die können auch länger dauern“): mit **[Sage]** markiert, abwechselnd mit den Strategie-Rätseln, 120–175 s, ehrlich als Sage erzählt (Regeln in `AUTOPILOT.md`, Abschnitt „SAGEN & LEGENDEN“). Neue Sagen unten mit [Sage] anhängen.
+**Seit 19.12.2026 auch SAGEN & LEGENDEN** (Hermann: „bekanntere Geschichten wie die Odyssee … die können auch länger dauern“): mit **[Sage]** markiert, abwechselnd mit den Strategie-Rätseln, seit 29.12.2026 60–70 s, ehrlich als Sage erzählt (Regeln in `AUTOPILOT.md`, Abschnitt „SAGEN & LEGENDEN“). Neue Sagen unten mit [Sage] anhängen.
 
 1. **Thermopylae** – How did ~7,000 Greeks hold the Persian army for 3 days? Pass, Phokische Mauer, Leonidas, Ephialtes, Bergpfad, 480 v. Chr. (Herodot 7; persische Zahlen umstritten)
 2. **Constantinople 1453** – How did Mehmed II get his ships over a hill? Kette über dem Goldenen Horn, ~70 Schiffe über Land, Theodosianische Mauern, Kerkoporta (Kritobulos, Barbaro)
