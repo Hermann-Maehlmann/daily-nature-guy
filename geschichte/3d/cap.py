@@ -1,6 +1,7 @@
 """Untertitel + Hochskalieren: fr/*.jpg -> stumm-v.mp4 (1080x1920). Aufruf: cap.py <ordner>
 script.json: je Beat "farbe": "#8df04a" = Schlüsselwort-Farbe, wenn eine Figur spricht (Erzähler gelb);
-"tafel": [["HYDRA", "the largest constellation in the sky", Beat, "wort"]] = kurze Einblendung oben (y 235)"""
+"tafel": [["HYDRA", "the largest constellation in the sky", Beat, "wort"]] = kurze Einblendung oben (y 235);
+optional 5. Wert = Wort, vor dem sie verschwindet (sonst bis Beat-Ende)"""
 import json, re, sys, os, subprocess
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from fontTools.ttLib import TTFont
@@ -8,7 +9,7 @@ H = os.path.dirname(os.path.abspath(__file__)); os.chdir(sys.argv[1])
 f = TTFont(H + '/../karten/fonts/montserrat-latin-900-normal.woff2'); f.flavor = None; f.save('m.ttf'); F = {}
 T = json.load(open('timing.json')); SP = json.load(open('script.json')); COL = {i: b['farbe'] for i, b in enumerate(SP['beats']) if b.get('farbe')}; C = []
 nrm = lambda s: re.sub(r"[^a-z0-9']", '', s.lower())
-TAF = [(a, b, next((x[1] for x in T[k]['words'] if nrm(x[0]) == w), T[k]['start']), T[k]['end']) for a, b, k, w in SP.get('tafel', [])]
+TAF = [(a, b, next((x[1] for x in T[k]['words'] if nrm(x[0]) == w), T[k]['start']), next((x[1] - .1 for x in T[k]['words'] if e and nrm(x[0]) == e[0]), T[k]['end'])) for a, b, k, w, *e in SP.get('tafel', [])]
 for bi, b in enumerate(T):
     g = []
     for x in b['words']:
@@ -37,7 +38,7 @@ def tag(im, t):
         o.putalpha(o.getchannel('A').point(lambda v: int(v * a))); im.paste(o, (0, 0), o)
     return im
 if __name__ == '__main__':
-    n = -int(-(T[-1]['end'] * 30 - 1e-6) // 1); ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', '30', '-i', '-', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', 'stumm-v.mp4'], stdin=subprocess.PIPE)
+    n = -int(-(T[-1]['end'] * 30 - 1e-6) // 1); ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', '30', '-i', '-', '-c:v', 'libx264', '-crf', '20', '-maxrate', '6M', '-bufsize', '12M', '-preset', 'medium', '-pix_fmt', 'yuv420p', 'stumm-v.mp4'], stdin=subprocess.PIPE)
     for i in range(n):
         im = Image.open(f'fr/{i:04d}.jpg').resize((1080, 1920), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2.2, 70, 2)); ff.stdin.write(tag(cap(im, i / 30), i / 30).tobytes())
     ff.stdin.close(); ff.wait()

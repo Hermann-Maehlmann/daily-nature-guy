@@ -346,5 +346,23 @@
   "musik": "ki-labor/geschichte-autopilot/musik/pizzicato.mp3",
   "credits": 2420,
   "szenen": "geschichte/3d/vorlagen/hercules/"
+ },
+ {
+  "datum": "2026-12-30",
+  "thema": "Rasputin",
+  "titel": "Rasputin, you're dead. Why are you standing?",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-30T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=5144741012380205956",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=7801636234482632412",
+  "youtube_titel": "How Did Rasputin Really Die? #shorts",
+  "quelle": "Yusupov, Lost Splendour ch. XXIII; Kosorotov's autopsy statements (via Smith 2016, Fuhrmann 2012); Forensic Sci Med Pathol 2024; Smithsonian 2016",
+  "dauer_s": 61.5,
+  "erzaehlung": "du-v1",
+  "look": "3d-spielzeug",
+  "stimme": "oliver",
+  "musik": "neu (Projektordner ki-labor/geschichte-autopilot/musik/pizzicato-balalaika.mp3)",
+  "credits": 1309,
+  "szenen": "state/geschichte/2026-12-30-rasputin/"
  }
 ]

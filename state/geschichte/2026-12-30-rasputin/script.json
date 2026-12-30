@@ -1,0 +1,268 @@
+{
+ "titel": "Rasputin, you're dead. Why are you standing?",
+ "quelle": "Yusupov, Lost Splendour ch. XXIII; Kosorotov's autopsy statements (via Smith 2016, Fuhrmann 2012); Forensic Sci Med Pathol 2024; Smithsonian 2016",
+ "format": "3d",
+ "atempo": 1.0,
+ "pause_max": 0.24,
+ "irrsinn": "Der tote Rasputin steht wieder auf, ein Kuchen beschwert sich",
+ "erklaerung_beat": 19,
+ "faden": "rosa Kuchen: Mordwaffe, dann bloss Kuchen",
+ "frage": "Warum ist er nicht tot?",
+ "einsatz": "Rasputin soll in dieser Nacht sterben",
+ "fehler_beat": 7,
+ "wende_beat": 16,
+ "payoff_beat": 23,
+ "tafel": [
+  [
+   "ST. PETERSBURG",
+   "night to December 30, 1916",
+   4,
+   "russia"
+  ],
+  [
+   "AUTOPSY",
+   "no poison found",
+   19,
+   "none"
+  ],
+  [
+   "THE KILLERS' STORY",
+   "many historians doubt it",
+   23,
+   "witnesses",
+   "did"
+  ]
+ ],
+ "beats": [
+  {
+   "say": "You're Rasputin. You're *dead.* And you just stood *UP!*",
+   "sprich": "[shocked, fast] You're Rasputin. You're DEAD. And you just stood UP!",
+   "sfx": [
+    [
+     "schreck",
+     "stood",
+     0.9
+    ]
+   ]
+  },
+  {
+   "say": "But I *SHOT* you!",
+   "sprich": "[panicked posh Russian prince voice, shrieking] But I SHOT you!",
+   "farbe": "#8fc4ff"
+  },
+  {
+   "say": "And I *POISONED* you! Two hours ago!",
+   "sprich": "[squeaky offended little cartoon voice] And I POISONED you! Two hours ago!",
+   "farbe": "#ff9ad0"
+  },
+  {
+   "say": "Was that a talking *CAKE?* And why aren't you *dead?*",
+   "sprich": "[bewildered, fast] Was that a talking CAKE? And WHY aren't you dead?",
+   "sfx": [
+    [
+     "bumm",
+     "cake"
+    ]
+   ]
+  },
+  {
+   "say": "Go back! Russia, 1916. A prince invites you over at *midnight.*",
+   "sprich": "[fast, storytelling] Go back! Russia, nineteen sixteen. A PRINCE invites you over at midnight.",
+   "sfx": [
+    [
+     "rueckspulen",
+     "go",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "His cellar. His wine. And *ME!*",
+   "sprich": "[squeaky little cartoon voice, showing off] His cellar. His wine. And ME!",
+   "sfx": [
+    [
+     "whoosh",
+     "me",
+     0.7
+    ]
+   ],
+   "farbe": "#ff9ad0"
+  },
+  {
+   "say": "I'm full of *CYANIDE!* Enough for several *men!*",
+   "sprich": "[squeaky little cartoon voice, proud, giggling] I'm full of CYANIDE! Enough for several MEN!",
+   "sfx": [
+    [
+     "gift",
+     "cyanide"
+    ]
+   ],
+   "farbe": "#ff9ad0"
+  },
+  {
+   "say": "Don't eat it. *DON'T* eat it! You eat *TWO.*",
+   "sprich": "[alarmed, faster] Don't eat it. DON'T eat it! You eat TWO.",
+   "sfx": [
+    [
+     "biss",
+     "two"
+    ]
+   ]
+  },
+  {
+   "say": "And *nothing* happens.",
+   "sprich": "[tense, nervous] And nothing happens.",
+   "stille": [
+    1
+   ]
+  },
+  {
+   "say": "Uh... give it a *MINUTE.*",
+   "sprich": "[squeaky little cartoon voice, embarrassed] Uh, give it a MINUTE.",
+   "farbe": "#ff9ad0"
+  },
+  {
+   "say": "So he pours you poisoned *wine.* You ask for *MORE!*",
+   "sprich": "[disbelieving, fast] So he pours you poisoned wine. You ask for MORE!",
+   "sfx": [
+    [
+     "gift",
+     "wine",
+     0.7
+    ]
+   ]
+  },
+  {
+   "say": "Play something *CHEERFUL!*",
+   "sprich": "[booming deep jolly drunk voice] Play something CHEERFUL!",
+   "farbe": "#ffb35c"
+  },
+  {
+   "say": "So your own *killer* has to sing for you!",
+   "sprich": "[excited, laughing] So your own KILLER has to sing for you!",
+   "sfx": [
+    [
+     "gitarre",
+     "killer",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "Why won't you *DIE?!*",
+   "sprich": "[panicked posh Russian prince voice, singing desperately] Why won't you DIE?!",
+   "sfx": [
+    [
+     "gitarre",
+     "die",
+     0.7
+    ]
+   ],
+   "farbe": "#8fc4ff"
+  },
+  {
+   "say": "So he runs upstairs, grabs a gun, and... *BANG!*",
+   "sprich": "[breathless, frantic] So he runs upstairs, grabs a gun, and BANG!",
+   "sfx": [
+    [
+     "herzschlag",
+     "runs",
+     0.6
+    ],
+    [
+     "schuss",
+     "bang"
+    ]
+   ],
+   "stille": [
+    8
+   ]
+  },
+  {
+   "say": "You drop. No *pulse.* It's finally *over.*",
+   "sprich": "[relieved, breathless] You drop. No PULSE. It's finally over."
+  },
+  {
+   "say": "Then one eye *OPENS.*",
+   "sprich": "[tense, urgent whisper] Then one eye OPENS.",
+   "sfx": [
+    [
+     "impact",
+     "opens"
+    ]
+   ],
+   "stille": [
+    3
+   ]
+  },
+  {
+   "say": "You grab him, rip his *jacket,* and run into the *SNOW!*",
+   "sprich": "[shouting, frantic] You GRAB him, RIP his jacket, and run into the SNOW!",
+   "sfx": [
+    [
+     "riss",
+     "rip"
+    ],
+    [
+     "whoosh",
+     "run"
+    ]
+   ]
+  },
+  {
+   "say": "More shots. This time, you stay *down.*",
+   "sprich": "[urgent, dropping] More shots. This time, you stay DOWN.",
+   "sfx": [
+    [
+     "schuss",
+     "shots",
+     0.7
+    ]
+   ]
+  },
+  {
+   "say": "Days later, a doctor looks for the *poison.* He finds *NONE.*",
+   "sprich": "[fast, suspicious] Days later, a doctor looks for the POISON. He finds NONE.",
+   "sfx": [
+    [
+     "riser",
+     "none",
+     0.7
+    ]
+   ],
+   "stille": [
+    9
+   ]
+  },
+  {
+   "say": "WHAT?! I'm just a *CAKE?!*",
+   "sprich": "[squeaky little cartoon voice, outraged, screaming] WHAT?! I'm just a CAKE?!",
+   "sfx": [
+    [
+     "bumm",
+     "cake"
+    ]
+   ],
+   "farbe": "#ff9ad0"
+  },
+  {
+   "say": "So who told everyone about the poison? The man who *SHOT* you!",
+   "sprich": "[fast, revealing] So who told everyone about the poison? The man who SHOT you!",
+   "sfx": [
+    [
+     "raunen",
+     "man"
+    ]
+   ]
+  },
+  {
+   "say": "It's in my *BOOK!* Please buy my book!",
+   "sprich": "[posh Russian prince voice, cheerful salesman] It's in my BOOK! Please buy my book!",
+   "farbe": "#8fc4ff"
+  },
+  {
+   "say": "So the only witnesses are your *killers.* Did you really stand *up?*",
+   "sprich": "[breathless, conspiratorial, fast] So the only witnesses are your KILLERS. Did you REALLY stand up?"
+  }
+ ]
+}

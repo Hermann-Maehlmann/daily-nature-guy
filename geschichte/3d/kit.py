@@ -98,4 +98,5 @@ class Eye:
             o = link(bpy.data.objects.new('lid', me), skin, s.root); q = o.modifiers.new('s', 'SOLIDIFY'); q.thickness = r * .08; s.lid.append(o)
     def set(s, gx=0, gz=0, offen=1.0, tilt=0, big=1.0):
         s.g.rotation_euler = (-gz * .55, 0, gx * .6); s.root.scale = (big,) * 3   # gz>0 = nach oben
+        for c in s.g.children: c.hide_render = offen < .12   # sonst ragt die Pupille durchs geschlossene Lid
         a = lerp(.02, 1.25, offen); s.lid[0].rotation_euler = (-a, tilt, 0); s.lid[1].rotation_euler = (a * .75, 0, 0)
