@@ -244,7 +244,78 @@ def kuchen(loc, k=1, glasur='#f29ac0'):
 def flasche(loc, k=1, farbe='#2f6b35', etikett='#f3e2b8'):
     e = empty(loc); e.scale = (k,) * 3; lathe([(.02, 1.62), (.11, 1.6), (.1, 1.15), (.3, .85), (.32, .05), (.28, 0), (.02, 0)], mat(farbe, .1, coat=1), e); cone((0, 0, 1.68), .09, .16, mat('#a8743f', .8), e, r2=.09); cone((0, 0, .45), .335, .4, mat(etikett, .8), e, r2=.335); return e
 def weinglas(loc, k=1, wein='#8f1230'):
-    e = empty(loc); e.scale = (k,) * 3; g = mat('#dcebf5', .05, coat=1); lathe([(.2, .95), (.27, .65), (.16, .42), (.04, .34), (.035, .06), (.2, .02), (.2, 0)], g, e); ball((0, 0, .78), (.215, .215, .03), mat(wein, .1, coat=1), e); return e
+    e = empty(loc); e.scale = (k,) * 3; g = mat('#dcebf5', .05, coat=1); lathe([(.2, .95), (.27, .65), (.16, .42), (.04, .34), (.035, .06), (.2, .02), (.2, 0)], g, e); ball((0, 0, .78), (.215, .215, .03), mat(wein, .1, coat=1), e); lathe([(.262, .76), (.272, .65), (.17, .425), (.05, .35)], mat(wein, .1, coat=1), e); return e
 def pistole(par, loc=(0, 0, 0), rot=(0, 0, 0)):
     """Spielzeug-Revolver, Lauf zeigt nach -Y; nur kurz, nie auf den Zuschauer"""
     e = empty(loc, par); e.rotation_euler = rot; m = mat('#4b525e', .25, coat=.8); cone((0, -.5, .1), .085, .85, m, e, rot=(R(90), 0, 0), r2=.085); cone((0, -.02, .08), .17, .32, m, e, rot=(R(90), 0, 0), r2=.17); box((0, .22, -.2), (.15, .22, .55), mat('#6a3d20', .5, bump=8), e, rot=(.35, 0, 0)); return e
+# ---------- 30.12.2026 Rasputin: sprechendes Törtchen, Gitarre, Keller, Buch ----------
+class Torte:
+    """Sprechendes Törtchen mit Augen, Mund, Ärmchen (Größe ~ Kopf einer Figur, Mitte = Glasurrand, Boden bei z -1.1*k). gift=True: grüne Tropfen"""
+    def __init__(s, k=1, gift=False, glasur='#f29ac0', iris='#7a3ab0', par=None):
+        s.k = k; s.root = empty((0, 0, 0), par); s.g = g = empty((0, 0, 0), s.root); g.scale = (k,) * 3; gl = s.gl = mat(glasur, .3, coat=.7, sss=.3); br = mat('#5a2a1c', .5)
+        lathe([(1.02, .02), (.98, -.15), (.86, -.65), (.74, -1.08), (.02, -1.1)], mat('#ffd79a', .75, bump=7), g, wav=.045, n=18); ball((0, 0, .16), (1.16, 1.1, .56), gl, g); ball((0, .08, .66), (.84, .78, .44), gl, g); ball((0, .1, 1.05), (.48, .46, .3), gl, g)
+        ball((0, .08, 1.42), .27, mat('#d3122e', .12, coat=1), g); tube([(0, .08, 1.66), (.06, .08, 1.85), (.2, .08, 2.0)], .03, mat('#3f7a2a', .6), g)
+        r = random.Random(4); st = [mat(c, .4, coat=.5) for c in ('#ffe04a', '#5ad0ff', '#ffffff', '#8a5aff')]
+        for i in range(26):
+            a = r.uniform(.75, 2 * pi - .75) - pi / 2; z = r.uniform(.05, .6); q = 1.13 * math.sqrt(max(.1, 1 - ((z - .16) / .6) ** 2)); ball((cos(a) * q, sin(a) * q * .95, z), (.04, .04, .1), st[i % 4], g, rot=(r.uniform(-1, 1), r.uniform(-1, 1), 0))
+        if gift:
+            for i in range(9): a = .62 + i * .605 - pi / 2; h = .28 + .2 * (i % 3); tube([(cos(a) * 1.0, sin(a) * .97, .36), (cos(a) * 1.15, sin(a) * 1.1, .1), (cos(a) * 1.08, sin(a) * 1.04, .1 - h)], [.09, .12, .13], goo(1.0), g)
+        s.eyes = [Eye(g, (d * .41, -.78, .42), .37, iris, gl) for d in (-1, 1)]; s.brow = [tube([(-.24, 0, 0), (0, -.04, .05), (.24, 0, 0)], [.04, .075, .04], br, empty((d * .43, -1.1, .86), g)) for d in (-1, 1)]
+        s.mouth = ball((0, -.98, -.16), (.28, .16, .1), mat('#3a0d10', .35), g); s.tongue = ball((0, -1.06, -.24), (.15, .08, .05), mat('#d8596a', .3, coat=.5), g)
+        s.arm = [tube([(0, 0, 0)] * 3, [.1, .09, .09], br, g) for _ in range(2)]; s.hand = [ball((0, 0, 0), .17, mat('#ffffff', .5), g) for _ in range(2)]; s.arme((-1.5, -.35, -.5), (1.5, -.35, -.5)); s.set()
+    def arme(s, l, r):
+        for i, (d, h) in enumerate(((-1, l), (1, r))): a = Vector((d * .92, -.1, -.35)); h = Vector(h); settube(s.arm[i], [a, (a + h) / 2 + Vector((d * .15, 0, -.12)), h], [.1, .09, .09]); s.hand[i].location = h
+    def set(s, mund=.1, gx=0, gz=0, offen=.95, brow=0, bz=0, big=1, breit=1, q=0):
+        """brow > 0 böse, < 0 besorgt; q = stauchen/strecken"""
+        for e in s.eyes: e.set(gx, gz, offen, 0, big)
+        for d, b in zip((-1, 1), s.brow): b.parent.rotation_euler = (0, -d * brow * .45, 0); b.parent.location.z = .9 + .1 * bz
+        s.mouth.scale = (.3 * breit, .1, .035 + .27 * mund); s.mouth.location.z = -.12 - .16 * mund; s.tongue.location.z = -.16 - .33 * mund; s.tongue.hide_render = mund < .22; s.g.scale = (s.k * (1 - q * .5), s.k * (1 - q * .5), s.k * (1 + q))
+def gitarre(par=None):
+    """Mitte = Schallloch, Decke nach -Y, Hals nach +X"""
+    e = empty((0, 0, 0), par); d = mat('#d08a3c', .25, coat=.8, bump=3); z = mat('#4a2413', .4, coat=.5)
+    ball((-.62, 0, 0), (.78, .2, .72), d, e); ball((.18, 0, 0), (.58, .19, .54), d, e); ball((0, -.16, 0), (.24, .06, .24), mat('#1d0f0a', .6), e); box((1.45, -.08, 0), (2.1, .14, .2), z, e, bev=.04); box((2.65, -.05, 0), (.5, .14, .32), z, e, bev=.05); box((-.85, -.2, 0), (.12, .08, .5), z, e, bev=.03)
+    for k in range(4): tube([(-.85, -.26, -.09 + k * .06), (.8, -.2, -.07 + k * .045), (2.5, -.17, -.07 + k * .045)], .011, mat('#f3ead8', .3), e)
+    for k in range(3): [ball((2.5 + k * .15, -.05, q * .22), .06, mat('#f0b436', .2, coat=1), e) for q in (-1, 1)]
+    return e
+def keller(teppich=True):
+    """Gewölbekeller mit Vorhängen, bunten Laternen, Regal, weißem Fell; danach lights()"""
+    w = mat('#8a5f4a', .85, bump=3); st = mat('#a97b5c', .8, bump=4); box((0, 4.4, 1.5), (18, .3, 14), w); r = random.Random(6)
+    for z in range(9):
+        for x in range(-5, 6): 
+            if r.random() < .45: box((x * 1.7 + (z % 2) * .8, 4.2, -3.8 + z * .95), (1.5, .12, .82), mat(('#94674f', '#7d5542', '#9f7257')[r.randrange(3)], .85, bump=4), bev=.08)
+    for x in range(-6, 7):
+        for y in range(-3, 4): box((x * 1.5, y * 1.5, -4.3), (1.45, 1.45, .2), mat('#6d6a78' if (x + y) % 2 else '#57546a', .5, bump=4), bev=.05)
+    for x in (-3.5, 3.5): tube([(x + 2.9 * cos(a) * (1 if x < 0 else 1), 3.9, 1.0 + 2.9 * sin(a)) for a in [k * pi / 8 for k in range(9)]], .3, st); 
+    box((0, 3.8, -1.6), (.75, .6, 5.4), st, bev=.1); q = mat('#b3202f', .8, sss=.6)
+    for d in (-1, 1): [tube([(d * (2.0 + .28 * k), 3.6 - .12 * (k % 2), 3.6), (d * (2.0 + .28 * k), 3.5 - .12 * (k % 2), .5), (d * (2.1 + .28 * k), 3.6, -4.1)], .2, q) for k in range(6)]
+    for x, z, c in ((-2.3, 2.2, '#ff9a3c'), (.2, 2.75, '#5ac8ff'), (2.4, 2.1, '#ff5a7a')): tube([(x, 2.2, 6), (x, 2.2, 4), (x, 2.2, z + .4)], .03, mat('#2a1a14', .5)); ball((x, 2.2, z), (.3, .3, .38), mat(c, .3, emit=1.3), None); [cone((x, 2.2, z + d * .4), .2, .14, mat('#d8a840', .25, coat=1), rot=(0 if d > 0 else pi, 0, 0)) for d in (-1, 1)]
+    if teppich:
+        f = mat('#f4f1ea', .95, sss=.8, bump=16); [ball(p, s_, f) for p, s_ in (((0, .3, -4.2), (3.0, 1.5, .16)), ((-2.6, -.9, -4.2), (.9, .45, .14)), ((2.6, -.9, -4.2), (.9, .45, .14)), ((-2.6, 1.5, -4.2), (.9, .45, .14)), ((2.6, 1.5, -4.2), (.9, .45, .14)))]
+def buch(titel='RASPUTIN', autor='by the man who shot him', farbe='#8f1f2f', k=1, par=None):
+    """Buchdeckel nach -Y, Schrift aus Blender-Text"""
+    e = empty((0, 0, 0), par); e.scale = (k,) * 3; g = mat('#f0c050', .25, coat=1, emit=.12); box((0, 0, 0), (1.9, .3, 2.6), mat(farbe, .4, coat=.4), e, bev=.06); box((.06, 0, 0), (1.86, .22, 2.48), mat('#f6eedb', .8), e, bev=.02)
+    for z, b in ((1.12, 1.6), (-1.12, 1.6)): box((0, -.16, z), (b, .03, .05), g, e, bev=.01)
+    for s_, z, h in ((titel, .62, .3), (autor, .3, .155)):
+        c = bpy.data.curves.new('txt', 'FONT'); c.body = s_; c.size = h; c.align_x = 'CENTER'; c.extrude = .012; o = link(bpy.data.objects.new('txt', c), g, e); o.location = (0, -.17, z); o.rotation_euler = (pi / 2, 0, 0)
+    return e
+def knall(par=None, k=1):
+    """Comic-Stern für einen Schuss, Fläche nach -Y; per scale ein-/ausblenden"""
+    e = empty((0, 0, 0), par)
+    for q, c, y in ((1.0, '#ff7a1a', 0), (.7, '#ffd23c', -.08), (.4, '#fffbe0', -.16)):
+        v = [(cos(i * pi / 9) * q * k * (1 if i % 2 else .55), y, sin(i * pi / 9) * q * k * (1 if i % 2 else .55)) for i in range(18)]; me = bpy.data.meshes.new('kn'); me.from_pydata(v, [], [tuple(range(18))]); link(bpy.data.objects.new('kn', me), mat(c, .6, emit=1.4), e)
+    return e
+class Liegen:
+    """Figur um die Füße kippen: k=1 liegt auf der Seite (Kopf links, Gesicht zur Kamera), k=0 steht"""
+    def __init__(s, p, x=0, y=0): s.e = empty((x, y, -4.2)); s.x = x; p.root.parent = s.e; p.root.location = (0, 0, 4.2)
+    def set(s, k): s.e.rotation_euler = (0, -k * pi / 2, 0); s.e.location.z = -4.2 + 1.0 * cl(k)
+class Wimpern:
+    """Dicke dunkle Lidlinie für geschlossene Augen (tot, schlafend): ohne sie wirken zwei geschlossene Kugelaugen wie nackte Haut. zu(i, 1) nach jedem setface"""
+    def __init__(s, p):
+        m = mat('#140c0a', .5); s.p = p; s.w = []
+        for d, e in zip((-1, 1), p.eyes):
+            q = empty((0, 0, 0), e.root); R_ = e.r * 1.12; F_ = lambda x, z: (x, -math.sqrt(max(0, R_ * R_ - x * x - z * z)), z); tube([F_(-.36, .02), F_(-.2, -.07), F_(0, -.1), F_(.2, -.07), F_(.36, .02)], [.02, .045, .055, .045, .02], m, q)
+            for x in (-.28, -.1, .1, .28): a = Vector(F_(x, -.07)); tube([a, a + Vector((x * .35, -.07, -.13))], [.03, .01], m, q)
+            s.w.append(q)
+    def zu(s, i, k):
+        for c in s.w[i].children: c.hide_render = not k
+        if k: s.p.eyes[i].root.scale = (.8,) * 3
