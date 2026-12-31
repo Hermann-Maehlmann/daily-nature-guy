@@ -238,7 +238,7 @@ class Schnee:
     def set(s, t):
         for o, x, y, z, v, a in s.p: o.location = (x + .35 * sin(t * 1.3 + a), y, 5 - (z + t * v) % 10)
 def tisch(loc=(0, -1.2, 0), breite=3.0, hoehe=-2.3, decke='#f3ead8', holz='#5a3420'):
-    x, y, _ = loc; h = mat(holz, .45, bump=5); lathe([(.02, 0), (breite / 2, -.01), (breite / 2 + .05, -.1), (breite / 2 + .08, -.75)] if decke else [(.02, 0), (breite / 2, 0), (breite / 2 + .03, -.1), (.3, -.14)], mat(decke, .85, sss=.4) if decke else h, loc=(x, y, hoehe), sy=.7, wav=.05 if decke else 0, n=10); return cone((x, y, (hoehe - 4.2) / 2), .3, 4.2 + hoehe, h, r2=.18)
+    x, y, _ = loc; h = mat(holz, .45, bump=5); lathe([(.02, 0), (breite / 2, -.01), (breite / 2 + .05, -.1), (breite / 2 + .08, -.75)] if decke else [(.02, 0), (breite / 2, 0), (breite / 2 + .03, -.1), (.3, -.14)], mat(decke, .85, sss=.4) if decke else h, loc=(x, y, hoehe), sy=.7, wav=.05 if decke else 0, n=10); return cone((x, y, (hoehe - 4.4) / 2), .3, 4.0 + hoehe, h, r2=.18)
 def kuchen(loc, k=1, glasur='#f29ac0'):
     e = empty(loc); e.scale = (k,) * 3; cone((0, 0, .12), .26, .28, mat('#8a4f2a', .8, bump=9), e, r2=.34); ball((0, 0, .3), (.36, .36, .17), mat(glasur, .3, coat=.7, sss=.3), e); ball((0, 0, .5), .09, mat('#d3122e', .15, coat=1), e); return e
 def flasche(loc, k=1, farbe='#2f6b35', etikett='#f3e2b8'):
@@ -319,3 +319,94 @@ class Wimpern:
     def zu(s, i, k):
         for c in s.w[i].children: c.hide_render = not k
         if k: s.p.eyes[i].root.scale = (.8,) * 3
+# ---------- 31.12.2026 Lustig: sprechender Eiffelturm, Paris, Hotel, Zug, Dampfer, Papier ----------
+def text3d(s_, h, m, par=None, loc=(0, 0, 0), extr=.012):
+    """Schrift nach -Y, mittig"""
+    c = bpy.data.curves.new('txt', 'FONT'); c.body = s_; c.size = h; c.align_x = 'CENTER'; c.extrude = extr; o = link(bpy.data.objects.new('txt', c), m, par); o.location = loc; o.rotation_euler = (pi / 2, 0, 0); return o
+class Turm:
+    """Sprechender Eiffelturm: Gesicht-Mitte (0,0,0), Füße z -4.2, Spitze z 3.6, blickt nach -Y; Arme mit Handschuhen, Lippenstift"""
+    PR = [(-4.1, 2.05), (-3.3, 1.72), (-2.35, 1.42), (-1.15, 1.12), (0, .98), (1.0, .72), (1.8, .46), (2.7, .24)]
+    def __init__(s, k=1, farbe='#b9753a', par=None):
+        s.root = empty((0, 0, 0), par); s.g = g = empty((0, 0, 0), s.root); g.scale = (k,) * 3; s.k = k; m = s.m = mat(farbe, .42, coat=.4, bump=5); d = mat('#8a5226', .5, coat=.3); go = mat('#f0b436', .22, coat=1); P = s.PR
+        for x in (-1, 1):
+            for y in (-1, 1): tube([(x * w, y * w * .8, z) for z, w in P], [.27, .25, .22, .2, .17, .14, .11, .08], m, g)
+        for i in range(len(P) - 1):
+            (z0, a), (z1, b) = P[i], P[i + 1]
+            for q in (-1, 1):
+                if i > 0: tube([(-q * a, -a * .8, z0), (0, -(a + b) * .4, (z0 + z1) / 2), (q * b, -b * .8, z1)], .065, d, g)
+                for sx_ in (-1, 1): tube([(sx_ * a, -q * a * .8, z0), (sx_ * (a + b) / 2, 0, (z0 + z1) / 2), (sx_ * b, q * b * .8, z1)], .065, d, g)
+        for y in (-1, 1): tube([(cos(a) * 1.6, y * 1.25, -3.75 + 1.25 * sin(a)) for a in [j * pi / 10 for j in range(11)]], .11, m, g)
+        for z, w, h in ((-2.3, 1.72, .26), (-1.12, 1.36, .22), (1.62, .72, .18), (2.7, .4, .2)): box((0, 0, z), (w * 2, w * 1.65, h), m, g, bev=.06); box((0, 0, z + h * .62), (w * 2.06, w * 1.7, .07), go, g, bev=.03)
+        ball((0, 0, 2.98), (.3, .26, .3), m, g); tube([(0, 0, 3.1), (0, 0, 3.4), (0, 0, 3.75)], [.07, .05, .02], m, g); ball((0, 0, 3.78), .08, go, g)
+        s.kopf = ball((0, .0, .12), (1.0, .86, 1.15), m, g); lid = mat('#d98a9a', .4, coat=.4)
+        s.eyes = [Eye(g, (x * .40, -.70, .38), .38, '#2f8f97', lid) for x in (-1, 1)]; br = mat('#4a2614', .5)
+        s.brow = [tube([(-.26, 0, 0), (0, -.04, .07), (.26, 0, 0)], [.03, .065, .03], br, empty((x * .43, -1.03, .84), g)) for x in (-1, 1)]
+        for x in (-1, 1):
+            for j in range(3): tube([(x * (.66 + .06 * j), -.93 + .05 * j, .56 - .06 * j), (x * (.84 + .07 * j), -1.0 + .06 * j, .72 - .1 * j)], [.035, .012], mat('#1a0f0c', .4), g)
+            ball((x * .72, -.70, -.12), (.17, .07, .11), mat('#e8806a', .7), g)
+        s.mouth = ball((0, -.88, -.42), (.28, .14, .1), mat('#3a0d10', .35), g); s.tongue = ball((0, -.96, -.5), (.14, .07, .05), mat('#d8596a', .3, coat=.5), g); s.lip = tube([(cos(a) * .3, -.95, -.42 + sin(a) * .1) for a in [j * pi / 8 for j in range(17)]], .055, mat('#d3203f', .25, coat=.9), g)
+        s.arm = [tube([(0, 0, 0)] * 3, [.13, .12, .11], m, g) for _ in range(2)]; s.hand = []
+        for x in (-1, 1):
+            h = empty((0, 0, 0), g); w_ = mat('#ffffff', .5); ball((0, 0, 0), .21, w_, h); [ball(((j - 1) * .13, -.04, .2), (.075, .08, .14), w_, h) for j in range(3)]; s.hand.append(h)
+        s.arme((-1.75, -.5, -.9), (1.75, -.5, -.9)); s.set()
+    def arme(s, l, r):
+        for i, (d, h) in enumerate(((-1, l), (1, r))): a = Vector((d * 1.02, -.15, -.75)); h = Vector(h); settube(s.arm[i], [a, (a + h) / 2 + Vector((d * .22, 0, -.15)), h], [.13, .12, .11]); s.hand[i].location = h
+    def set(s, mund=.1, gx=0, gz=0, offen=.85, brow=0, bz=0, big=1, breit=1, q=0):
+        for e in s.eyes: e.set(gx, gz, offen, 0, big)
+        for d, b in zip((-1, 1), s.brow): b.parent.rotation_euler = (0, -d * brow * .45, 0); b.parent.location.z = .87 + .1 * bz
+        w, h = .27 * breit, .03 + .24 * mund; z = -.36 - .16 * mund; s.mouth.scale = (w, .14, h); s.mouth.location.z = z; settube(s.lip, [(cos(a) * (w + .01), -.93 - .06 * abs(sin(a)), z + sin(a) * (h + .02)) for a in [j * pi / 8 for j in range(17)]], .055)
+        s.tongue.location.z = z - h * .5; s.tongue.scale = (w * .55, .08, h * .4); s.tongue.hide_render = mund < .22; s.g.scale = (s.k * (1 - q * .4), s.k * (1 - q * .4), s.k * (1 + q))
+def paris(turm=False, x=2.6):
+    """Platz in Paris am Tag: helle Häuserzeile mit blauen Dächern, Laternen, Wölkchen (mit Licht)"""
+    box((0, 2, -4.4), (40, 30, .3), mat('#cdb58c', .85, bump=6)); ball((0, 40, -6), (50, 3, 34), mat('#8fd0f0', .9, emit=.55)); r = random.Random(9); ro = mat('#4f6f9a', .6, coat=.2); fe = mat('#35507a', .25, coat=.8); we = mat('#fff7e6', .6); ir = mat('#2a3038', .4, coat=.6)
+    for k in range(6):
+        X = -9.5 + k * 3.8; H = 5.2 + r.uniform(-.4, .7); c = mat(('#f0dfb8', '#e8c9a0', '#f3e6cc', '#e2bfa8')[k % 4], .8, bump=3); box((X, 13, -4.3 + H / 2), (3.7, 3, H), c); box((X, 13, -4.3 + H + .55), (3.4, 2.6, 1.2), ro, bev=.3)
+        for i in (-1, 0, 1):
+            for z in range(3): box((X + i * 1.1, 11.45, -3.2 + z * 1.6), (.62, .12, 1.05), fe, bev=.03); box((X + i * 1.1, 11.35, -3.8 + z * 1.6), (.8, .25, .12), we, bev=.03)
+            box((X + i * 1.1, 11.6, -4.3 + H + .5), (.5, .2, .6), we, bev=.05)
+    for q in (-4.6, 4.8): tube([(q, 7.5, -4.3), (q, 7.5, -2), (q, 7.5, .2)], [.13, .08, .06], ir); ball((q, 7.5, .5), .32, mat('#fff0c0', .3, emit=.5)); cone((q, 7.5, .9), .3, .25, ir)
+    for k in range(4): wolke((-9 + k * 6, 32, 7 + (k % 2) * 3), 1.4, mat('#ffffff', .9, emit=.6), 30 + k)
+    for k in range(5): ball((-8 + k * 4.2, 10.5, -3.9), (1.0, .7, .85), mat(('#5f9f4a', '#4f8f45')[k % 2], .85, bump=3))
+    area((-6, -7, 8), (0, 0, -1), 3.2, 2300, (1, .93, .78)); area((6, -4, 3), (0, 0, -1), 4, 480, (.75, .85, 1)); area((3, 6, 6), (0, 0, -1), 3, 900, (1, .9, .7)); world((.32, .5, .72), .75)
+def hotel(wand='#2f6b62'):
+    """Vornehmes Pariser Hotelzimmer: Fenster, Goldrahmen, Kronleuchter; danach lights()"""
+    raum(wand, '#8a5630', '#f0e2c4', 'tag', 2); g = mat('#f0b436', .22, coat=1); tube([(1.5, 2.6, 7), (1.5, 2.6, 5), (1.5, 2.6, 3.5)], .05, g); tube([(1.5 + cos(a) * .95, 2.6 + sin(a) * .7, 3.3) for a in [k * pi / 12 for k in range(25)]], .06, g)
+    for k in range(8): a = k * pi / 4; x, y = 1.5 + cos(a) * .95, 2.6 + sin(a) * .7; cone((x, y, 3.55), .06, .36, mat('#fff7e6', .5), r2=.06); ball((x, y, 3.85), (.07, .07, .14), mat('#ffd86a', .4, emit=1.6)); ball((x, y, 3.05), (.07, .07, .13), mat('#dff2ff', .05, coat=1))
+def schiebermuetze(p, farbe='#7a6a4a'):
+    m = mat(farbe, .85, sss=.5, bump=12); e = empty((0, .06, .72), p.head); e.rotation_euler = (-.05, 0, 0); ball((0, .0, .22), (1.22, 1.18, .42), m, e, rot=(.12, 0, 0)); ball((0, -1.02, -.02), (.72, .45, .07), m, e, rot=(.25, 0, 0)); ball((0, .05, .64), .1, m, e); return e
+def zeitung(par=None, titel='LE JOURNAL', k=1):
+    e = empty((0, 0, 0), par); e.scale = (k,) * 3; w = mat('#f4eedd', .9); t = mat('#2a2a2e', .7); g = mat('#9a968a', .8)
+    for d in (-1, 1): box((d * .68, 0, 0), (1.36, .03, 1.9), w, e, rot=(0, 0, d * .12), bev=.01)
+    text3d(titel, .32, t, e, (0, -.12, .6), .006)
+    for c in (-1, 1):
+        for i in range(7): box((c * .66, -.11, .36 - i * .17), (1.0, .02, .06), g, e, rot=(0, 0, c * .12), bev=.005)
+    return e
+def zettel(zeilen, par=None, b=1.7, h=1.2, stempel=None):
+    """Papier nach -Y; zeilen = [(Text, Höhe z, Größe)]; stempel = Text rot schräg"""
+    e = empty((0, 0, 0), par); box((0, 0, 0), (b, .04, h), mat('#fbf3df', .85), e, bev=.012); box((0, -.02, 0), (b * .94, .03, h * .92), mat('#f3e6c4', .85), e, bev=.01); [text3d(s_, q, mat('#2a2430', .6), e, (0, -.045, z), .006) for s_, z, q in zeilen]
+    if stempel: s_ = text3d(stempel, h * .2, mat('#d3202f', .5, emit=.15), e, (0, -.06, -h * .32), .008); s_.rotation_euler = (pi / 2, -.18, 0)
+    return e
+def umschlag(par=None, k=1):
+    e = empty((0, 0, 0), par); e.scale = (k,) * 3; box((0, 0, 0), (1.7, .08, 1.1), mat('#f6ead0', .8), e, bev=.02); [tube([(d * .83, -.06, .52), (d * .4, -.07, .2), (0, -.08, -.08)], .025, mat('#c9b48a', .7), e) for d in (-1, 1)]; ball((0, -.09, -.08), (.2, .07, .2), mat('#c2203a', .3, coat=.8), e); return e
+def geldkoffer(par=None, k=1, voll=True):
+    """offener Koffer mit Scheinbündeln, Öffnung nach -Y/oben"""
+    e = empty((0, 0, 0), par); e.scale = (k,) * 3; l = mat('#7a4424', .4, coat=.5, bump=8); g = mat('#f0b436', .22, coat=1); box((0, 0, 0), (2.3, 1.5, .55), l, e, bev=.08); box((0, .82, .85), (2.3, .22, 1.5), l, e, rot=(-.18, 0, 0), bev=.08); box((0, .70, .85), (2.05, .1, 1.28), mat('#c23b4a', .8), e, rot=(-.18, 0, 0), bev=.03)
+    if voll:
+        for x in range(4):
+            for y in range(2): box((-.8 + x * .53, -.35 + y * .62, .34 + .05 * ((x + y) % 2)), (.48, .56, .22), mat('#8fc98a', .7), e, bev=.02); box((-.8 + x * .53, -.35 + y * .62, .35 + .05 * ((x + y) % 2)), (.14, .58, .23), mat('#fff3d0', .7), e, bev=.01)
+    for d in (-1, 1): box((d * .7, -.77, .1), (.24, .06, .2), g, e, bev=.02)
+    return e
+def lok(par=None):
+    """Dampflok von der Seite, fährt nach -X, Fenster des Führerstands/Wagens bei x 2.6..5; Räder z -1.3"""
+    e = empty((0, 0, 0), par); r = mat('#2f6b52', .3, coat=.8); s_ = mat('#23242a', .4, coat=.6); ro = mat('#c23b2c', .35, coat=.7); g = mat('#f0b436', .22, coat=1); cone((-2.2, 0, 0), .85, 3.6, r, e, rot=(0, R(90), 0), r2=.85, bev=.08); cone((-4.05, 0, 0), .9, .3, s_, e, rot=(0, R(90), 0), r2=.9, bev=.06); cone((-3.3, 0, 1.15), .3, .9, s_, e, r2=.42); ball((-1.9, 0, .85), (.38, .38, .45), g, e); box((-1.6, 0, -.85), (5.4, 1.5, .35), ro, e, bev=.06)
+    for x in (-3.0, -1.0): tube([(x, .87 * cos(a), .87 * sin(a)) for a in [k * pi / 10 for k in range(21)]], .05, g, e)
+    ball((-4.25, -.3, .35), .22, mat('#fff0c0', .2, emit=1.2), e); s_r = []
+    for x, q in ((-3.4, .5), (-2.2, .5), (-.9, .72), (.6, .72)):
+        w = empty((x, -.85, -1.55 + q), e); tube([(cos(a) * q, 0, sin(a) * q) for a in [k * pi / 10 for k in range(21)]], .11, s_, w); [box((0, 0, 0), (q * 1.9, .08, .1), ro, w, rot=(0, k * pi / 3, 0), bev=.02) for k in range(3)]; s_r.append(w)
+    return e, s_r
+def dampfer(par=None, name=''):
+    """Ozeandampfer von der Seite, Bug nach -X, Deck z .5"""
+    e = empty((0, 0, 0), par); s_ = mat('#24304a', .35, coat=.7); w = mat('#fbf7ee', .5); ro = mat('#c23b2c', .35, coat=.7); box((.4, 0, -.35), (7.2, 1.7, 1.5), s_, e, bev=.25); cone((-3.6, 0, -.35), .95, 2.0, s_, e, rot=(0, R(-90), 0), r2=.1, seg=4); box((.3, 0, .5), (7.6, 1.8, .16), w, e, bev=.05); box((.8, 0, 1.0), (4.6, 1.3, .9), w, e, bev=.08)
+    for x in (-.6, 1.0, 2.6): cone((x, .1, 2.1), .42, 1.5, ro, e, r2=.42); cone((x, .1, 2.75), .44, .3, mat('#23242a', .4), e, r2=.44)
+    for k in range(9): ball((-2.3 + k * .72, -.87, -.15), (.15, .06, .15), mat('#ffd86a', .3, emit=.8), e)
+    return e

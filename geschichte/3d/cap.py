@@ -38,7 +38,7 @@ def tag(im, t):
         o.putalpha(o.getchannel('A').point(lambda v: int(v * a))); im.paste(o, (0, 0), o)
     return im
 if __name__ == '__main__':
-    n = -int(-(T[-1]['end'] * 30 - 1e-6) // 1); ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', '30', '-i', '-', '-c:v', 'libx264', '-crf', '20', '-maxrate', '6M', '-bufsize', '12M', '-preset', 'medium', '-pix_fmt', 'yuv420p', 'stumm-v.mp4'], stdin=subprocess.PIPE)
+    n = -int(-(T[-1]['end'] * 30 - 1e-6) // 1); ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', '30', '-i', '-', '-c:v', 'libx264', '-crf', '20', '-maxrate', '5M', '-bufsize', '10M', '-preset', 'medium', '-pix_fmt', 'yuv420p', 'stumm-v.mp4'], stdin=subprocess.PIPE)
     for i in range(n):
         im = Image.open(f'fr/{i:04d}.jpg').resize((1080, 1920), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2.2, 70, 2)); ff.stdin.write(tag(cap(im, i / 30), i / 30).tobytes())
     ff.stdin.close(); ff.wait()

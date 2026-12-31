@@ -364,5 +364,23 @@
   "musik": "neu (Projektordner ki-labor/geschichte-autopilot/musik/pizzicato-balalaika.mp3)",
   "credits": 1309,
   "szenen": "state/geschichte/2026-12-30-rasputin/"
+ },
+ {
+  "datum": "2026-12-31",
+  "thema": "Victor Lustig – Eiffel Tower",
+  "titel": "You just bought the Eiffel Tower. For scrap.",
+  "status": "oeffentlich",
+  "geplant_fuer": "2026-12-31T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-8252235553400467674",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=1077035926207807797",
+  "youtube_titel": "How Did One Man Sell the Eiffel Tower? #shorts",
+  "quelle": "Smithsonian Magazine 2012 + 2016; NYT 21.6.1961 + 2.9.1935; toureiffel.paris; Missouri death certificate 1947 (Verkauf selbst nur durch das Buch Johnson/Miller 1961 belegt)",
+  "dauer_s": 64.7,
+  "erzaehlung": "du-v1",
+  "look": "3d-spielzeug",
+  "stimme": "oliver",
+  "musik": "ki-labor/geschichte-autopilot/musik/pizzicato.mp3",
+  "credits": 912,
+  "szenen": "state/geschichte/2026-12-31-lustig/"
  }
 ]

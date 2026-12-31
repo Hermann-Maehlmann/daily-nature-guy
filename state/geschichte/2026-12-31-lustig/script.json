@@ -1,0 +1,277 @@
+{
+ "titel": "You just bought the Eiffel Tower. For scrap.",
+ "quelle": "Smithsonian Magazine 2012 + 2016 (after J. F. Johnson & F. Miller, The Man Who Sold the Eiffel Tower, 1961); toureiffel.paris; EBSCO Research Starters; NYT 2.9.1935; Missouri death certificate 1947",
+ "format": "3d",
+ "atempo": 1.08,
+ "pause_max": 0.24,
+ "irrsinn": "Du hast den Eiffelturm als Schrott gekauft, und er beschwert sich",
+ "erklaerung_beat": 21,
+ "faden": "der sprechende Eiffelturm: Ware, Zeuge, Quittung",
+ "frage": "Wer war der Verkaeufer?",
+ "einsatz": "dein ganzes Geld und dein Ruf",
+ "fehler_beat": 11,
+ "wende_beat": 18,
+ "payoff_beat": 22,
+ "tafel": [
+  [
+   "PARIS",
+   "1925",
+   3,
+   "paris"
+  ],
+  [
+   "VICTOR LUSTIG",
+   "con man",
+   21,
+   "victor",
+   "and"
+  ],
+  [
+   "HOW TRUE IS IT?",
+   "told in a 1961 book, never proven",
+   23,
+   "and"
+  ]
+ ],
+ "beats": [
+  {
+   "say": "You just bought the *Eiffel Tower!* For *SCRAP!*",
+   "sprich": "[shocked, fast] You just BOUGHT the Eiffel Tower! For SCRAP!",
+   "sfx": [
+    [
+     "kasse",
+     "bought",
+     0.8
+    ],
+    [
+     "schreck",
+     "scrap",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "*EXCUSE* me?! Get *OFF* my leg!",
+   "sprich": "[offended French diva voice, shrieking] EXCUSE me?! Get OFF my leg!",
+   "farbe": "#ffb070"
+  },
+  {
+   "say": "And the seller? *GONE!* Who *WAS* that man?",
+   "sprich": "[panicked, fast] And the seller? GONE! Who WAS that man?",
+   "sfx": [
+    [
+     "whoosh",
+     "gone"
+    ]
+   ]
+  },
+  {
+   "say": "Go back! Paris, 1925. You deal in scrap. A secret *letter* arrives.",
+   "sprich": "[fast, storytelling] Go back! Paris, nineteen twenty-five. You deal in SCRAP. A secret LETTER arrives.",
+   "sfx": [
+    [
+     "rueckspulen",
+     "go",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "The *government* invites you to the fanciest *hotel* in town!",
+   "sprich": "[excited, fast] The GOVERNMENT invites you to the fanciest HOTEL in town!",
+   "sfx": [
+    [
+     "chor",
+     "hotel",
+     0.6
+    ]
+   ]
+  },
+  {
+   "say": "The tower costs too much. We're tearing it *DOWN.*",
+   "sprich": "[smooth elegant gentleman voice, grave] The tower costs too much. We're tearing it DOWN.",
+   "sfx": [
+    [
+     "bumm",
+     "down"
+    ]
+   ],
+   "farbe": "#7fe0b0"
+  },
+  {
+   "say": "Tearing *WHO* down?!",
+   "sprich": "[offended French diva voice, screaming] Tearing WHO down?!",
+   "farbe": "#ffb070"
+  },
+  {
+   "say": "But it sounds *true!* It was only built for *twenty* years!",
+   "sprich": "[disbelieving, fast] But it sounds TRUE! It was only built for TWENTY years!"
+  },
+  {
+   "say": "Seven thousand tons of iron. Tell *NOBODY.*",
+   "sprich": "[smooth elegant gentleman voice, tempting] Seven thousand tons of iron. Tell NOBODY.",
+   "sfx": [
+    [
+     "fels",
+     "iron",
+     0.7
+    ]
+   ],
+   "farbe": "#7fe0b0"
+  },
+  {
+   "say": "But why so *secret?* He leans in.",
+   "sprich": "[tense, suspicious] But WHY so secret? He leans in.",
+   "sfx": [
+    [
+     "herzschlag",
+     "he",
+     0.6
+    ]
+   ]
+  },
+  {
+   "say": "We officials are so badly *PAID.*",
+   "sprich": "[smooth elegant gentleman voice, whispering] We officials are so badly PAID.",
+   "farbe": "#7fe0b0",
+   "stille": [
+    5
+   ]
+  },
+  {
+   "say": "A *BRIBE?* So he must be *REAL!*",
+   "sprich": "[relieved, excited, fast] A BRIBE? So he must be REAL!"
+  },
+  {
+   "say": "Don't pay him. *DON'T* pay him! You pay him *EVERYTHING.*",
+   "sprich": "[alarmed, faster] Don't pay him. DON'T pay him! You pay him EVERYTHING.",
+   "sfx": [
+    [
+     "kasse",
+     "everything"
+    ]
+   ],
+   "stille": [
+    6
+   ]
+  },
+  {
+   "say": "Congratulations! She's all *YOURS!*",
+   "sprich": "[smooth elegant gentleman voice, cheerful] Congratulations! She's all YOURS!",
+   "farbe": "#7fe0b0"
+  },
+  {
+   "say": "So you wait for your tower. He's on a train to *VIENNA!*",
+   "sprich": "[breathless, frantic] So you wait for your tower. He's on a TRAIN to VIENNA!",
+   "sfx": [
+    [
+     "zug",
+     "train",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "Call the *POLICE,* you walnut!",
+   "sprich": "[offended French diva voice, shouting] Call the POLICE, you walnut!",
+   "farbe": "#ffb070"
+  },
+  {
+   "say": "But then all of Paris *laughs* at you. So you say *NOTHING.*",
+   "sprich": "[embarrassed, fast] But then all of Paris LAUGHS at you. So you say NOTHING.",
+   "sfx": [
+    [
+     "raunen",
+     "paris",
+     0.8
+    ]
+   ],
+   "stille": [
+    11
+   ]
+  },
+  {
+   "say": "In Vienna, he checks every *newspaper.* Not one *word.*",
+   "sprich": "[suspicious, fast] In Vienna, he checks EVERY newspaper. Not one WORD.",
+   "sfx": [
+    [
+     "whoosh",
+     "newspaper",
+     0.6
+    ]
+   ]
+  },
+  {
+   "say": "Nobody noticed? Let's sell it *AGAIN!*",
+   "sprich": "[smooth elegant gentleman voice, delighted, laughing] Nobody noticed? Let's sell it AGAIN!",
+   "sfx": [
+    [
+     "kasse",
+     "again",
+     0.8
+    ]
+   ],
+   "farbe": "#7fe0b0"
+  },
+  {
+   "say": "*AGAIN?!*",
+   "sprich": "[offended French diva voice, screaming] AGAIN?!",
+   "sfx": [
+    [
+     "schreck",
+     "again",
+     0.6
+    ]
+   ],
+   "farbe": "#ffb070"
+  },
+  {
+   "say": "But this time, the dealer calls the police. So he runs to *AMERICA!*",
+   "sprich": "[frantic, faster] But this time, the dealer calls the POLICE. So he runs to AMERICA!",
+   "sfx": [
+    [
+     "whoosh",
+     "runs"
+    ]
+   ]
+  },
+  {
+   "say": "That was Victor *Lustig.* And the bribe was the *TRICK.* Who fakes a *greedy* official?",
+   "sprich": "[fast, revealing] That was Victor LUSTIG. And the bribe was the TRICK. Who fakes a GREEDY official?",
+   "sfx": [
+    [
+     "impact",
+     "trick",
+     0.8
+    ]
+   ],
+   "stille": [
+    8
+   ]
+  },
+  {
+   "say": "He dies a prisoner. The job on his death certificate? *SALESMAN.*",
+   "sprich": "[conspiratorial, fast] He dies a prisoner. The job on his death certificate? SALESMAN.",
+   "sfx": [
+    [
+     "bumm",
+     "salesman"
+    ]
+   ],
+   "stille": [
+    10
+   ]
+  },
+  {
+   "say": "And you? You still have the *receipt* for the Eiffel Tower!",
+   "sprich": "[laughing, breathless] And you? You still have the RECEIPT for the Eiffel Tower!",
+   "sfx": [
+    [
+     "riss",
+     "receipt",
+     0.4
+    ]
+   ]
+  }
+ ]
+}
