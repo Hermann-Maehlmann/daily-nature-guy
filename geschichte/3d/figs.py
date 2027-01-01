@@ -410,3 +410,99 @@ def dampfer(par=None, name=''):
     for x in (-.6, 1.0, 2.6): cone((x, .1, 2.1), .42, 1.5, ro, e, r2=.42); cone((x, .1, 2.75), .44, .3, mat('#23242a', .4), e, r2=.44)
     for k in range(9): ball((-2.3 + k * .72, -.87, -.15), (.15, .06, .15), mat('#ffd86a', .3, emit=.8), e)
     return e
+# ---------- 1.1.2027 Emu War: Emu, Emu-Herde, Outback, Schlapphut, Lewis-MG, Laster, Wappen ----------
+def straehnen(liste, rad, m, par=None):
+    """viele Strähnen/Halme/Federn als EIN Objekt; liste = [[p0, p1, p2], ...], rad = Radien je Punkt"""
+    cu = bpy.data.curves.new('s', 'CURVE'); cu.dimensions = '3D'; cu.bevel_depth = 1; cu.bevel_resolution = 1; cu.resolution_u = 4; cu.use_fill_caps = True
+    for P in liste:
+        sp = cu.splines.new('BEZIER'); sp.bezier_points.add(len(P) - 1)
+        for b, q, r in zip(sp.bezier_points, P, rad): b.co = q; b.handle_left_type = b.handle_right_type = 'AUTO'; b.radius = r
+    return link(bpy.data.objects.new('s', cu), m, par)
+class Emu:
+    """Sprechender Emu: Kopf-Mitte (0,0,0), blickt nach -Y, Füße bei z -5.6*k (auf dem Boden: root.location.z = -4.2 + 5.6*k). set() Gesicht, lauf(t) Beine, hals(dx, dz) Kopf verschieben"""
+    def __init__(s, k=1, seed=1, medaille=False):
+        s.k = k; r = random.Random(seed); s.root = empty(); s.g = g = empty((0, 0, 0), s.root); g.scale = (k,) * 3; s.head = h = empty((0, 0, 0), g); sk = s.sk = mat('#6fa3bd', .5, sss=.3, bump=6); fe = mat('#7a5c3c', .8, sss=.5, bump=12); f2 = mat('#57402a', .8, sss=.5, bump=12); dk = mat('#2c2226', .7, sss=.3, bump=14); sn = mat('#4a4048', .3, coat=.6)
+        ball((0, .05, 0), (.74, .78, .68), sk, h)
+        s.eyes = [Eye(h, (d * .40, -.46, .22), .37, '#d9781e', sk) for d in (-1, 1)]; s.brow = [tube([(-.25, 0, 0), (0, -.04, .06), (.25, 0, 0)], [.04, .08, .04], dk, empty((d * .42, -.80, .66), h)) for d in (-1, 1)]
+        s.up = ball((0, -.95, -.14), (.34, .66, .13), sn, h); ball((0, -1.5, -.18), (.14, .16, .1), sn, h); s.jaw = empty((0, -.45, -.24), h); ball((0, -.48, -.03), (.29, .58, .09), sn, s.jaw); ball((0, -.42, .03), (.23, .48, .07), mat('#d8596a', .3, coat=.6), s.jaw)
+        for d in (-1, 1): ball((d * .13, -1.22, -.06), (.05, .09, .04), mat('#17100f', .6), h)
+        straehnen([[(cos(a) * q, .1 + sin(a) * q, .58), (cos(a) * q * 1.5, .15 + sin(a) * q * 1.5, .95 + r.uniform(0, .2)), (cos(a) * q * 2.4 + r.uniform(-.1, .1), .25 + sin(a) * q * 2.2, 1.05 + r.uniform(-.1, .35))] for a, q in [(r.uniform(0, 6.28), r.uniform(.05, .36)) for _ in range(46)]], [.07, .06, .012], dk, h)
+        s.neck = tube([(0, 0, 0)] * 4, [.34, .36, .5, .85], sk, g); s.nf = None
+        ball((0, 2.35, -2.7), (1.35, 1.95, 1.15), f2, g); L1, L2 = [], []
+        for i in range(330):
+            a = r.uniform(0, 2 * pi); z = r.uniform(-.55, 1); q = math.sqrt(1 - z * z); n = Vector((cos(a) * q, sin(a) * q, z)); p = Vector((n.x * 1.3, 2.35 + n.y * 1.9, -2.7 + n.z * 1.1)); o = Vector((n.x * .35, n.y * .3 + .25, -.35)); (L1 if i % 3 else L2).append([p, p + n * .16 + o * .6, p + n * .1 + o * 1.5])
+        for i in range(70):
+            a = r.uniform(0, 2 * pi); z = r.uniform(-2.5, -1.35); q = lerp(.42, .95, (-1.35 - z) / 1.15); p = Vector((cos(a) * q, .75 + (-1.35 - z) * .3 + sin(a) * q * .8, z)); o = Vector((cos(a) * .22, sin(a) * .2, -.3)); L1.append([p, p + o * .7, p + o * 1.6])
+        straehnen(L1, [.1, .085, .015], fe, g); straehnen(L2, [.1, .085, .015], f2, g); s.leg = []
+        for d in (-1, 1):
+            e = empty((d * .52, 2.35, -3.4), g); ball((0, 0, -.1), (.42, .5, .55), f2, e); kn = empty((0, 0, -.55), e); tube([(0, 0, .1), (0, .12, -.5), (0, .05, -1.0)], [.17, .13, .12], sn, kn); fu = empty((0, .05, -1.05), kn); [tube([(0, 0, .05), (x * .2, -.3, -.05), (x * .38, -.62, -.08)], [.12, .11, .05], sn, fu) for x in (-1, 0, 1)]; s.leg.append((e, kn, fu))
+        if medaille: go = mat('#f0b436', .2, coat=1, emit=.1); b = mat('#c2203a', .6, sss=.4); [tube([(d * .5, .1, -1.0), (d * .48, -.62, -1.35), (0, -1.0, -1.95)], .08, b, g) for d in (-1, 1)]; cone((0, -1.05, -2.3), .46, .12, go, g, rot=(R(90), 0, 0), r2=.46, bev=.04); text3d('1', .5, mat('#8a5a10', .4), g, (0, -1.13, -2.47))
+        s.hals(); s.set(); s.beine(0, 0)
+    def hals(s, dx=0, dz=0, dy=0, rot=(0, 0, 0)):
+        h = Vector((dx, dy, dz)); s.head.location = h; s.head.rotation_euler = rot; settube(s.neck, [h + Vector((0, .25, -.25)), h * .75 + Vector((0, .45, -.95)), h * .3 + Vector((0, .75, -1.75)), (0, 1.25, -2.5)], [.34, .36, .48, .85])
+    def set(s, mund=.1, gx=0, gz=0, offen=.85, brow=0, bz=0, big=1):
+        for e in s.eyes: e.set(gx, gz, offen, 0, big)
+        for d, b in zip((-1, 1), s.brow): b.parent.rotation_euler = (0, -d * brow * .45, 0); b.parent.location.z = .66 + .1 * bz
+        s.jaw.rotation_euler = (.06 + .62 * mund, 0, 0)
+    def beine(s, a, b):
+        for (e, kn, fu), q in zip(s.leg, (a, b)): e.rotation_euler = (q, 0, 0); kn.rotation_euler = (-max(0, q) * .9 - .05, 0, 0); fu.rotation_euler = (-q * .3, 0, 0)
+    def lauf(s, t, w=15, amp=.75, ph=0): a = amp * sin(t * w + ph); s.beine(a, -a); s.g.location.z = .16 * s.k * abs(cos(t * w + ph)); return a
+class EmuKlein:
+    """schlichter Emu für Herden (läuft in lokale -Y-Richtung, Füße bei z 0, ~3.6 hoch bei k=1); set(t) laufen, pick=True frisst"""
+    _f = {}
+    def __init__(s, loc, rot=0, k=1, seed=0):
+        r = random.Random(seed); s.r = empty(loc); s.r.rotation_euler = (0, 0, rot); s.r.scale = (k,) * 3; s.p = r.uniform(0, 6); s.w = r.uniform(13, 17); b = mat(('#7a5c3c', '#6a4e33', '#866845')[seed % 3], .85, sss=.5, bump=12); d = mat('#4a4048', .4); n = mat('#6fa3bd', .5, sss=.3); s.b = empty((0, 0, 0), s.r); ball((0, .35, 1.75), (.62, .95, .58), b, s.b, rot=(-.12, 0, 0))
+        for q in range(7): a = q * .9; ball((cos(a) * .36, .5 + sin(a) * .5, 1.55 + .12 * (q % 3)), (.33, .5, .42), b, s.b)
+        s.h = empty((0, -.3, 1.9), s.b); tube([(0, .1, -.1), (0, -.18, .55), (0, -.22, 1.3)], [.3, .16, .14], n, s.h); ball((0, -.26, 1.45), (.24, .3, .23), n, s.h); cone((0, -.62, 1.4), .12, .45, d, s.h, rot=(R(90), 0, 0)); ball((0, -.1, 1.68), (.14, .16, .12), mat('#2c2226', .7, sss=.3, bump=14), s.h)
+        for x in (-1, 1): ball((x * .16, -.42, 1.54), .115, mat('#fdf8ee', .12, coat=1), s.h); ball((x * .17, -.51, 1.55), .06, mat('#0b0708', .08, coat=1), s.h)
+        s.l = []
+        for x in (-1, 1): e = empty((x * .25, .35, 1.35), s.b); tube([(0, 0, 0), (0, .1, -.65), (0, 0, -1.3)], [.13, .07, .06], d, e); ball((0, -.12, -1.32), (.13, .25, .05), d, e); s.l.append(e)
+    def set(s, t, lauf=1, pick=0):
+        a = .75 * lauf * sin(t * s.w + s.p); s.l[0].rotation_euler = (a, 0, 0); s.l[1].rotation_euler = (-a, 0, 0); s.b.location.z = .12 * lauf * abs(cos(t * s.w + s.p)); s.h.rotation_euler = (.15 * lauf + pick * (1.75 + .25 * sin(t * 9 + s.p)) + .06 * sin(t * s.w + s.p), 0, 0)
+def outback(weizen=True, zaun=False, vorn=-1.0, wasser=False):
+    """Rote Erde, Weizenfeld, Eukalyptus, Hitzehimmel, Licht. wasser=True: Damm/Wasserloch statt Weizen"""
+    er = mat('#c4683a', .9, bump=5); box((0, 6, -4.4), (70, 60, .3), er); ball((0, 46, -7), (80, 3, 64), mat('#7cc6f0', .9, emit=.55)); ball((0, 43, -11), (50, 2, 14), mat('#ffe2b0', .9, emit=.5)); r = random.Random(8)
+    for k in range(9): x = -17 + k * 4.2 + r.uniform(-1, 1); y = r.uniform(20, 27); tube([(x, y, -4.3), (x + .3, y, -2), (x + r.uniform(-.5, .8), y, .2)], [.3, .22, .16], mat('#e8dcc8', .7, bump=4)); [ball((x + r.uniform(-1.3, 1.5), y, .6 + r.uniform(-.5, .9)), (r.uniform(.8, 1.3), .8, r.uniform(.5, .8)), mat(('#7f9a5a', '#6a8a52')[q % 2], .9, bump=4)) for q in range(5)]
+    for k in range(4): wolke((-12 + k * 8, 38, 8 + (k % 2) * 3), 1.5, mat('#ffffff', .9, emit=.6), 40 + k)
+    if weizen:
+        H, A = [], []
+        for i in range(1500):
+            y = vorn + 17 * r.random() ** 1.5; x = r.uniform(-1, 1) * (4.5 + y * .55); h = r.uniform(1.0, 1.45); w = r.uniform(-.15, .2); H.append([(x, y, -4.3), (x + w * .4, y, -4.3 + h * .6), (x + w, y, -4.3 + h)]); A.append([(x + w, y, -4.35 + h), (x + w * 1.3, y, -4.1 + h), (x + w * 1.8, y, -3.9 + h)])
+        straehnen(H, [.035, .03, .025], mat('#d9a53a', .8)); straehnen(A, [.05, .095, .02], mat('#f2c250', .7, sss=.4))
+    else: [ball((r.choice((-1, 1)) * r.uniform(3, 11), r.uniform(3, 16), -4.2), (r.uniform(.4, .9), .5, r.uniform(.3, .6)), mat(('#9aa05a', '#b59a4a')[k % 2], .9, bump=6)) for k in range(16)]
+    if wasser: ball((0, 7.5, -4.33), (6.5, 3.6, .14), mat('#3f8fb0', .08, coat=1, bump=1.5)); tube([(-8, 11.3, -4.2), (-3, 11.9, -3.7), (3, 11.9, -3.7), (8, 11.3, -4.2)], [.6, .9, .9, .6], er)
+    if zaun: drahtzaun((0, zaun if zaun is not True else 4, 0))
+    area((-6, -7, 8), (0, 0, -1), 3.2, 2300, (1, .9, .7)); area((6, -4, 3), (0, 0, -1), 4, 420, (.75, .85, 1)); area((3, 6, 6), (0, 0, -1), 3, 1100, (1, .85, .6)); world((.42, .5, .62), .75)
+def drahtzaun(loc=(0, 0, 0), h=2.6, par=None, n=7, b=2.2):
+    e = empty(loc, par); m = mat('#8a6a48', .85, bump=8); w = mat('#8d98a3', .3, coat=.6); X = b * (n - 1) / 2; [tube([(-X + i * b, 0, -4.4), (-X + i * b + .04, 0, -4.3 + h * .5), (-X + i * b, 0, -4.2 + h)], .14, m, e) for i in range(n)]
+    straehnen([[(-X - 1, -.14, -4.2 + h * z), (0, -.14, -4.22 + h * z), (X + 1, -.14, -4.2 + h * z)] for z in (.15, .38, .61, .84, .96)], [.03] * 3, w, e); straehnen([[(-X + j * .44, -.13, -4.2), (-X + j * .44, -.13, -4.2 + h * .45), (-X + j * .44, -.13, -4.2 + h * .9)] for j in range(int(X * 2 / .44) + 1)], [.017] * 3, w, e); return e
+def schlapphut(p, farbe='#a98a58', federn=0, band='#6a4a2a'):
+    """australischer Slouch Hat, linke Krempe (im Bild rechts) hochgeklappt; federn = Anzahl Emu-Federn"""
+    m = mat(farbe, .8, sss=.5, bump=12); e = empty((0, .06, .72), p.head); e.rotation_euler = (-.1, 0, 0); lathe([(.02, .86), (.35, .8), (.62, .86), (.84, .7), (.95, .1), (1.0, .02)], m, e); tube([(cos(a) * .98, sin(a) * .98, .14) for a in [k * pi / 16 for k in range(33)]], .085, mat(band, .7, sss=.4), e); vs, fs = [], []
+    for i in range(41):
+        a = i / 40 * 2 * pi; u = max(0, cos(a)) ** 1.5
+        for q in (0, .5, 1): R_ = .93 + .68 * q * (1 - .8 * u); vs.append((cos(a) * R_, sin(a) * R_, .02 - .07 * q * (1 - u) + .78 * q * u))
+    for i in range(40): [fs.append((i * 3 + q, i * 3 + q + 1, i * 3 + q + 4, i * 3 + q + 3)) for q in (0, 1)]
+    me = bpy.data.meshes.new('kr'); me.from_pydata(vs, [], fs); smooth(me); o = link(bpy.data.objects.new('kr', me), m, e); q = o.modifiers.new('s', 'SOLIDIFY'); q.thickness = .08; u_ = o.modifiers.new('u', 'SUBSURF'); u_.levels = u_.render_levels = 1; ball((1.12, -.12, .42), (.06, .17, .17), mat('#f0b436', .22, coat=1), e)
+    if federn: r = random.Random(2); straehnen([[(1.1, -.1, .4), (1.25 + r.uniform(-.1, .2), r.uniform(-.3, .2), 1.0), (1.45 + r.uniform(-.3, .45), r.uniform(-.45, .4), 1.35 + r.uniform(-.3, .4))] for _ in range(federn)], [.05, .06, .012], mat('#57402a', .8, sss=.5), e)
+    return e
+def lewis(par=None, k=1):
+    """Lewis-MG als Spielzeug: dicker Kühlmantel nach -X, Tellermagazin, Kolben nach +X, Zweibein; Mündungsfeuer .knall"""
+    e = empty((0, 0, 0), par); e.scale = (k,) * 3; m = mat('#4b525e', .3, coat=.8); d = mat('#2f343d', .35, coat=.6); h = mat('#7a4a26', .5, coat=.4, bump=8); cone((-1.15, 0, 0), .2, 1.9, m, e, rot=(0, R(90), 0), r2=.2, bev=.04); cone((-2.2, 0, 0), .12, .3, d, e, rot=(0, R(90), 0), r2=.14); box((.2, 0, -.02), (1.0, .26, .34), d, e, bev=.05); cone((.05, 0, .27), .52, .18, m, e, r2=.52, bev=.04); [box((.05, 0, .37), (.95, .05, .03), d, e, rot=(0, 0, j * pi / 4), bev=.01) for j in range(4)]; box((1.15, 0, -.12), (1.0, .2, .36), h, e, rot=(0, .12, 0), bev=.08); box((.45, 0, -.35), (.16, .16, .42), h, e, rot=(0, -.3, 0), bev=.04)
+    s_ = [tube([(-1.5, 0, -.15), (-1.5, y * .3, -.6), (-1.5, y * .55, -1.05)], .055, d, e) for y in (-1, 1)]; kn = knall(e, .62); kn.location = (-2.75, 0, 0); kn.scale = (.001,) * 3; return e, kn, s_
+def laster(par=None, farbe='#5f7a4a'):
+    """Pritschenwagen um 1930, fährt nach -X; Räder unten z -1.5, Pritsche oben z .35 bei x .4..3.4. Rückgabe (e, Räder)"""
+    e = empty((0, 0, 0), par); m = mat(farbe, .35, coat=.7); d = mat('#23242a', .5, coat=.3); h = mat('#8a5f38', .7, bump=6); g = mat('#d9dde2', .2, coat=1); box((-2.5, 0, -.25), (1.7, 1.2, .85), m, e, bev=.15); box((-3.4, 0, -.25), (.14, 1.0, .8), g, e, bev=.05); box((-.95, 0, .2), (1.5, 1.6, 1.0), m, e, bev=.1); box((-.9, 0, 1.55), (1.75, 1.75, .18), m, e, bev=.08); [box((x, y, 1.05), (.12, .12, .95), m, e, bev=.03) for x in (-1.6, -.25) for y in (-.72, .72)]; box((1.9, 0, 0), (3.6, 1.9, .2), h, e, bev=.04); [box((1.9, y, .42), (3.6, .1, .34), h, e, bev=.03) for y in (-.92, .92)]; box((0, 0, -.55), (6.2, .9, .22), d, e, bev=.05); W_ = []
+    for y in (-.5, .5): ball((-3.35, y * 1.3, .1), .24, mat('#fff0c0', .2, emit=.8), e)
+    for x in (-2.5, 2.3):
+        for y in (-.95, .95): w = empty((x, y, -.9), e); cone((0, 0, 0), .62, .3, d, w, rot=(R(90), 0, 0), r2=.62, bev=.1); cone((0, -.14 if y < 0 else .14, 0), .32, .1, mat('#e9d9a8', .4), w, rot=(R(90), 0, 0), r2=.32); [box((0, -.2 if y < 0 else .2, 0), (.56, .03, .07), d, w, rot=(0, j * pi / 3, 0), bev=.01) for j in range(3)]; W_.append(w)
+        box((x, -.95, -.22), (1.5, .5, .1), m, e, bev=.04)
+    return e, W_
+def wappen(par=None, k=1):
+    """Spielzeug-Version des australischen Wappens von 1912: Schild mit 6 Feldern, Stern, Känguru links, Emu rechts, Schriftband"""
+    e = empty((0, 0, 0), par); e.scale = (k,) * 3; g = mat('#f0b436', .22, coat=1); w = mat('#fbf7ee', .6); C = ('#fbf7ee', '#2257c9', '#3f78d0', '#f6d23c', '#f6e7a0', '#e9e4d4'); box((0, 0, .1), (1.9, .2, 1.75), g, e, bev=.12); box((0, 0, -.72), (1.3, .2, .6), g, e, rot=(0, R(45), 0), bev=.1)
+    for i in range(6): box((-.56 + .56 * (i % 3), -.11, .5 - .72 * (i // 3)), (.5, .1, .64), mat(C[i], .5), e, bev=.05)
+    box((-.56, -.19, .5), (.5, .06, .12), mat('#c2203a', .5), e, bev=.01); box((-.56, -.19, .5), (.12, .06, .62), mat('#c2203a', .5), e, bev=.01); [ball((x * .1, -.19, .5 + z * .12), .05, w, e) for x, z in ((0, 1.6), (0, -1.6), (1.2, .2), (-1.2, .2), (.5, -.4))]; ball((.56, -.19, .5), (.15, .05, .15), g, e); ball((-.56, -.19, -.22), (.17, .05, .1), mat('#c2203a', .5), e); ball((0, -.19, -.22), (.15, .05, .12), mat('#17110f', .5), e); ball((.56, -.19, -.22), (.17, .05, .1), mat('#c2203a', .5), e)
+    v = [(cos(i * pi / 7 + pi / 2) * (.42 if i % 2 == 0 else .2), 0, 1.5 + sin(i * pi / 7 + pi / 2) * (.42 if i % 2 == 0 else .2)) for i in range(14)]; me = bpy.data.meshes.new('st'); me.from_pydata(v, [], [tuple(range(14))]); o = link(bpy.data.objects.new('st', me), g, e); o.modifiers.new('s', 'SOLIDIFY').thickness = .12
+    f = mat('#c9743c', .7, sss=.4, bump=10); x = -1.75; ball((x, 0, -.5), (.5, .32, .62), f, e); ball((x + .12, 0, .15), (.33, .26, .5), f, e); ball((x + .2, -.05, .82), (.27, .25, .3), f, e); ball((x + .42, -.1, .74), (.24, .15, .14), f, e); ball((x + .64, -.1, .76), .06, mat('#17110f', .4), e); ball((x + .3, -.26, .9), .07, mat('#0b0708', .1, coat=1), e); [ball((x + .08 + q * .16, 0, 1.2), (.08, .06, .26), f, e, rot=(0, .15 - .2 * q, 0)) for q in (0, 1)]; tube([(x + .25, -.2, .3), (x + .6, -.25, .25), (x + .85, -.2, .4)], [.1, .08, .06], f, e); tube([(x - .3, 0, -.7), (x - .8, .1, -1.1), (x - 1.2, .1, -1.15)], [.2, .14, .05], f, e); ball((x + .25, -.15, -1.12), (.45, .16, .12), f, e)
+    E_ = EmuKlein((1.95, .1, -1.22), -pi / 2, .78, 1); E_.r.parent = e; E_.set(0, 0); box((0, -.1, -1.42), (3.6, .2, .46), w, e, bev=.08); text3d('AUSTRALIA', .34, mat('#22356a', .5), e, (0, -.22, -1.54)); [ball((d * (.5 + .32 * q), .05, -1.05 + .1 * (q % 2)), .13, mat('#ffd23c', .7, emit=.1), e) for d in (-1, 1) for q in range(4)]; return e, E_

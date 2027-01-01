@@ -382,5 +382,23 @@
   "musik": "ki-labor/geschichte-autopilot/musik/pizzicato.mp3",
   "credits": 912,
   "szenen": "state/geschichte/2026-12-31-lustig/"
+ },
+ {
+  "datum": "2027-01-01",
+  "thema": "The Great Emu War",
+  "titel": "You have machine guns. The birds are winning.",
+  "status": "oeffentlich",
+  "geplant_fuer": "2027-01-01T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-2549201943375101210",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-6946825919696384251",
+  "youtube_titel": "How Did Australia Lose a War to Emus? #shorts",
+  "quelle": "Britannica (Emu War); Trove: West Australian 3.11.1932, Daily News 9.11.1932; SMH 8.11.1932; Australian Geographic 2016; HistoryExtra; ABC News 2022; Guardian 2023; aph.gov.au (Coat of Arms)",
+  "dauer_s": 64.4,
+  "erzaehlung": "du-v1",
+  "look": "3d-spielzeug",
+  "stimme": "oliver",
+  "musik": "ki-labor/geschichte-autopilot/musik/pizzicato-banjo.mp3",
+  "credits": 2924,
+  "szenen": "state/geschichte/2027-01-01-emu-war/"
  }
 ]

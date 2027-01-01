@@ -1,0 +1,279 @@
+{
+ "titel": "You have machine guns. The birds are winning.",
+ "quelle": "Britannica (Emu War); West Australian 3.11.1932 + Daily News 9.11.1932 + SMH 8.11.1932 (Trove); Australian Geographic 2016; HistoryExtra; ABC News 2022; Guardian 2023; aph.gov.au (Coat of Arms)",
+ "format": "3d",
+ "atempo": 1.15,
+ "pause_max": 0.15,
+ "irrsinn": "Eine Armee mit Maschinengewehren verliert gegen Laufvoegel",
+ "erklaerung_beat": 16,
+ "faden": "der Hut ohne Federn: die Emus sollten Hutschmuck werden",
+ "frage": "Wie verliert eine Armee gegen Voegel?",
+ "einsatz": "die Ernte und die Ehre der Armee",
+ "fehler_beat": 12,
+ "wende_beat": 18,
+ "payoff_beat": 24,
+ "tafel": [
+  [
+   "AUSTRALIA",
+   "November 1932",
+   3,
+   "australia"
+  ],
+  [
+   "MAJOR MEREDITH",
+   "Royal Australian Artillery",
+   6,
+   "two"
+  ],
+  [
+   "986 BIRDS",
+   "by the major's own count",
+   22,
+   "986"
+  ]
+ ],
+ "beats": [
+  {
+   "say": "You have *MACHINE GUNS!* And the birds are *WINNING!*",
+   "sprich": "[panicked, shouting] You have MACHINE GUNS! And the birds are WINNING!",
+   "sfx": [
+    [
+     "mg",
+     "machine",
+     0.7
+    ],
+    [
+     "schreck",
+     "winning",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "*Morning,* Major! Lovely *HAT!*",
+   "sprich": "[cheeky raspy Australian bird voice, cheerful] MORNING, Major! Lovely HAT!",
+   "farbe": "#ffb070"
+  },
+  {
+   "say": "How does an *ARMY* lose to *BIRDS?*",
+   "sprich": "[disbelieving, fast] How does an ARMY lose to BIRDS?",
+   "sfx": [
+    [
+     "bumm",
+     "birds",
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "Go back! Australia, 1932. *Twenty thousand* emus march into the wheat.",
+   "sprich": "[fast, storytelling] Go back! Australia, nineteen thirty-two. TWENTY THOUSAND emus march into the wheat.",
+   "sfx": [
+    [
+     "rueckspulen",
+     "go",
+     0.8
+    ],
+    [
+     "stampede",
+     "emus",
+     0.6
+    ]
+   ]
+  },
+  {
+   "say": "Free *BUFFET,* boys! Bring the *KIDS!*",
+   "sprich": "[cheeky raspy Australian bird voice, delighted, shouting] Free BUFFET, boys! Bring the KIDS!",
+   "farbe": "#ffb070"
+  },
+  {
+   "say": "They smash the *FENCES!* So the farmers beg for *help.*",
+   "sprich": "[alarmed, fast] They smash the FENCES! So the farmers beg for HELP.",
+   "sfx": [
+    [
+     "fels",
+     "fences",
+     0.6
+    ]
+   ]
+  },
+  {
+   "say": "And the army sends *YOU.* Two machine guns. *Ten thousand* bullets.",
+   "sprich": "[excited, fast] And the army sends YOU. Two machine guns. TEN THOUSAND bullets.",
+   "sfx": [
+    [
+     "impact",
+     "you",
+     0.6
+    ]
+   ]
+  },
+  {
+   "say": "And bring back *FEATHERS!* For our soldiers' *HATS!*",
+   "sprich": "[pompous old British minister voice] And bring back FEATHERS! For our soldiers' HATS!",
+   "farbe": "#7fe0b0"
+  },
+  {
+   "say": "My *FEATHERS?!* For a *HAT?!*",
+   "sprich": "[cheeky raspy Australian bird voice, outraged, screaming] My FEATHERS?! For a HAT?!",
+   "sfx": [
+    [
+     "schreck",
+     "hat",
+     0.6
+    ]
+   ],
+   "farbe": "#ffb070"
+  },
+  {
+   "say": "So you hide at a *dam.* A *thousand* birds walk right up.",
+   "sprich": "[tense, whispering fast] So you hide at a DAM. A THOUSAND birds walk right up.",
+   "sfx": [
+    [
+     "herzschlag",
+     "birds",
+     0.6
+    ]
+   ]
+  },
+  {
+   "say": "Closer. *CLOSER!* Fire! And the gun *JAMS!*",
+   "sprich": "[tense, faster, then shouting] Closer. CLOSER! FIRE! And the gun JAMS!",
+   "sfx": [
+    [
+     "mg",
+     "fire",
+     0.7
+    ],
+    [
+     "bumm",
+     "jams",
+     0.9
+    ]
+   ],
+   "stille": [
+    5
+   ]
+  },
+  {
+   "say": "*SPLIT UP,* boys!",
+   "sprich": "[cheeky raspy Australian bird voice, shouting, gleeful] SPLIT UP, boys!",
+   "sfx": [
+    [
+     "stampede",
+     "up",
+     0.6
+    ]
+   ],
+   "farbe": "#ffb070"
+  },
+  {
+   "say": "A thousand birds, every direction! So you bolt the gun to a *TRUCK!*",
+   "sprich": "[frantic, faster] A thousand birds, EVERY direction! So you bolt the gun to a TRUCK!"
+  },
+  {
+   "say": "Oh *NO.* Don't do that. You *DO* that.",
+   "sprich": "[horrified, fast] Oh NO. Don't DO that. You DO that."
+  },
+  {
+   "say": "Thirty-five miles an hour! It bounces so hard, nobody can *SHOOT!*",
+   "sprich": "[breathless, shouting] THIRTY-FIVE miles an hour! It bounces so hard, NOBODY can SHOOT!",
+   "sfx": [
+    [
+     "whoosh",
+     "miles",
+     0.7
+    ]
+   ]
+  },
+  {
+   "say": "Try *second* gear, mate!",
+   "sprich": "[cheeky raspy Australian bird voice, smug, laughing] Try SECOND gear, mate!",
+   "farbe": "#ffb070"
+  },
+  {
+   "say": "Why can't you win? They split into tiny *gangs.* And bullets barely *stop* them!",
+   "sprich": "[fast, revealing] WHY can't you win? They split into tiny GANGS. And bullets barely STOP them!"
+  },
+  {
+   "say": "You call them *TANKS.* With *feathers!*",
+   "sprich": "[disbelieving, fast] You call them TANKS. With FEATHERS!",
+   "sfx": [
+    [
+     "impact",
+     "tanks",
+     0.8
+    ]
+   ],
+   "stille": [
+    3
+   ]
+  },
+  {
+   "say": "After six days, the army calls you *HOME.*",
+   "sprich": "[embarrassed, fast] After SIX days, the army calls you HOME."
+  },
+  {
+   "say": "And in parliament, they ask: who gets the *MEDAL?*",
+   "sprich": "[excited, conspiratorial] And in PARLIAMENT, they ask: who gets the MEDAL?"
+  },
+  {
+   "say": "The *EMUS!* They have won every round so far!",
+   "sprich": "[dry old politician voice, loud, amused] The EMUS! They have won EVERY round so far!",
+   "sfx": [
+    [
+     "raunen",
+     "emus",
+     0.7
+    ]
+   ],
+   "farbe": "#8fc7ff"
+  },
+  {
+   "say": "*Speech!* Speech!",
+   "sprich": "[cheeky raspy Australian bird voice, proud, shouting] SPEECH! Speech!",
+   "farbe": "#ffb070"
+  },
+  {
+   "say": "You go back for a month. 986 birds. Almost *ten thousand* bullets.",
+   "sprich": "[exhausted, fast] You go BACK for a month. Nine hundred eighty-six birds. Almost TEN THOUSAND bullets.",
+   "sfx": [
+    [
+     "mg",
+     "month",
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "What really holds them back? A *FENCE.*",
+   "sprich": "[fast, then deadpan] What REALLY holds them back? A FENCE.",
+   "sfx": [
+    [
+     "bumm",
+     "fence",
+     0.9
+    ]
+   ],
+   "stille": [
+    5
+   ]
+  },
+  {
+   "say": "And look who's on your own coat of *ARMS.*",
+   "sprich": "[laughing, disbelieving] And look WHO'S on your own coat of ARMS.",
+   "sfx": [
+    [
+     "chor",
+     "coat",
+     0.7
+    ]
+   ]
+  },
+  {
+   "say": "*Morning,* Major! Lovely *HAT!*",
+   "sprich": "[cheeky raspy Australian bird voice, cheerful, smug] MORNING, Major! Lovely HAT!",
+   "farbe": "#ffb070"
+  }
+ ]
+}
