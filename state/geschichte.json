@@ -400,5 +400,17 @@
   "musik": "ki-labor/geschichte-autopilot/musik/pizzicato-banjo.mp3",
   "credits": 2924,
   "szenen": "state/geschichte/2027-01-01-emu-war/"
+ },
+ {
+  "datum": "2026-12-29",
+  "thema": "Orpheus and Eurydice",
+  "titel": "Don't look back: Orpheus and Eurydice",
+  "status": "oeffentlich",
+  "geplant_fuer": "2027-01-02T18:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=3187400642975973557",
+  "plannerUrl_youtube": "https://app.metricool.com/planner/calendar?blogId=7900279&openWithPostUuid=-7235209900887293739",
+  "youtube_titel": "Why Did Orpheus Look Back at Eurydice? #shorts",
+  "quelle": "Virgil, Georgics 4; Ovid, Metamorphoses 10-11",
+  "notiz": "Am 29.12.2026 außerhalb des Autopilot-Laufs eingeplant, am 2.1.2027 aus dem Metricool-Planner nachgetragen; Look, Dauer und Credits nicht bekannt"
  }
 ]
